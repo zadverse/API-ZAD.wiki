@@ -29,7 +29,7 @@ URL: http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer
   - EN CASO DE PERSONA MORAL (Empresa):
     - `company.name`: Razón Social de la empresa
 
-  - `taxRegime.ID`: (Ej. "616") ID del Régimen fiscal, en caso de no tenerlo disponible enviar taxRegime.description, 
+  - `taxRegime.ID`: ID del Régimen fiscal, en caso de no tenerlo disponible enviar `taxRegime.description`, 
   - `taxRegime.description`: Descripción del régimen fiscal
   - `RFC`: Registro Federal de Contribuyentes
   - `email`: Correo electrónico
@@ -40,38 +40,19 @@ URL: http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer
   - `colony.ID`: ID de la colonia, en caso de no contar con este dato, enviar `colony.name`
   - `colony.name`: Nombre de la colonia
   - `municipality`: Nombre del Municipio
-  - `city.ID`: ID de la ciudad de residencia, en caso de no contar con este dato enviar city.name, city.stateName y city.countryName
+  - `city.ID`: ID de la ciudad de residencia en el DMS, en caso de no contar con este dato enviar city.name, city.stateName y city.countryName
   - `city.name`: Nombre de la ciudad
   - `city.stateName`: Nombre del estado
   - `city.countryName`: Nombre del país
-  - `phones`: Objeto de los télefonos del cliente
+  - `phones`: Colección de los télefonos del cliente
     - `phones.type`: Dato fijo: celular,casa,oficina
     - `phones.number`: Número de telefono (9999999999)
+  - `vendorVehicles.ID`: ID del asesor en el DMS, en caso de no contar con este dato enviar `vendorVehicles.number`
+  - `vendorVehicles.number`: Número de asesor en el DMS, en caso de no contar con este dato ni con `vendorVehicles.ID` enviar `vendorVehicles.names`, `vendorVehicles.paternalLastName` y `vendorVehicles.maternalLastName`.
+  - `vendorVehicles.names`: Nombre(s) del asesor
+  - `vendorVehicles.paternalLastName`: Apellido Paterno del asesor
+  - `vendorVehicles.maternalLastName`: Apellido Materno del asesor
 
-  "phones": [
-    {
-      "type": "celular",
-      "number": "6681110162"
-    },
-    {
-      "type": "casa",
-      "number": "6688"
-    },
-    {
-      "type": "oficina",
-      "number": "6688123317"
-    }
-  ],
-  "classification": {
-    "ID": 1,
-    "description": "PUBLICO EN GENERAL"
-  },
-  "vendorVehicles": {
-    "ID": 1,
-    "names": "GABRIEL",
-    "paternalLastName": "CAMARGO",
-    "maternalLastName": "CRUZ"
-  },
   "priceType": {
     "ID": 1,
     "description": "PUBLICO EN GENERAL"
@@ -307,6 +288,7 @@ URL: http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer
   },
   "vendorVehicles": {
     "ID": 1,
+    "number": "1",
     "names": "GABRIEL",
     "paternalLastName": "CAMARGO",
     "maternalLastName": "CRUZ"
