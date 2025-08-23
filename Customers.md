@@ -114,23 +114,61 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
     - `nationalityCountryName`: Nombre del pais de nacionalidad. Solo en caso de no tener `nationalityCountryID`
     - `commercialLine.ID`: Clave de la Actividad Económica del cliente. En caso de no tenerlo enviar `commercialLine.description`
     - `commercialLine.description`: Descripción de la Actividad Económica del cliente. Solo en caso de no tener `commercialLine.ID`
-
-  "commercialLine": {
-    "": "5540014",
-    "": ""
-  },
-    "identification": {
-      "ID": 4,
-      "name": "Credencial para votar",
-      "number": "1234567890",
-      "other": "",
-      "authority": "Instituto Nacional Electoral"
-    },
+    - `identification.ID`: ID del tipo de identificación del cliente
+    - `identification.name`: Nombre del tipo de identificación del cliente
+    - `identification.number`: Número de identificación del cliente
+    - `identification.other`: Otra tipo de identificación del cliente, en caso de no estar en la lista de `identification.name`
+    - `identification.authority`: Autordad emisora del tipo de identificación del cliente
 
   - EN CASO DE PERSONA MORAL (Empresa):
-    - 
 
+    - `nationalityID`: Nacionalidad de la empresa, 1=Mexicana, 2=Extranjera. En caso de no tenerlo enviar `nationalityName`
+    - `nationalityName`: Nombre de la Nacionalidad de la empresa, Mexicana o Extranjera
+    - `typeID`: ID del Tipo de empresa. En caso de no tenerlo enviar `typeDescription`
+    - `typeDescription`: Descripción del Tipo de empresa, ej "Sociedad Mercantiles o Civiles". Solo en caso de no tener `typeID`
+    - `company.establishmentDate`: Fecha de constitución o establecimiento de la empresa
+    - `company.publicPropRegDate`: Fecha del Registro público de la propiedad de la empresa
+    - `company.foreignEstablishmentDate`: Fecha de establecimiento de la empresa extranjera
+    - `legalRepresentative`: Objeto para el Representante Legal de la empresa
+      - `legalRepresentative.firstName`: Nombre(s) del Representante Legal
+      - `legalRepresentative.paternalLastName`: Apellido Paterno del Representante Legal
+      - `legalRepresentative.maternalLastName`: Apellido Materno del Representante Legal
+      - `legalRepresentative.addressStreet`: Calle del domicilio del Representante Legal
+      - `legalRepresentative.addressExtNumber`: Número exterior del domicilio del Representante Legal
+      - `legalRepresentative.addressIntNumber`: Número interior del domicilio del Representante Legal
 
+      - `legalRepresentative.city.ID`: ID de la ciudad en el DMS del Representante Legal
+      - `legalRepresentative.city.name`: Nombre de la ciudad del Representante Legal
+      - `legalRepresentative.city.stateName`: Número interior del domicilio del Representante Legal
+      - `legalRepresentative.city.countryName`: Número interior del domicilio del Representante Legal
+
+      - `legalRepresentative.addressIntNumber`: Número interior del domicilio del Representante Legal
+      - `legalRepresentative.addressIntNumber`: Número interior del domicilio del Representante Legal
+      - `legalRepresentative.addressIntNumber`: Número interior del domicilio del Representante Legal
+      - `legalRepresentative.addressIntNumber`: Número interior del domicilio del Representante Legal
+      - `legalRepresentative.addressIntNumber`: Número interior del domicilio del Representante Legal
+      - `legalRepresentative.addressIntNumber`: Número interior del domicilio del Representante Legal
+
+      "city": {
+        "": 38,
+        "": "Los Mochis",
+        "": "Sinaloa",
+        "": "México"
+      },
+      "colonyName": null,
+      "municipality": null,
+      "postCode": null,
+      "RFC": null,
+      "CURP": null,
+      "powerDate": null,
+      "birthDate": null,
+      "identification": {
+        "ID": 4,
+        "name": "Credencial para votar",
+        "number": "1234567890",
+        "other": "",
+        "authority": "Instituto Nacional Electoral"
+      },
 {
   "ID": 94500,
   "number": "011228",
