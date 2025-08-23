@@ -91,7 +91,7 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer`
 
 * Datos requeridos:
 
-# Request:
+## Objeto customer
 ```json
 {
   "ID": 94500,
