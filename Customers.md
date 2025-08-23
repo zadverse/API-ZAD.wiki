@@ -1,25 +1,30 @@
-Servicio para registrar nuevos clientes en el DMS "ZAD Automotriz v2.X"
+## Servicio para registrar nuevos clientes en el DMS "ZAD Automotriz v2.X"
 
 URL: http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer
+
+## Método GET
+
+* Parametros:
+  - `dealerID`: Numero entero correspondiente de la agencia
+  - `namesOrCompanyName`: Nombre(s) de la persona o Razón Social de la empresa (no debe llevar regimen capital: SA, SA de CV, etc.)
+  - `paternalLastName`: Apellido Paterno de la persona
+  - `maternalLastName`: Apellido Materno de la persona
 
 ## Método POST
 
 * Parametros:
   - `dealerID`: Numero entero correspondiente de la agencia
-  - `namesOrCompanyName`: Nombre(s) de la persona o Razón Social de la empresa (no debe llevar regimen capital: SA, SA de CV, etc.)
-  - `paternalLastName`: Apellido paterno de la persona
-  - `maternalLastName`: Apellido materno de la persona
 
 * Datos requeridos:
-  - _personType_: 1=Persona Física, 2=Persona Física sin actividad empresarial, 3=Persona Moral
+  - `personType`: 1=Persona Física, 2=Persona Física sin actividad empresarial, 3=Persona Moral
   - EN CASO DE PERSONA FISICA:
-    - _person.names_: Nombre(s)
-    - _person.paternalLastName_: Apellido paterno
-    - _person.maternalLastName_: Apellido materno
-    - person.CURP: Clave Única de Registro de Población
-    - person.birthDate: Fecha de nacimiento
+    - `person.names`: Nombre(s)
+    - `person.paternalLastName`: Apellido paterno
+    - `person.maternalLastName`: Apellido materno
+    - `person.CURP`: Clave Única de Registro de Población
+    - `person.birthDate`: Fecha de nacimiento (AAAA-MM-DD)
   - EN CASO DE PERSONA MORAL:
-
+    - 
   - taxRegime.ID: ID del Régimen fiscal, en caso de no tenerlo disponible enviar taxRegime.description
   - taxRegime.description": "REGIMEN SIMPLIFICADO DE CONFIANZA"
   },
