@@ -91,8 +91,10 @@ Se requiere un body del objeto [customer](https://github.com/JCZamudio22/API-ZAD
 
 ## Método PUT
 
+Se requiere un body del objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#objeto-customer), solo con los datos requeridos.
+
 * Parametros:
-  - `dealerID`: ID de la agencia donde se desea actualizar el cliente. (Este ID está disponible en el servicio `.../api/zad/dealers`)
+  - `dealerID`: ID de la agencia donde se desea registrar el cliente. (Este ID está disponible en el servicio `.../api/zad/dealers`)
 
 * Datos requeridos:
 
