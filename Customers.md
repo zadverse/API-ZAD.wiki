@@ -17,7 +17,7 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer`
     - Este ID está disponible en el servicio `.../api/zad/dealers`
 
 * Datos requeridos:
-  - `personType`: 1=Persona Física, 2=Persona Física sin actividad empresarial, 3=Persona Moral
+  - `personType`: 1=Persona Física, 2=Persona Física con actividad empresarial, 3=Persona Moral
 
   - EN CASO DE PERSONA FISICA:
     - `person.firstName`: Nombre(s)
@@ -25,11 +25,41 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer`
     - `person.maternalLastName`: Apellido materno
     - `person.CURP`: Clave Única de Registro de Población
     - `person.birthDate`: Fecha de nacimiento (AAAA-MM-DD)
+    - `person.gender`: (Opcional) Género del cliente, ej. "1" = Femenino, "2" = Masculino
+    - `person.title`: (Opcional) Título del cliente, ej. "Sr."
 
   - EN CASO DE PERSONA MORAL (Empresa):
     - `company.name`: Razón Social de la empresa
     - `company.capitalRegimeID`: ID del Régimen capital de la empresa en l DMS, en caso de no contar con este dato enviar `company.capitalRegimeDescription`
     - `company.capitalRegimeDescription`: Descripción del Régimen capital de la empresa, ej. "SA DE CV"
+    - `contact`: Objeto del contacto de la persona moral
+      - `contact.personType`: 1=Persona Física, 2=Persona Física con actividad empresarial
+      - `contact.firstName`: Nombre(s) del contacto
+      - `contact.paternalLastName`: Apellido paterno del contacto
+      - `contact.maternalLastName`: Apellido materno del contacto
+      - `contact.gender`: del contacto
+      - `contact.title`: del contacto
+      - `contact.birthDate`: del contacto
+      - `contact.CURP`: del contacto
+ 
+      - `contact.taxRegime.ID`: ID del Régimen fiscal. En caso de no tenerlo disponible enviar `taxRegime.description`, 
+      - `contact.taxRegime.description`: Descripción del régimen fiscal. Enviar en caso de no tener disponible `taxRegime.ID`
+      - `contact.RFC`: Registro Federal de Contribuyentes
+      - `contact.email`: Correo electrónico
+      - `contact.addressStreet`: Calle del domicilio
+      - `contact.addressExtNumber`: Número Exterior del domicilio
+      - `contact.addressIntNumber`: Número Interior del domicilio
+      - `contact.postCode`: Código postal
+      - `contact.colony.ID`: ID de la colonia. En caso de no contar con este dato, enviar `colony.name`
+      - `contact.colony.name`: Nombre de la colonia
+      - `contact.municipality`: Nombre del Municipio
+      - `contact.city.ID`: ID de la ciudad de residencia en el DMS. En caso de no contar con este dato enviar los siguientes 3 datos: `city.name`, `city.stateName` y `city.countryName`
+      - `contact.city.name`: Nombre de la ciudad. Enviar en caso de no tener disponible `city.ID`
+      - `contact.city.stateName`: Nombre del estado. Enviar en caso de no tener disponible `city.ID`
+      - `contact.city.countryName`: Nombre del país. Enviar en caso de no tener disponible `city.ID`
+      - `contact.phones`: Colección de los télefonos del cliente, enviar un objeto por cada teléfono del cliente
+        - `contact.phones.type`: Solo se aceptan "celular", "casa" y "oficina"
+        - `contact.phones.number`: Número de telefono a 10 dígitos (9999999999)
 
   - `taxRegime.ID`: ID del Régimen fiscal. En caso de no tenerlo disponible enviar `taxRegime.description`, 
   - `taxRegime.description`: Descripción del régimen fiscal. Enviar en caso de no tener disponible `taxRegime.ID`
@@ -55,11 +85,12 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer`
   - `vendorVehicles.paternalLastName`: Apellido Paterno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener `vendorVehicles.ID` o `vendorVehicles.number`
   - `vendorVehicles.maternalLastName`: Apellido Materno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener `vendorVehicles.ID` o `vendorVehicles.number`
 
+
 * Request:
 ```json
 {
-  "ID": null,
-  "number": null,
+  "ID": 94500,
+  "number": "011228",
   "personType": 2,
   "person": {
     "firstName": "JUAN CARLOS",
