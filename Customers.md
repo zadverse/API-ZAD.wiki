@@ -5,10 +5,10 @@ URL: http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer
 ## Método POST
 
 * Parametros:
-  - dealerID: Numero entero correspondiente de la agencia
-  - namesOrCompanyName: Nombre(s) de la persona o Razón Social de la empresa (no debe llevar regimen capital: SA, SA de CV, etc.)
-  - paternalLastName: Apellido paterno de la persona
-  - maternalLastName: Apellido materno de la persona
+  - **dealerID**: Numero entero correspondiente de la agencia
+  - **namesOrCompanyName**: Nombre(s) de la persona o Razón Social de la empresa (no debe llevar regimen capital: SA, SA de CV, etc.)
+  - **paternalLastName**: Apellido paterno de la persona
+  - **maternalLastName**: Apellido materno de la persona
 
 * Datos requeridos:
   - personType: 1=Persona Física, 2=Persona Física sin actividad empresarial, 3=Persona Moral
