@@ -1,0 +1,1 @@
+ZAD - Todos los derechos reservados.
