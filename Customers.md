@@ -10,7 +10,7 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer`
   - `paternalLastName`: Apellido Paterno del cliente
   - `maternalLastName`: Apellido Materno del cliente
 
-* El servicio regresa una colección del objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#request)
+* El servicio regresa una colección del objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#objeto-customer)
 
 ## Método POST
 
