@@ -94,13 +94,15 @@ Se requiere un body del objeto [customer](https://github.com/JCZamudio22/API-ZAD
 Se requiere un body del objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#objeto-customer), solo con los datos requeridos.
 
 * Parametros:
-  - `dealerID`: ID de la agencia donde se desea registrar el cliente. (Este ID está disponible en el servicio `.../api/zad/dealers`)
+  - `dealerID`: ID de la agencia donde se desea actualizar el cliente. (Este ID está disponible en el servicio `.../api/zad/dealers`)
 
 La mayoría de los datos a actualizar están condicionados por los tipos de persona, favor de verificarlo en la documentación proporcionada por el Cliente.
 
 * Datos requeridos:
 
   - `ID`: ID del cliente en el DMS a actualizar
+  - `nationalityCountryID`: Clave del pais de nacionalidad, ej. "MX". En caso de no tenerla enviar `nationalityCountryName`
+  - `nationalityCountryName`: Nombre del pais de nacionalidad. Solo en caso de no tener `nationalityCountryID`
 
   - EN CASO DE PERSONA FISICA:
     - `person.CURP`: Clave Única de Registro de Población del cliente
@@ -110,8 +112,6 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
     - `postCode`: Código postal del cliente
     - `addressExtNumber`: Número Exterior del domicilio del cliente
     - `foreignResidentOrVisitor`: Se trata de Extranjero 1=Residente Temporal/Permanente o 2=Visitante
-    - `nationalityCountryID`: Clave del pais de nacionalidad, ej. "MX". En caso de no tenerla enviar `nationalityCountryName`
-    - `nationalityCountryName`: Nombre del pais de nacionalidad. Solo en caso de no tener `nationalityCountryID`
     - `commercialLine.ID`: Clave de la Actividad Económica del cliente. En caso de no tenerlo enviar `commercialLine.description`
     - `commercialLine.description`: Descripción de la Actividad Económica del cliente. Solo en caso de no tener `commercialLine.ID`
     - `identification.ID`: ID del tipo de identificación del cliente
@@ -137,25 +137,19 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
       - `legalRepresentative.addressExtNumber`: Número exterior del domicilio del Representante Legal
       - `legalRepresentative.addressIntNumber`: Número interior del domicilio del Representante Legal
 
-      - `legalRepresentative.city.ID`: ID de la ciudad en el DMS del Representante Legal
-      - `legalRepresentative.city.name`: Nombre de la ciudad del Representante Legal
-      - `legalRepresentative.city.stateName`: Número interior del domicilio del Representante Legal
-      - `legalRepresentative.city.countryName`: Número interior del domicilio del Representante Legal
+      - `legalRepresentative.city.ID`: ID de la ciudad en el DMS del Representante Legal. En caso de no tenerlo enviar `legalRepresentative.city.name`, `legalRepresentative.city.stateName` y `legalRepresentative.city.countryName`
+      - `legalRepresentative.city.name`: Nombre de la ciudad del Representante Legal (Solo en caso de no tener `legalRepresentative.city.ID`)
+      - `legalRepresentative.city.stateName`: Nombre del estado del Representante Legal (Solo en caso de no tener `legalRepresentative.city.ID`)
+      - `legalRepresentative.city.countryName`: Nombre del pais del Representante Legal (Solo en caso de no tener `legalRepresentative.city.ID`)
 
-      - `legalRepresentative.addressIntNumber`: Número interior del domicilio del Representante Legal
-      - `legalRepresentative.addressIntNumber`: Número interior del domicilio del Representante Legal
-      - `legalRepresentative.addressIntNumber`: Número interior del domicilio del Representante Legal
-      - `legalRepresentative.addressIntNumber`: Número interior del domicilio del Representante Legal
-      - `legalRepresentative.addressIntNumber`: Número interior del domicilio del Representante Legal
-      - `legalRepresentative.addressIntNumber`: Número interior del domicilio del Representante Legal
+      - `legalRepresentative.colonyName`: Nombre de la colonia del Representante Legal
+      - `legalRepresentative.`:  del Representante Legal
+      - `legalRepresentative.`:  del Representante Legal
+      - `legalRepresentative.`:  del Representante Legal
+      - `legalRepresentative.`:  del Representante Legal
+      - `legalRepresentative.`:  del Representante Legal
 
-      "city": {
-        "": 38,
-        "": "Los Mochis",
-        "": "Sinaloa",
-        "": "México"
-      },
-      "colonyName": null,
+      "": null,
       "municipality": null,
       "postCode": null,
       "RFC": null,
