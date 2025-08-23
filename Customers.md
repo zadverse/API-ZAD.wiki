@@ -6,7 +6,7 @@ URL: http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer
 
 * Parametros:
   - `dealerID`: Numero entero correspondiente de la agencia
-  - `namesOrCompanyName`: Nombre(s) de la persona o Razón Social de la empresa (no debe llevar regimen capital: SA, SA de CV, etc.)
+  - `firstNameOrCompanyName`: Nombre(s) de la persona o Razón Social de la empresa (no debe llevar regimen capital: SA, SA de CV, etc.)
   - `paternalLastName`: Apellido Paterno de la persona
   - `maternalLastName`: Apellido Materno de la persona
 
@@ -20,7 +20,7 @@ URL: http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer
   - `personType`: 1=Persona Física, 2=Persona Física sin actividad empresarial, 3=Persona Moral
 
   - EN CASO DE PERSONA FISICA:
-    - `person.names`: Nombre(s)
+    - `person.firstName`: Nombre(s)
     - `person.paternalLastName`: Apellido paterno
     - `person.maternalLastName`: Apellido materno
     - `person.CURP`: Clave Única de Registro de Población
@@ -28,6 +28,8 @@ URL: http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer
 
   - EN CASO DE PERSONA MORAL (Empresa):
     - `company.name`: Razón Social de la empresa
+    - `company.capitalRegimeID`: ID del Régimen capital de la empresa en l DMS, en caso de no contar con este dato enviar `company.capitalRegimeDescription`
+    - `company.capitalRegimeDescription`: Descripción del Régimen capital de la empresa, ej. "SA DE CV"
 
   - `taxRegime.ID`: ID del Régimen fiscal, en caso de no tenerlo disponible enviar `taxRegime.description`, 
   - `taxRegime.description`: Descripción del régimen fiscal
@@ -40,7 +42,7 @@ URL: http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer
   - `colony.ID`: ID de la colonia, en caso de no contar con este dato, enviar `colony.name`
   - `colony.name`: Nombre de la colonia
   - `municipality`: Nombre del Municipio
-  - `city.ID`: ID de la ciudad de residencia en el DMS, en caso de no contar con este dato enviar city.name, city.stateName y city.countryName
+  - `city.ID`: ID de la ciudad de residencia en el DMS, en caso de no contar con este dato enviar los siguientes 3 datos: `city.name`, `city.stateName` y `city.countryName`
   - `city.name`: Nombre de la ciudad
   - `city.stateName`: Nombre del estado
   - `city.countryName`: Nombre del país
@@ -48,28 +50,10 @@ URL: http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer
     - `phones.type`: Dato fijo: celular,casa,oficina
     - `phones.number`: Número de telefono (9999999999)
   - `vendorVehicles.ID`: ID del asesor en el DMS, en caso de no contar con este dato enviar `vendorVehicles.number`
-  - `vendorVehicles.number`: Número de asesor en el DMS, en caso de no contar con este dato ni con `vendorVehicles.ID` enviar `vendorVehicles.names`, `vendorVehicles.paternalLastName` y `vendorVehicles.maternalLastName`.
-  - `vendorVehicles.names`: Nombre(s) del asesor
-  - `vendorVehicles.paternalLastName`: Apellido Paterno del asesor
-  - `vendorVehicles.maternalLastName`: Apellido Materno del asesor
-
-  "priceType": {
-    "ID": 1,
-    "description": "PUBLICO EN GENERAL"
-  },
-  "businessLine": {
-    "ID": 0,
-    "description": ""
-  },
-  "commercialLine": {
-    "ID": "5540014",
-    "description": ""
-  },
-  "nationalityCountryID": "MX",
-  "nationalityCountryName": "",
-  "observations": "BUEN CLIENTE",
-
-
+  - `vendorVehicles.number`: Número de asesor en el DMS, en caso de no contar con este dato ni con `vendorVehicles.ID` enviar `vendorVehicles.firstName`, `vendorVehicles.paternalLastName` y `vendorVehicles.maternalLastName`.
+  - `vendorVehicles.firstName`: Nombre(s) del asesor
+  - `vendorVehicles.paternalLastName`: Apellido Paterno del asesor (Obligatorio al menos un apellido)
+  - `vendorVehicles.maternalLastName`: Apellido Materno del asesor (Obligatorio al menos un apellido)
 
 * Request:
 ```json
@@ -78,7 +62,7 @@ URL: http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer
   "number": null,
   "personType": 2,
   "person": {
-    "names": "JUAN CARLOS",
+    "firstName": "JUAN CARLOS",
     "paternalLastName": "ZAMUDIO",
     "maternalLastName": "CORONEL",
     "gender": "MASCULINO",
@@ -137,7 +121,7 @@ URL: http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer
       "ID": null,
       "number": "011228",
       "personType": 1,
-      "names": "JUAN CARLOS",
+      "firstName": "JUAN CARLOS",
       "paternalLastName": "ZAMUDIO",
       "maternalLastName": "CORONEL",
       "gender": "MASCULINO",
@@ -181,7 +165,7 @@ URL: http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer
       ]
     },
     "legalRepresentative": {
-      "names": null,
+      "firstName": null,
       "paternalLastName": null,
       "maternalLastName": null,
       "addressStreet": null,
@@ -232,7 +216,7 @@ URL: http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer
       }
     },
     "publicServant": {
-      "names": null,
+      "firstName": null,
       "paternalLastName": null,
       "maternalLastName": null,
       "RFC": null,
@@ -289,7 +273,7 @@ URL: http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer
   "vendorVehicles": {
     "ID": 1,
     "number": "1",
-    "names": "GABRIEL",
+    "firstName": "GABRIEL",
     "paternalLastName": "CAMARGO",
     "maternalLastName": "CRUZ"
   },
@@ -310,7 +294,7 @@ URL: http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer
   "observations": "BUEN CLIENTE",
   "beneficialOwner": {
     "personType": 0,
-    "namesOrCompanyName": "",
+    "firstNameOrCompanyName": "",
     "paternalLastName": "",
     "maternalLastName": "",
     "RFC": "",
@@ -359,7 +343,7 @@ URL: http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer
         "RFC": false
       },
       "legalRepresentative": {
-        "names": null,
+        "firstName": null,
         "paternalLastName": null,
         "maternalLastName": null,
         "addressStreet": null,
