@@ -34,8 +34,8 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer`
     - `contact`: Objeto del contacto de la empresa
       - `contact.personType`: 1=Persona Física, 2=Persona Física con actividad empresarial
       - `contact.firstName`: Nombre(s) del contacto
-      - `contact.paternalLastName`: Apellido paterno del contacto
-      - `contact.maternalLastName`: Apellido materno del contacto
+      - `contact.paternalLastName`: Apellido Paterno del contacto
+      - `contact.maternalLastName`: Apellido Materno del contacto
       - `contact.gender` (Opcional): Género del contacto, ej. "1" = Femenino, "2" = Masculino
       - `contact.title` (Opcional): Título del contacto, ej. "Sr."
       - `contact.birthDate`: Fecha de nacimiento del contacto. Formato: AAAA-MM-DD
@@ -62,19 +62,19 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer`
 
   - `taxRegime.ID`: ID del Régimen fiscal del cliente. En caso de no tenerlo disponible enviar `taxRegime.description`, 
   - `taxRegime.description`: Descripción del régimen fiscal del cliente. Enviar en caso de no tener disponible `taxRegime.ID`
-  - `RFC`: Registro Federal de Contribuyentes
-  - `email`: Correo electrónico
-  - `addressStreet`: Calle del domicilio
-  - `addressExtNumber`: Número Exterior del domicilio
-  - `addressIntNumber`: Número Interior del domicilio
-  - `postCode`: Código postal
-  - `colony.ID`: ID de la colonia. En caso de no contar con este dato, enviar `colony.name`
-  - `colony.name`: Nombre de la colonia
-  - `municipality`: Nombre del Municipio
-  - `city.ID`: ID de la ciudad de residencia en el DMS. En caso de no contar con este dato enviar los siguientes 3 datos: `city.name`, `city.stateName` y `city.countryName`
-  - `city.name`: Nombre de la ciudad. Enviar en caso de no tener disponible `city.ID`
-  - `city.stateName`: Nombre del estado. Enviar en caso de no tener disponible `city.ID`
-  - `city.countryName`: Nombre del país. Enviar en caso de no tener disponible `city.ID`
+  - `RFC`: Registro Federal de Contribuyentes del cliente
+  - `email`: Correo electrónico del cliente
+  - `addressStreet`: Calle del domicilio del cliente
+  - `addressExtNumber`: Número Exterior del domicilio del cliente
+  - `addressIntNumber`: Número Interior del domicilio del cliente
+  - `postCode`: Código postal del cliente
+  - `colony.ID`: ID de la colonia del cliente. En caso de no contar con este dato, enviar `colony.name`
+  - `colony.name`: Nombre de la colonia del cliente (Solo en caso de no contar con `colony.ID`).
+  - `municipality`: Nombre del Municipio del cliente
+  - `city.ID`: ID de la ciudad de residencia del cliente en el DMS. En caso de no contar con este dato enviar los siguientes 3 datos: `city.name`, `city.stateName` y `city.countryName`
+  - `city.name`: Nombre de la ciudad del cliente. Enviar en caso de no tener disponible `city.ID`
+  - `city.stateName`: Nombre del estado del cliente. Enviar en caso de no tener disponible `city.ID`
+  - `city.countryName`: Nombre del país del cliente. Enviar en caso de no tener disponible `city.ID`
   - `phones`: Colección de los télefonos del cliente, enviar un objeto por cada teléfono del cliente
     - `phones.type`: Solo se aceptan "celular", "casa" y "oficina"
     - `phones.number`: Número de telefono a 10 dígitos (9999999999)
@@ -84,8 +84,14 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer`
   - `vendorVehicles.paternalLastName`: Apellido Paterno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener `vendorVehicles.ID` o `vendorVehicles.number`
   - `vendorVehicles.maternalLastName`: Apellido Materno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener `vendorVehicles.ID` o `vendorVehicles.number`
 
+## Método PUT
 
-* Request:
+* Parametros:
+  - `dealerID`: ID de la agencia donde se desea actualizar el cliente. (Este ID está disponible en el servicio `.../api/zad/dealers`)
+
+* Datos requeridos:
+
+# Request:
 ```json
 {
   "ID": 94500,
