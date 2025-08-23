@@ -4,20 +4,23 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer`
 
 ## Método GET
 
+El método regresa una colección del objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#objeto-customer)
+
 * Parametros:
   - `dealerID`: ID de la agencia (Este ID está disponible en el servicio `.../api/zad/dealers`)
   - `firstNameOrCompanyName`: Nombre(s) del cliente o Razón Social de la empresa (no debe llevar regimen capital: SA, SA de CV, etc.)
   - `paternalLastName`: Apellido Paterno del cliente
   - `maternalLastName`: Apellido Materno del cliente
 
-* El servicio regresa una colección del objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#objeto-customer)
-
 ## Método POST
+
+Se requiere un body del objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#objeto-customer), solo con los datos requeridos.
 
 * Parametros:
   - `dealerID`: ID de la agencia donde se desea registrar el cliente. (Este ID está disponible en el servicio `.../api/zad/dealers`)
 
 * Datos requeridos:
+
   - `personType`: 1=Persona Física, 2=Persona Física con actividad empresarial, 3=Persona Moral
 
   - EN CASO DE PERSONA FISICA:
