@@ -96,7 +96,383 @@ Se requiere un body del objeto [customer](https://github.com/JCZamudio22/API-ZAD
 * Parametros:
   - `dealerID`: ID de la agencia donde se desea registrar el cliente. (Este ID está disponible en el servicio `.../api/zad/dealers`)
 
+La mayoría de los datos a actualizar están condicionados por los tipos de persona, favor de verificarlo en la documentación proporcionada por el Cliente.
+
 * Datos requeridos:
+
+  - `ID`: ID del cliente en el DMS a actualizar
+
+  - EN CASO DE PERSONA FISICA:
+    - `person.CURP`: Clave Única de Registro de Población del cliente
+    - `person.birthDate`: Fecha de nacimiento del cliente (Formato: AAAA-MM-DD)
+    - `person.birthCountryID`: ID del pais de nacimiento del cliente, ej: "MX". El caso de no tenerlo enviar `person.birthCountryName`
+    - `person.birthCountryName`: Nombre del pais de nacimiento. Solo en caso de no tener `person.birthCountryID`
+
+    - `postCode`: Código postal del cliente
+    - `addressExtNumber`: Número Exterior del domicilio del cliente
+    - `foreignResidentOrVisitor`: Calle del domicilio del cliente
+
+
+
+
+  - `addressIntNumber`: Número Interior del domicilio del cliente
+  - `colony.ID`: ID de la colonia del cliente. En caso de no contar con este dato, enviar `colony.name`
+  - `colony.name`: Nombre de la colonia del cliente (Solo en caso de no contar con `colony.ID`).
+  - `municipality`: Nombre del Municipio del cliente
+
+
+
+  "ID": 94500,
+  "number": "011228",
+  "personType": 2,
+  "person": {
+    "firstName": "JUAN CARLOS",
+    "paternalLastName": "ZAMUDIO",
+    "maternalLastName": "CORONEL",
+    "gender": "MASCULINO",
+    "title": "MR.",
+    "CURP": "ZACJ791104HSLMRN05",
+    "birthDate": "1979-11-04",
+    "identification": {
+      "ID": 4,
+      "name": "Credencial para votar",
+      "number": "1234567890",
+      "other": "",
+      "authority": "Instituto Nacional Electoral"
+    },
+    "officialDocs": {
+      "ID": false,
+      "CURP": false,
+      "addreess": false,
+      "RFC": false
+    },
+    "references": {
+      "comm1FullName": null,
+      "comm1FullAddress": null,
+      "comm1Phone": null,
+      "comm2FullName": null,
+      "comm2FullAddress": null,
+      "comm2Phone": null,
+      "pers1FullName": null,
+      "pers1FullAddress": null,
+      "pers1Phone": null,
+      "pers2FullName": null,
+      "pers2FullAddress": null,
+      "pers2Phone": null
+    }
+  },
+  "company": {
+    "name": null,
+    "nationalityID": null,
+    "nationalityName": null,
+    "typeID": null,
+    "typeDescription": null,
+    "capitalRegimeID": null,
+    "capitalRegimeDescription": null,
+    "establishmentDate": null,
+    "publicPropRegDate": null,
+    "foreignEstablishmentDate": null,
+    "officialDocs": {
+      "incorpAct": false,
+      "taxPayerID": false,
+      "addreess": false,
+      "RFC": false
+    },
+    "contact": {
+      "ID": null,
+      "number": "011228",
+      "personType": 1,
+      "firstName": "JUAN CARLOS",
+      "paternalLastName": "ZAMUDIO",
+      "maternalLastName": "CORONEL",
+      "gender": "MASCULINO",
+      "title": "MR.",
+      "birthDate": "1979-11-04",
+      "CURP": "ZACJ791104HSLMRN05",
+      "taxRegime": {
+        "ID": "626",
+        "description": "REGIMEN SIMPLIFICADO DE CONFIANZA"
+      },
+      "RFC": "ZACJ791104GE5",
+      "email": "jczc22@hotmail.com",
+      "addressStreet": "FRANCISCO VILLA",
+      "addressExtNumber": "1222",
+      "addressIntNumber": "",
+      "postCode": "81271",
+      "colony": {
+        "ID": 1,
+        "name": "12 DE OCTUBRE"
+      },
+      "municipality": "AHOME",
+      "city": {
+        "ID": 38,
+        "name": "Los Mochis",
+        "stateName": "Sinaloa",
+        "countryName": "México"
+      },
+      "phones": [
+        {
+          "type": "celular",
+          "number": "6681110162"
+        },
+        {
+          "type": "casa",
+          "number": "6688"
+        },
+        {
+          "type": "oficina",
+          "number": "6688123317"
+        }
+      ]
+    },
+    "legalRepresentative": {
+      "firstName": null,
+      "paternalLastName": null,
+      "maternalLastName": null,
+      "addressStreet": null,
+      "addressExtNumber": null,
+      "addressIntNumber": null,
+      "city": {
+        "ID": 38,
+        "name": "Los Mochis",
+        "stateName": "Sinaloa",
+        "countryName": "México"
+      },
+      "colonyName": null,
+      "municipality": null,
+      "postCode": null,
+      "RFC": null,
+      "CURP": null,
+      "powerDate": null,
+      "birthDate": null,
+      "identification": {
+        "ID": 4,
+        "name": "Credencial para votar",
+        "number": "1234567890",
+        "other": "",
+        "authority": "Instituto Nacional Electoral"
+      },
+      "officialDocs": {
+        "ID": true,
+        "CURP": false,
+        "addreess": false,
+        "RFC": true,
+        "power": false
+      }
+    },
+    "notary": {
+      "number": null,
+      "fullName": null,
+      "registryNumber": null,
+      "registryDate": null,
+      "deedNumber": null,
+      "deedDate": null,
+      "cityName": null,
+      "stateName": null,
+      "representative": {
+        "number": null,
+        "fullName": null,
+        "stateName": null,
+        "testimonyNumber": null
+      }
+    },
+    "publicServant": {
+      "firstName": null,
+      "paternalLastName": null,
+      "maternalLastName": null,
+      "RFC": null,
+      "CURP": null,
+      "birthDate": null,
+      "identification": {
+        "ID": 4,
+        "name": "Credencial para votar",
+        "number": "1234567890",
+        "other": "",
+        "authority": "Instituto Nacional Electoral"
+      }
+    }
+  },
+  "taxRegime": {
+    "ID": "626",
+    "description": "REGIMEN SIMPLIFICADO DE CONFIANZA"
+  },
+  "RFC": "ZACJ791104GE5",
+  "email": "jczc22@hotmail.com",
+  "addressStreet": "FRANCISCO VILLA",
+  "addressExtNumber": "1222",
+  "addressIntNumber": "",
+  "postCode": "81271",
+  "colony": {
+    "ID": 1,
+    "name": "12 DE OCTUBRE"
+  },
+  "municipality": "AHOME",
+  "city": {
+    "ID": 38,
+    "name": "Los Mochis",
+    "stateName": "Sinaloa",
+    "countryName": "México"
+  },
+  "phones": [
+    {
+      "type": "celular",
+      "number": "6681110162"
+    },
+    {
+      "type": "casa",
+      "number": "6688"
+    },
+    {
+      "type": "oficina",
+      "number": "6688123317"
+    }
+  ],
+  "classification": {
+    "ID": 1,
+    "description": "PUBLICO EN GENERAL"
+  },
+  "vendorVehicles": {
+    "ID": 1,
+    "number": "1",
+    "firstName": "GABRIEL",
+    "paternalLastName": "CAMARGO",
+    "maternalLastName": "CRUZ"
+  },
+  "priceType": {
+    "ID": 1,
+    "description": "PUBLICO EN GENERAL"
+  },
+  "businessLine": {
+    "ID": 0,
+    "description": ""
+  },
+  "commercialLine": {
+    "ID": "5540014",
+    "description": ""
+  },
+  "nationalityCountryID": "MX",
+  "nationalityCountryName": "",
+  "observations": "BUEN CLIENTE",
+  "beneficialOwner": {
+    "personType": 0,
+    "firstNameOrCompanyName": "",
+    "paternalLastName": "",
+    "maternalLastName": "",
+    "RFC": "",
+    "CURP": "",
+    "birthDate": "1979-11-04",
+    "birthCountryID": "MX",
+    "birthCountryName": "",
+    "nationalityCountryID": "MX",
+    "nationalityCountryName": "",
+    "addressStreet": "",
+    "addressIntNumber": "",
+    "colonyName": "",
+    "municipality": "",
+    "cityName": "",
+    "stateName": "",
+    "countryName": "",
+    "postCode": "",
+    "phone1": "",
+    "phone2": "",
+    "email": "",
+    "commercialLine": {
+      "ID": "5540014",
+      "description": ""
+    },
+    "identification": {
+      "ID": 4,
+      "name": "Credencial para votar",
+      "number": "1234567890",
+      "other": "",
+      "authority": "Instituto Nacional Electoral"
+    },
+    "officialDocs": {
+      "ID": null,
+      "CURP": null,
+      "addreess": null,
+      "RFC": null
+    },
+    "company": {
+      "type": null,
+      "establishmentDate": null,
+      "publicPropRegDate": null,
+      "officialDocs": {
+        "incorpAct": false,
+        "taxPayerID": false,
+        "addreess": false,
+        "RFC": false
+      },
+      "legalRepresentative": {
+        "firstName": null,
+        "paternalLastName": null,
+        "maternalLastName": null,
+        "addressStreet": null,
+        "addressExtNumber": null,
+        "addressIntNumber": null,
+        "city": {
+          "ID": 38,
+          "name": "Los Mochis",
+          "stateName": "Sinaloa",
+          "countryName": "México"
+        },
+        "colonyName": null,
+        "municipality": null,
+        "postCode": null,
+        "RFC": null,
+        "CURP": null,
+        "powerDate": null,
+        "birthDate": null,
+        "phone1": null,
+        "phone2": null,
+        "identification": {
+          "ID": 4,
+          "name": "Credencial para votar",
+          "number": "1234567890",
+          "other": "",
+          "authority": "Instituto Nacional Electoral"
+        },
+        "officialDocs": {
+          "ID": false,
+          "CURP": false,
+          "addreess": false,
+          "RFC": false,
+          "power": false
+        }
+      },
+      "notary": {
+        "number": null,
+        "fullName": null,
+        "registryNumber": null,
+        "registryDate": null,
+        "deedNumber": null,
+        "deedDate": null,
+        "cityName": null,
+        "stateName": null,
+        "representative": {
+          "number": null,
+          "fullName": null,
+          "stateName": null,
+          "testimonyNumber": null
+        }
+      }
+    },
+    "references": {
+      "comm1FullName": "",
+      "comm1FullAddress": "",
+      "comm1Phone": "",
+      "comm2FullName": "",
+      "comm2FullAddress": "",
+      "comm2Phone": "",
+      "pers1FullName": "",
+      "pers1FullAddress": "",
+      "pers1Phone": "",
+      "pers2FullName": "",
+      "pers2FullAddress": "",
+      "pers2Phone": ""
+    }
+  }
+
 
 ## Objeto customer
 ```json
