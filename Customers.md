@@ -8,13 +8,25 @@ URL: http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer
   - dealerID: Numero entero correspondiente de la agencia
   - namesOrCompanyName: Nombre(s) de la persona o Razón Social de la empresa (no debe llevar regimen capital: SA, SA de CV, etc.)
   - paternalLastName: Apellido paterno de la persona
-  - maternalLastName:
+  - maternalLastName: Apellido materno de la persona
+
+* Datos requeridos:
+  - personType: 1=Persona Física, 2=Persona Física sin actividad empresarial, 3=Persona Moral
+
+EN CASO DE Persona Física
+  - names: Nombre(s)
+  - paternalLastName: "ZAMUDIO",
+  - maternalLastName: "CORONEL",
+  - gender: "MASCULINO",
+  - title: "MR.",
+  - CURP: "ZACJ791104HSLMRN05",
+  - birthDate: "1979-11-04",
 
 * Request:
 ```json
 {
-  "ID": 94500,
-  "number": "011228",
+  "ID": null,
+  "number": null,
   "personType": 2,
   "person": {
     "names": "JUAN CARLOS",
