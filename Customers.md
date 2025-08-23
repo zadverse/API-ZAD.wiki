@@ -18,34 +18,36 @@ URL: http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer
 
 * Datos requeridos:
   - `personType`: 1=Persona Física, 2=Persona Física sin actividad empresarial, 3=Persona Moral
+
   - EN CASO DE PERSONA FISICA:
     - `person.names`: Nombre(s)
     - `person.paternalLastName`: Apellido paterno
     - `person.maternalLastName`: Apellido materno
     - `person.CURP`: Clave Única de Registro de Población
     - `person.birthDate`: Fecha de nacimiento (AAAA-MM-DD)
-  - EN CASO DE PERSONA MORAL:
-    - 
-  - taxRegime.ID: ID del Régimen fiscal, en caso de no tenerlo disponible enviar taxRegime.description
-  - taxRegime.description": "REGIMEN SIMPLIFICADO DE CONFIANZA"
-  },
-  "RFC": "ZACJ791104GE5",
-  "email": "jczc22@hotmail.com",
-  "addressStreet": "FRANCISCO VILLA",
-  "addressExtNumber": "1222",
-  "addressIntNumber": "",
-  "postCode": "81271",
-  "colony": {
-    "ID": 1,
-    "name": "12 DE OCTUBRE"
-  },
-  "municipality": "AHOME",
-  "city": {
-    "ID": 38,
-    "name": "Los Mochis",
-    "stateName": "Sinaloa",
-    "countryName": "México"
-  },
+
+  - EN CASO DE PERSONA MORAL (Empresa):
+    - `company.name`: Razón Social de la empresa
+
+  - `taxRegime.ID`: (Ej. "616") ID del Régimen fiscal, en caso de no tenerlo disponible enviar taxRegime.description, 
+  - `taxRegime.description`: Descripción del régimen fiscal
+  - `RFC`: Registro Federal de Contribuyentes
+  - `email`: Correo electrónico
+  - `addressStreet`: Calle del domicilio
+  - `addressExtNumber`: Número Exterior del domicilio
+  - `addressIntNumber`: Número Interior del domicilio
+  - `postCode`: Código postal
+  - `colony.ID`: ID de la colonia, en caso de no contar con este dato, enviar `colony.name`
+  - `colony.name`: Nombre de la colonia
+  - `municipality`: Nombre del Municipio
+  - `city.ID`: ID de la ciudad de residencia, en caso de no contar con este dato enviar city.name, city.stateName y city.countryName
+  - `city.name`: Nombre de la ciudad
+  - `city.stateName`: Nombre del estado
+  - `city.countryName`: Nombre del país
+  - `phones`: Objeto de los télefonos del cliente
+    - `phones.type`: Dato fijo: celular,casa,oficina
+    - `phones.number`: Número de telefono (9999999999)
+
   "phones": [
     {
       "type": "celular",
