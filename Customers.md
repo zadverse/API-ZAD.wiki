@@ -19,25 +19,25 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer`
   - `personType`: 1=Persona Física, 2=Persona Física con actividad empresarial, 3=Persona Moral
 
   - EN CASO DE PERSONA FISICA:
-    - `person.firstName`: Nombre(s)
-    - `person.paternalLastName`: Apellido paterno
-    - `person.maternalLastName`: Apellido materno
-    - `person.gender`: (Opcional) Género del cliente, ej. "1" = Femenino, "2" = Masculino
-    - `person.title`: (Opcional) Título del cliente, ej. "Sr."
-    - `person.CURP`: Clave Única de Registro de Población
-    - `person.birthDate`: Fecha de nacimiento. Formato: AAAA-MM-DD
+    - `person.firstName`: Nombre(s) del cliente
+    - `person.paternalLastName`: Apellido paterno del cliente
+    - `person.maternalLastName`: Apellido materno del cliente
+    - `person.gender` (Opcional): Género del cliente, ej. "1" = Femenino, "2" = Masculino
+    - `person.title` (Opcional): Título del cliente, ej. "Sr."
+    - `person.CURP`: Clave Única de Registro de Población del cliente
+    - `person.birthDate`: Fecha de nacimiento del cliente (Formato: AAAA-MM-DD)
 
   - EN CASO DE PERSONA MORAL (Empresa):
     - `company.name`: Razón Social de la empresa
-    - `company.capitalRegimeID`: ID del Régimen capital de la empresa en l DMS, en caso de no contar con este dato enviar `company.capitalRegimeDescription`
+    - `company.capitalRegimeID`: ID del Régimen capital de la empresa en el DMS, en caso de no tenerlo enviar `company.capitalRegimeDescription`
     - `company.capitalRegimeDescription`: Descripción del Régimen capital de la empresa, ej. "SA DE CV"
-    - `contact`: Objeto del contacto de la persona moral
+    - `contact`: Objeto del contacto de la empresa
       - `contact.personType`: 1=Persona Física, 2=Persona Física con actividad empresarial
       - `contact.firstName`: Nombre(s) del contacto
       - `contact.paternalLastName`: Apellido paterno del contacto
       - `contact.maternalLastName`: Apellido materno del contacto
-      - `contact.gender`: (Opcional) Género del contacto, ej. "1" = Femenino, "2" = Masculino
-      - `contact.title`: (Opcional) Título del contacto, ej. "Sr."
+      - `contact.gender` (Opcional): Género del contacto, ej. "1" = Femenino, "2" = Masculino
+      - `contact.title` (Opcional): Título del contacto, ej. "Sr."
       - `contact.birthDate`: Fecha de nacimiento del contacto. Formato: AAAA-MM-DD
       - `contact.CURP`: Clave Única de Registro de Población del contacto
  
