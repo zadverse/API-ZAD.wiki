@@ -13,7 +13,8 @@ URL: http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer
 ## Método POST
 
 * Parametros:
-  - `dealerID`: Numero entero correspondiente de la agencia
+  - `dealerID`: ID correspondiente a la agencia donde se desea registrar el cliente.
+    - Este ID está disponible en el servicio `.../api/zad/dealers`
 
 * Datos requeridos:
   - `personType`: 1=Persona Física, 2=Persona Física sin actividad empresarial, 3=Persona Moral
