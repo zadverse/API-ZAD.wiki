@@ -107,21 +107,31 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
     - `person.birthDate`: Fecha de nacimiento del cliente (Formato: AAAA-MM-DD)
     - `person.birthCountryID`: ID del pais de nacimiento del cliente, ej: "MX". El caso de no tenerlo enviar `person.birthCountryName`
     - `person.birthCountryName`: Nombre del pais de nacimiento. Solo en caso de no tener `person.birthCountryID`
-
     - `postCode`: Código postal del cliente
     - `addressExtNumber`: Número Exterior del domicilio del cliente
-    - `foreignResidentOrVisitor`: Calle del domicilio del cliente
+    - `foreignResidentOrVisitor`: Se trata de Extranjero 1=Residente Temporal/Permanente o 2=Visitante
+    - `nationalityCountryID`: Clave del pais de nacionalidad, ej. "MX". En caso de no tenerla enviar `nationalityCountryName`
+    - `nationalityCountryName`: Nombre del pais de nacionalidad. Solo en caso de no tener `nationalityCountryID`
+    - `commercialLine.ID`: Clave de la Actividad Económica del cliente. En caso de no tenerlo enviar `commercialLine.description`
+    - `commercialLine.description`: Descripción de la Actividad Económica del cliente. Solo en caso de no tener `commercialLine.ID`
+
+  "commercialLine": {
+    "": "5540014",
+    "": ""
+  },
+    "identification": {
+      "ID": 4,
+      "name": "Credencial para votar",
+      "number": "1234567890",
+      "other": "",
+      "authority": "Instituto Nacional Electoral"
+    },
+
+  - EN CASO DE PERSONA MORAL (Empresa):
+    - 
 
 
-
-
-  - `addressIntNumber`: Número Interior del domicilio del cliente
-  - `colony.ID`: ID de la colonia del cliente. En caso de no contar con este dato, enviar `colony.name`
-  - `colony.name`: Nombre de la colonia del cliente (Solo en caso de no contar con `colony.ID`).
-  - `municipality`: Nombre del Municipio del cliente
-
-
-
+{
   "ID": 94500,
   "number": "011228",
   "personType": 2,
@@ -133,6 +143,9 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
     "title": "MR.",
     "CURP": "ZACJ791104HSLMRN05",
     "birthDate": "1979-11-04",
+    "birthCountryID": "MX",
+    "birthCountryName": "",
+    "foreignResidentOrVisitor": 1,
     "identification": {
       "ID": 4,
       "name": "Credencial para votar",
@@ -472,6 +485,7 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
       "pers2Phone": ""
     }
   }
+}
 
 
 ## Objeto customer
