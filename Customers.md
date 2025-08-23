@@ -23,10 +23,10 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer`
     - `person.firstName`: Nombre(s)
     - `person.paternalLastName`: Apellido paterno
     - `person.maternalLastName`: Apellido materno
-    - `person.CURP`: Clave Única de Registro de Población
-    - `person.birthDate`: Fecha de nacimiento (AAAA-MM-DD)
     - `person.gender`: (Opcional) Género del cliente, ej. "1" = Femenino, "2" = Masculino
     - `person.title`: (Opcional) Título del cliente, ej. "Sr."
+    - `person.CURP`: Clave Única de Registro de Población
+    - `person.birthDate`: Fecha de nacimiento. Formato: AAAA-MM-DD
 
   - EN CASO DE PERSONA MORAL (Empresa):
     - `company.name`: Razón Social de la empresa
@@ -37,32 +37,32 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer`
       - `contact.firstName`: Nombre(s) del contacto
       - `contact.paternalLastName`: Apellido paterno del contacto
       - `contact.maternalLastName`: Apellido materno del contacto
-      - `contact.gender`: del contacto
-      - `contact.title`: del contacto
-      - `contact.birthDate`: del contacto
-      - `contact.CURP`: del contacto
+      - `contact.gender`: (Opcional) Género del contacto, ej. "1" = Femenino, "2" = Masculino
+      - `contact.title`: (Opcional) Título del contacto, ej. "Sr."
+      - `contact.birthDate`: Fecha de nacimiento del contacto. Formato: AAAA-MM-DD
+      - `contact.CURP`: Clave Única de Registro de Población del contacto
  
-      - `contact.taxRegime.ID`: ID del Régimen fiscal. En caso de no tenerlo disponible enviar `taxRegime.description`, 
-      - `contact.taxRegime.description`: Descripción del régimen fiscal. Enviar en caso de no tener disponible `taxRegime.ID`
-      - `contact.RFC`: Registro Federal de Contribuyentes
-      - `contact.email`: Correo electrónico
-      - `contact.addressStreet`: Calle del domicilio
-      - `contact.addressExtNumber`: Número Exterior del domicilio
-      - `contact.addressIntNumber`: Número Interior del domicilio
-      - `contact.postCode`: Código postal
-      - `contact.colony.ID`: ID de la colonia. En caso de no contar con este dato, enviar `colony.name`
-      - `contact.colony.name`: Nombre de la colonia
-      - `contact.municipality`: Nombre del Municipio
-      - `contact.city.ID`: ID de la ciudad de residencia en el DMS. En caso de no contar con este dato enviar los siguientes 3 datos: `city.name`, `city.stateName` y `city.countryName`
-      - `contact.city.name`: Nombre de la ciudad. Enviar en caso de no tener disponible `city.ID`
-      - `contact.city.stateName`: Nombre del estado. Enviar en caso de no tener disponible `city.ID`
-      - `contact.city.countryName`: Nombre del país. Enviar en caso de no tener disponible `city.ID`
-      - `contact.phones`: Colección de los télefonos del cliente, enviar un objeto por cada teléfono del cliente
-        - `contact.phones.type`: Solo se aceptan "celular", "casa" y "oficina"
+      - `contact.taxRegime.ID`: ID del Régimen fiscal del contacto. En caso de no tenerlo disponible enviar `contact.taxRegime.description`, 
+      - `contact.taxRegime.description`: Descripción del régimen fiscal del contacto. Enviar en caso de no tener disponible `contact.taxRegime.ID`
+      - `contact.RFC`: Registro Federal de Contribuyentes del contacto
+      - `contact.email`: Correo electrónico del contacto
+      - `contact.addressStreet`: Calle del domicilio del contacto
+      - `contact.addressExtNumber`: Número Exterior del domicilio del contacto
+      - `contact.addressIntNumber`: Número Interior del domicilio del contacto
+      - `contact.postCode`: Código postal del contacto
+      - `contact.colony.ID`: ID de la colonia del contacto en el DMS. En caso de no contar con este dato, enviar `contact.colony.name`
+      - `contact.colony.name`: Nombre de la colonia del contacto
+      - `contact.municipality`: Nombre del Municipio del contacto
+      - `contact.city.ID`: ID de la ciudad de residencia del contacto en el DMS. En caso de no contar con este dato enviar los siguientes 3 datos: `contact.city.name`, `contact.city.stateName` y `contact.city.countryName`
+      - `contact.city.name`: Nombre de la ciudad del contacto. Enviar en caso de no tener disponible `contact.city.ID`
+      - `contact.city.stateName`: Nombre del estado del contacto. Enviar en caso de no tener disponible `contact.city.ID`
+      - `contact.city.countryName`: Nombre del país del contacto. Enviar en caso de no tener disponible `contact.city.ID`
+      - `contact.phones`: Colección de los télefonos del contacto, enviar un objeto por cada teléfono del cliente
+        - `contact.phones.type`: Solo se aceptan "celular", "casa" u "oficina"
         - `contact.phones.number`: Número de telefono a 10 dígitos (9999999999)
 
-  - `taxRegime.ID`: ID del Régimen fiscal. En caso de no tenerlo disponible enviar `taxRegime.description`, 
-  - `taxRegime.description`: Descripción del régimen fiscal. Enviar en caso de no tener disponible `taxRegime.ID`
+  - `taxRegime.ID`: ID del Régimen fiscal del cliente. En caso de no tenerlo disponible enviar `taxRegime.description`, 
+  - `taxRegime.description`: Descripción del régimen fiscal del cliente. Enviar en caso de no tener disponible `taxRegime.ID`
   - `RFC`: Registro Federal de Contribuyentes
   - `email`: Correo electrónico
   - `addressStreet`: Calle del domicilio
