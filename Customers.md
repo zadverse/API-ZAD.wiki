@@ -1,14 +1,14 @@
-## Servicio para registrar nuevos clientes en el DMS "ZAD Automotriz v2.X"
+## Servicio para registrar/modificar clientes en el DMS "ZAD Automotriz v2.X"
 
 URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer`
 
 ## Método GET
 
 * Parametros:
-  - `dealerID`: Numero entero correspondiente de la agencia
-  - `firstNameOrCompanyName`: Nombre(s) de la persona o Razón Social de la empresa (no debe llevar regimen capital: SA, SA de CV, etc.)
-  - `paternalLastName`: Apellido Paterno de la persona
-  - `maternalLastName`: Apellido Materno de la persona
+  - `dealerID`: Numero entero de la agencia
+  - `firstNameOrCompanyName`: Nombre(s) del cliente o Razón Social de la empresa (no debe llevar regimen capital: SA, SA de CV, etc.)
+  - `paternalLastName`: Apellido Paterno del cliente
+  - `maternalLastName`: Apellido Materno del cliente
 
 ## Método POST
 
@@ -31,29 +31,29 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer`
     - `company.capitalRegimeID`: ID del Régimen capital de la empresa en l DMS, en caso de no contar con este dato enviar `company.capitalRegimeDescription`
     - `company.capitalRegimeDescription`: Descripción del Régimen capital de la empresa, ej. "SA DE CV"
 
-  - `taxRegime.ID`: ID del Régimen fiscal, en caso de no tenerlo disponible enviar `taxRegime.description`, 
-  - `taxRegime.description`: Descripción del régimen fiscal
+  - `taxRegime.ID`: ID del Régimen fiscal. En caso de no tenerlo disponible enviar `taxRegime.description`, 
+  - `taxRegime.description`: Descripción del régimen fiscal. Enviar en caso de no tener disponible `taxRegime.ID`
   - `RFC`: Registro Federal de Contribuyentes
   - `email`: Correo electrónico
   - `addressStreet`: Calle del domicilio
   - `addressExtNumber`: Número Exterior del domicilio
   - `addressIntNumber`: Número Interior del domicilio
   - `postCode`: Código postal
-  - `colony.ID`: ID de la colonia, en caso de no contar con este dato, enviar `colony.name`
+  - `colony.ID`: ID de la colonia. En caso de no contar con este dato, enviar `colony.name`
   - `colony.name`: Nombre de la colonia
   - `municipality`: Nombre del Municipio
-  - `city.ID`: ID de la ciudad de residencia en el DMS, en caso de no contar con este dato enviar los siguientes 3 datos: `city.name`, `city.stateName` y `city.countryName`
-  - `city.name`: Nombre de la ciudad
-  - `city.stateName`: Nombre del estado
-  - `city.countryName`: Nombre del país
-  - `phones`: Colección de los télefonos del cliente
-    - `phones.type`: Dato fijo: celular,casa,oficina
-    - `phones.number`: Número de telefono (9999999999)
-  - `vendorVehicles.ID`: ID del asesor en el DMS, en caso de no contar con este dato enviar `vendorVehicles.number`
-  - `vendorVehicles.number`: Número de asesor en el DMS, en caso de no contar con este dato ni con `vendorVehicles.ID` enviar `vendorVehicles.firstName`, `vendorVehicles.paternalLastName` y `vendorVehicles.maternalLastName`.
-  - `vendorVehicles.firstName`: Nombre(s) del asesor
-  - `vendorVehicles.paternalLastName`: Apellido Paterno del asesor (Obligatorio al menos un apellido)
-  - `vendorVehicles.maternalLastName`: Apellido Materno del asesor (Obligatorio al menos un apellido)
+  - `city.ID`: ID de la ciudad de residencia en el DMS. En caso de no contar con este dato enviar los siguientes 3 datos: `city.name`, `city.stateName` y `city.countryName`
+  - `city.name`: Nombre de la ciudad. Enviar en caso de no tener disponible `city.ID`
+  - `city.stateName`: Nombre del estado. Enviar en caso de no tener disponible `city.ID`
+  - `city.countryName`: Nombre del país. Enviar en caso de no tener disponible `city.ID`
+  - `phones`: Colección de los télefonos del cliente, enviar un objeto por cada teléfono del cliente
+    - `phones.type`: Solo se aceptan "celular", "casa" y "oficina"
+    - `phones.number`: Número de telefono a 10 dígitos (9999999999)
+  - `vendorVehicles.ID`: ID del asesor en el DMS. En caso de no tenerlo enviar `vendorVehicles.number`
+  - `vendorVehicles.number`: Número de asesor en el DMS, en caso de no tenerlo ni `vendorVehicles.ID` enviar `vendorVehicles.firstName`, `vendorVehicles.paternalLastName` y `vendorVehicles.maternalLastName`.
+  - `vendorVehicles.firstName`: Nombre(s) del asesor. Enviar en caso de no tener `vendorVehicles.ID` o `vendorVehicles.number`
+  - `vendorVehicles.paternalLastName`: Apellido Paterno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener `vendorVehicles.ID` o `vendorVehicles.number`
+  - `vendorVehicles.maternalLastName`: Apellido Materno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener `vendorVehicles.ID` o `vendorVehicles.number`
 
 * Request:
 ```json
