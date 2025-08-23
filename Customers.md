@@ -11,16 +11,76 @@ URL: http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer
   - **maternalLastName**: Apellido materno de la persona
 
 * Datos requeridos:
-  - personType: 1=Persona Física, 2=Persona Física sin actividad empresarial, 3=Persona Moral
+  - _personType_: 1=Persona Física, 2=Persona Física sin actividad empresarial, 3=Persona Moral
+  - EN CASO DE PERSONA FISICA:
+    - _person.names_: Nombre(s)
+    - _person.paternalLastName_: Apellido paterno
+    - _person.maternalLastName_: Apellido materno
+    - person.CURP: Clave Única de Registro de Población
+    - person.birthDate: Fecha de nacimiento
+  - EN CASO DE PERSONA MORAL:
 
-EN CASO DE Persona Física
-  - names: Nombre(s)
-  - paternalLastName: "ZAMUDIO",
-  - maternalLastName: "CORONEL",
-  - gender: "MASCULINO",
-  - title: "MR.",
-  - CURP: "ZACJ791104HSLMRN05",
-  - birthDate: "1979-11-04",
+  - taxRegime.ID: ID del Régimen fiscal, en caso de no tenerlo disponible enviar taxRegime.description
+  - taxRegime.description": "REGIMEN SIMPLIFICADO DE CONFIANZA"
+  },
+  "RFC": "ZACJ791104GE5",
+  "email": "jczc22@hotmail.com",
+  "addressStreet": "FRANCISCO VILLA",
+  "addressExtNumber": "1222",
+  "addressIntNumber": "",
+  "postCode": "81271",
+  "colony": {
+    "ID": 1,
+    "name": "12 DE OCTUBRE"
+  },
+  "municipality": "AHOME",
+  "city": {
+    "ID": 38,
+    "name": "Los Mochis",
+    "stateName": "Sinaloa",
+    "countryName": "México"
+  },
+  "phones": [
+    {
+      "type": "celular",
+      "number": "6681110162"
+    },
+    {
+      "type": "casa",
+      "number": "6688"
+    },
+    {
+      "type": "oficina",
+      "number": "6688123317"
+    }
+  ],
+  "classification": {
+    "ID": 1,
+    "description": "PUBLICO EN GENERAL"
+  },
+  "vendorVehicles": {
+    "ID": 1,
+    "names": "GABRIEL",
+    "paternalLastName": "CAMARGO",
+    "maternalLastName": "CRUZ"
+  },
+  "priceType": {
+    "ID": 1,
+    "description": "PUBLICO EN GENERAL"
+  },
+  "businessLine": {
+    "ID": 0,
+    "description": ""
+  },
+  "commercialLine": {
+    "ID": "5540014",
+    "description": ""
+  },
+  "nationalityCountryID": "MX",
+  "nationalityCountryName": "",
+  "observations": "BUEN CLIENTE",
+
+
 
 * Request:
 ```json
