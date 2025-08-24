@@ -36,7 +36,7 @@ Se requiere un body del objeto [customer](https://github.com/JCZamudio22/API-ZAD
     - `company.name`: Razón Social de la empresa
     - `company.capitalRegimeID`: ID del Régimen capital de la empresa en el DMS, en caso de no tenerlo enviar `company.capitalRegimeDescription`
     - `company.capitalRegimeDescription`: Descripción del Régimen capital de la empresa, ej. "SA DE CV"
-    - `contact`: Objeto del contacto de la empresa
+    - `contact`: OBJETO del contacto de la empresa
       - `contact.personType`: 1=Persona Física, 2=Persona Física con actividad empresarial
       - `contact.firstName`: Nombre(s) del contacto
       - `contact.paternalLastName`: Apellido Paterno del contacto
@@ -148,7 +148,7 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
     - `company.establishmentDate`: Fecha de constitución o establecimiento de la empresa
     - `company.publicPropRegDate`: Fecha del Registro público de la propiedad de la empresa
     - `company.foreignEstablishmentDate`: Fecha de establecimiento de la empresa extranjera
-    - `legalRepresentative`: Objeto para el Representante Legal de la empresa    
+    - `legalRepresentative`: OBJETO para el Representante Legal de la empresa    
       - `legalRepresentative.firstName`: Nombre(s) del Representante Legal
       - `legalRepresentative.paternalLastName`: Apellido Paterno del Representante Legal
       - `legalRepresentative.maternalLastName`: Apellido Materno del Representante Legal
@@ -178,7 +178,7 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
         - `legalRepresentative.officialDocs.taxPayerID`: Cédula de indentificación fiscal
         - `legalRepresentative.officialDocs.addreess`: Comprobante de domicilio
         - `legalRepresentative.officialDocs.RFC`: Constancia de inscripción en el Registro Federal de Contribuyentes
-    - `notary`: Objeto para los Datos Notariales de la empresa
+    - `notary`: OBJETO para los Datos Notariales de la empresa
       - `notary.number`: Número del notario de la empresa
       - `notary.fullName`: Nombre del notario de la empresa
       - `notary.registryNumber`: Número de Registro del notario de la empresa
@@ -188,11 +188,11 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
       - `notary.cityName`: Ciudad del notario de la empresa
       - `notary.stateName`: Estado del notario de la empresa
       - `notary.representative`: OBJETO del representante del notario
-        - `notary.representative`: Número del representante del notario
-        - `notary.fullName`: Nombre completo del representante del notario
-        - `notary.stateName`: Estado del representante del notario
-        - `notary.testimonyNumber`: Testimonio Notarial del representante del notario
-    - `publicServant`: Objeto para el Funcionario o Servidor público del sistema financiero
+        - `notary.representative.number`: Número del representante del notario
+        - `notary.representative.fullName`: Nombre completo del representante del notario
+        - `notary.representative.stateName`: Estado del representante del notario
+        - `notary.representative.testimonyNumber`: Testimonio Notarial del representante del notario
+    - `publicServant`: OBJETO para el Funcionario o Servidor público del sistema financiero
       - `publicServant.firstName`: Nombre(s)
       - `publicServant.paternalLastName`: Apellido Paterno
       - `publicServant.maternalLastName`: Apellido Materno
@@ -224,7 +224,7 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
       - `references.pers2FullName`: Nombre completo Referencia Personal  #2
       - `references.pers2FullAddress`: Nombre completo Referencia Personal  #2
       - `references.pers2Phone`: Nombre completo Referencia Personal  #2
-  - `beneficialOwner`: OBJETO para el Dueño Beneficiario
+  - `beneficialOwner`: OBJETO Dueño Beneficiario
     - `beneficialOwner.personType`: 1=Persona Física, 2=Persona Física con actividad empresarial, 3=Persona Moral
     - `beneficialOwner.firstNameOrCompanyName`: 
     - `beneficialOwner.paternalLastName`: 
@@ -283,7 +283,6 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
           - `beneficialOwner.company.legalRepresentative.stateName`: Nombre del Estado
           - `beneficialOwner.company.legalRepresentative.countryName`: Nombre del país
         - `beneficialOwner.company.legalRepresentative.colonyName`: Nombre de la colonia
-
         - `beneficialOwner.company.legalRepresentative.municipality`: Nombre del municipio
         - `beneficialOwner.company.legalRepresentative.postCode`: Código postal
         - `beneficialOwner.company.legalRepresentative.RFC`: RFC
@@ -306,38 +305,31 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
           - `beneficialOwner.company.legalRepresentative.officialDocs.power`: Carta poder
       - `beneficialOwner.company.notary`: OBJETO Datos notariales del Dueño beneficiario
         - `beneficialOwner.company.notary.number`: Número del notario
-      - `beneficialOwner.company.notary.fullName`: Nombre del notario
-      - `beneficialOwner.company.notary.registryNumber`: Número de Registro del notario
-      - `beneficialOwner.company.notary.registryDate`: Fecha del Registro del notario
-      - `beneficialOwner.company.notary.deedNumber`: Número de Escritura del notario
-      - `beneficialOwner.company.notary.deedDate`: Fecha de Escritura del notario
-      - `beneficialOwner.company.notary.cityName`: Ciudad del notario
-      - `beneficialOwner.company.notary.stateName`: Estado del notario
-      - `beneficialOwner.company.notary.representative`: OBJETO del representante del notario
-        - `beneficialOwner.company.notary.representative`: Número del representante del notario
-        - `beneficialOwner.company.notary.fullName`: Nombre completo del representante del notario
-        - `beneficialOwner.company.notary.stateName`: Estado del representante del notario
-        - `beneficialOwner.company.notary.testimonyNumber`: Testimonio Notarial del representante del notario
-  
-
-
-    "references": {
-      "comm1FullName": "",
-      "comm1FullAddress": "",
-      "comm1Phone": "",
-      "comm2FullName": "",
-      "comm2FullAddress": "",
-      "comm2Phone": "",
-      "pers1FullName": "",
-      "pers1FullAddress": "",
-      "pers1Phone": "",
-      "pers2FullName": "",
-      "pers2FullAddress": "",
-      "pers2Phone": ""
-    }
-  }
-
-
+        - `beneficialOwner.company.notary.fullName`: Nombre del notario
+        - `beneficialOwner.company.notary.registryNumber`: Número de Registro del notario
+        - `beneficialOwner.company.notary.registryDate`: Fecha del Registro del notario
+        - `beneficialOwner.company.notary.deedNumber`: Número de Escritura del notario
+        - `beneficialOwner.company.notary.deedDate`: Fecha de Escritura del notario
+        - `beneficialOwner.company.notary.cityName`: Ciudad del notario
+        - `beneficialOwner.company.notary.stateName`: Estado del notario
+        - `beneficialOwner.company.notary.representative`: OBJETO del representante del notario
+          - `beneficialOwner.company.notary.representative.number`: Número del representante del notario
+          - `beneficialOwner.company.notary.representative.fullName`: Nombre completo del representante del notario
+          - `beneficialOwner.company.notary.representative.stateName`: Estado del representante del notario
+          - `beneficialOwner.company.notary.representative.testimonyNumber`: Testimonio Notarial del representante del notario
+    - `beneficialOwner.references`: OBJETO para Referencias Comerciales y/o Personales del Dueño beneficiario
+      - `beneficialOwner.references.comm1FullName`: Nombre completo Referencia Comercial #1
+      - `beneficialOwner.references.comm1FullAddress`: Nombre completo Referencia Comercial #1
+      - `beneficialOwner.references.comm1Phone`: Nombre completo Referencia Comercial #1
+      - `beneficialOwner.references.comm2FullName`: Nombre completo Referencia Comercial #2
+      - `beneficialOwner.references.comm2FullAddress`: Nombre completo Referencia Comercial #2
+      - `beneficialOwner.references.comm2Phone`: Nombre completo Referencia Comercial #2
+      - `beneficialOwner.references.pers1FullName`: Nombre completo Referencia Personal #1
+      - `beneficialOwner.references.pers1FullAddress`: Nombre completo Referencia Personal  #1
+      - `beneficialOwner.references.pers1Phone`: Nombre completo Referencia Personal  #1
+      - `beneficialOwner.references.pers2FullName`: Nombre completo Referencia Personal  #2
+      - `beneficialOwner.references.pers2FullAddress`: Nombre completo Referencia Personal  #2
+      - `beneficialOwner.references.pers2Phone`: Nombre completo Referencia Personal  #2
 
 ## Objeto customer
 ```json
