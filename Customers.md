@@ -6,36 +6,36 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer`
 
 El método regresa una colección del objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#objeto-customer)
 
-* Parametros:
+* Parámetros:
   - `dealerID`: ID de la agencia (Este ID está disponible en el servicio `.../api/zad/dealers`)
-  - `firstNameOrCompanyName`: Nombre(s) del cliente o Razón Social de la empresa (no debe llevar regimen capital: SA, SA de CV, etc.)
+  - `firstNameOrCompanyName`: Nombre(s) del cliente o Razón Social de la empresa (no debe llevar Régimen Capital: SA, SA de CV, etc.)
   - `paternalLastName`: Apellido Paterno del cliente
   - `maternalLastName`: Apellido Materno del cliente
 
 ## Método POST
 
-Se requiere un body del objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#objeto-customer), solo con los datos requeridos.
+Enviar en el body el objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#objeto-customer), solo con los datos requeridos.
 
-* Parametros:
-  - `dealerID`: ID de la agencia donde se desea registrar el cliente. (Este ID está disponible en el servicio `.../api/zad/dealers`)
+* Parámetros:
+  - `dealerID`: ID de la agencia donde se registra el cliente. (Este ID está disponible en el servicio `.../api/zad/dealers`)
 
 * Datos requeridos:
 
   - `personType`: 1=Persona Física, 2=Persona Física con actividad empresarial, 3=Persona Moral
 
   - EN CASO DE PERSONA FISICA:
-    - `person.firstName`: Nombre(s) del cliente
-    - `person.paternalLastName`: Apellido paterno del cliente
-    - `person.maternalLastName`: Apellido materno del cliente
-    - `person.gender` (Opcional): Género del cliente, ej. "1" = Femenino, "2" = Masculino
-    - `person.title` (Opcional): Título del cliente, ej. "Sr."
-    - `person.CURP`: Clave Única de Registro de Población del cliente
-    - `person.birthDate`: Fecha de nacimiento del cliente (Formato: AAAA-MM-DD)
+    - `person.firstName`: Nombre(s)
+    - `person.paternalLastName`: Apellido paterno
+    - `person.maternalLastName`: Apellido materno
+    - `person.gender` (Opcional): Género, ej. "1" = Femenino, "2" = Masculino
+    - `person.title` (Opcional): Título, ej. "Sr."
+    - `person.CURP`: Clave Única de Registro de Población
+    - `person.birthDate`: Fecha de nacimiento (Formato: AAAA-MM-DD)
 
   - EN CASO DE PERSONA MORAL (Empresa):
-    - `company.name`: Razón Social de la empresa
-    - `company.capitalRegimeID`: ID del Régimen capital de la empresa en el DMS, en caso de no tenerlo enviar `company.capitalRegimeDescription`
-    - `company.capitalRegimeDescription`: Descripción del Régimen capital de la empresa, ej. "SA DE CV"
+    - `company.name`: Razón Social
+    - `company.capitalRegimeID`: ID del Régimen capital en el DMS, en caso de no tenerlo enviar `company.capitalRegimeDescription`
+    - `company.capitalRegimeDescription`: Descripción del Régimen capital, ej. "SA DE CV"
     - `company.contact`: OBJETO del contacto de la empresa
       - `company.contact.personType`: 1=Persona Física, 2=Persona Física con actividad empresarial
       - `company.contact.firstName`: Nombre(s) del contacto
@@ -44,58 +44,57 @@ Se requiere un body del objeto [customer](https://github.com/JCZamudio22/API-ZAD
       - `company.contact.gender` (Opcional): Género del contacto, ej. "1" = Femenino, "2" = Masculino
       - `company.contact.title` (Opcional): Título del contacto, ej. "Sr."
       - `company.contact.birthDate`: Fecha de nacimiento del contacto. Formato: AAAA-MM-DD
-      - `company.contact.CURP`: Clave Única de Registro de Población del contacto
-      - `company.contact.taxRegime`: OBJETO del Régimen fiscal del contacto
-        - `company.contact.taxRegime.ID`: ID del Régimen fiscal del contacto. En caso de no tenerlo disponible enviar `company.contact.taxRegime.description`, 
-        - `company.contact.taxRegime.description`: Descripción del régimen fiscal del contacto. Enviar en caso de no tener disponible `company.contact.taxRegime.ID`
-      - `company.contact.RFC`: Registro Federal de Contribuyentes del contacto
+      - `company.contact.CURP`: CURP del contacto
+      - `company.contact.taxRegime`: OBJETO del Régimen Fiscal del contacto
+        - `company.contact.taxRegime.ID`: ID del Régimen Fiscal del contacto. En caso de no tenerlo enviar `company.contact.taxRegime.description`, 
+        - `company.contact.taxRegime.description`: Descripción del régimen fiscal del contacto. Solo en caso de no tener `company.contact.taxRegime.ID`
+      - `company.contact.RFC`: RFC del contacto
       - `company.contact.email`: Correo electrónico del contacto
       - `company.contact.addressStreet`: Calle del domicilio del contacto
       - `company.contact.addressExtNumber`: Número Exterior del domicilio del contacto
       - `company.contact.addressIntNumber`: Número Interior del domicilio del contacto
       - `company.contact.postCode`: Código postal del contacto
-      - `company.contact.colony.ID`: ID de la colonia del contacto en el DMS. En caso de no contar con este dato, enviar `company.contact.colony.name`
+      - `company.contact.colony.ID`: ID de la colonia del contacto en el DMS. En caso de no tenerlo enviar `company.contact.colony.name`
       - `company.contact.colony.name`: Nombre de la colonia del contacto
       - `company.contact.municipality`: Nombre del Municipio del contacto
       - `company.contact.city`: OBJETO Ciudad del contacto
-        - `company.contact.city.ID`: ID de la ciudad de residencia del contacto en el DMS. En caso de no contar con este dato enviar los siguientes 3 datos: `company.contact.city.name`, `company.contact.city.stateName` y `company.contact.city.countryName`
-        - `company.contact.city.name`: Nombre de la ciudad del contacto. Enviar en caso de no tener disponible `company.contact.city.ID`
-        - `company.contact.city.stateName`: Nombre del estado del contacto. Enviar en caso de no tener disponible `company.contact.city.ID`
-        - `company.contact.city.countryName`: Nombre del país del contacto. Enviar en caso de no tener disponible `company.contact.city.ID`
+        - `company.contact.city.ID`: ID de la ciudad del contacto en el DMS. En caso de no tenerlo enviar los siguientes 3 datos: `company.contact.city.name`, `company.contact.city.stateName` y `company.contact.city.countryName`
+        - `company.contact.city.name`: Nombre de la ciudad del contacto. Enviar en caso de no tener `company.contact.city.ID`
+        - `company.contact.city.stateName`: Nombre del estado del contacto. Enviar en caso de no tener `company.contact.city.ID`
+        - `company.contact.city.countryName`: Nombre del país del contacto. Enviar en caso de no tener `company.contact.city.ID`
       - `company.contact.phones`: Colección de los télefonos del contacto, enviar un objeto por cada teléfono del cliente
         - `company.contact.phones.type`: Solo se aceptan "celular", "casa" u "oficina"
         - `company.contact.phones.number`: Número de telefono a 10 dígitos (9999999999)
-
   - `taxRegime`: OBJETO del Régimen fiscal del cliente
-    - `taxRegime.ID`: ID del Régimen fiscal del cliente. En caso de no tenerlo disponible enviar `taxRegime.description`, 
+    - `taxRegime.ID`: ID del Régimen fiscal del cliente. En caso de no tenerlo enviar `taxRegime.description`, 
     - `taxRegime.description`: Descripción del régimen fiscal del cliente. Enviar en caso de no tener disponible `taxRegime.ID`
-  - `RFC`: Registro Federal de Contribuyentes del cliente
+  - `RFC`: RFC del cliente
   - `email`: Correo electrónico del cliente
   - `addressStreet`: Calle del domicilio del cliente
   - `addressExtNumber`: Número Exterior del domicilio del cliente
   - `addressIntNumber`: Número Interior del domicilio del cliente
   - `postCode`: Código postal del cliente
-  - `colony.ID`: ID de la colonia del cliente. En caso de no contar con este dato, enviar `colony.name`
+  - `colony.ID`: ID de la colonia del cliente. En caso de no tenerlo enviar `colony.name`
   - `colony.name`: Nombre de la colonia del cliente (Solo en caso de no contar con `colony.ID`).
   - `municipality`: Nombre del Municipio del cliente
   - `city`: OBJETO de la ciudad del cliente
-    - `city.ID`: ID de la ciudad de residencia del cliente en el DMS. En caso de no contar con este dato enviar los siguientes 3 datos: `city.name`, `city.stateName` y `city.countryName`
-    - `city.name`: Nombre de la ciudad del cliente. Enviar en caso de no tener disponible `city.ID`
-    - `city.stateName`: Nombre del estado del cliente. Enviar en caso de no tener disponible `city.ID`
-    - `city.countryName`: Nombre del país del cliente. Enviar en caso de no tener disponible `city.ID`
+    - `city.ID`: ID de la ciudad del cliente en el DMS. En caso de no tenerlo enviar estos 3 datos: `city.name`, `city.stateName` y `city.countryName`
+    - `city.name`: Nombre de la ciudad del cliente. Enviar en caso de no tener `city.ID`
+    - `city.stateName`: Nombre del estado del cliente. Enviar en caso de no tener `city.ID`
+    - `city.countryName`: Nombre del país del cliente. Enviar en caso de no tener `city.ID`
   - `phones`: Colección de los télefonos del cliente, enviar un objeto por cada teléfono del cliente
     - `phones.type`: Solo se aceptan "celular", "casa" y "oficina"
     - `phones.number`: Número de telefono a 10 dígitos (9999999999)
   - `vendorVehicles`: OBJETO del Asesor
     - `vendorVehicles.ID`: ID del asesor en el DMS. En caso de no tenerlo enviar `vendorVehicles.number`
-    - `vendorVehicles.number`: Número de asesor en el DMS, en caso de no tenerlo ni `vendorVehicles.ID` enviar `vendorVehicles.firstName`, `vendorVehicles.paternalLastName` y `vendorVehicles.maternalLastName`.
+    - `vendorVehicles.number`: Número de asesor en el DMS, en caso de no tenerlo ni `vendorVehicles.ID` enviar estos 3 datos `vendorVehicles.firstName`, `vendorVehicles.paternalLastName` y `vendorVehicles.maternalLastName`.
     - `vendorVehicles.firstName`: Nombre(s) del asesor. Enviar en caso de no tener `vendorVehicles.ID` o `vendorVehicles.number`
     - `vendorVehicles.paternalLastName`: Apellido Paterno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener `vendorVehicles.ID` o `vendorVehicles.number`
     - `vendorVehicles.maternalLastName`: Apellido Materno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener `vendorVehicles.ID` o `vendorVehicles.number`
 
 ## Método PUT
 
-Se requiere un body del objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#objeto-customer), solo con los datos requeridos.
+Enviar en el body el objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#objeto-customer), con los datos requeridos.
 
 * Parametros:
   - `dealerID`: ID de la agencia donde se desea actualizar el cliente. (Este ID está disponible en el servicio `.../api/zad/dealers`)
@@ -104,7 +103,7 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
 
 * Datos requeridos:
 
-  - `ID`: ID del cliente en el DMS a actualizar
+  - `ID`: ID del cliente en el DMS
   - `nationalityCountryID`: Clave del pais de nacionalidad, ej. "MX". En caso de no tenerla enviar `nationalityCountryName`
   - `nationalityCountryName`: Nombre del pais de nacionalidad. Solo en caso de no tener `nationalityCountryID`
   - `commercialLine`: OBJETO de la Actividad Económica del cliente
@@ -113,17 +112,17 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
 
   - EN CASO DE PERSONA FISICA:
 
-    - `postCode`: Código postal del cliente
-    - `addressExtNumber`: Número Exterior del domicilio del cliente
+    - `postCode`: Código postal
+    - `addressExtNumber`: Número Exterior del domicilio
     - `foreignResidentOrVisitor`: Se trata de Extranjero 1=Residente Temporal/Permanente o 2=Visitante
-    - `identification`: OBJETO del tipo de identificación del cliente
-      - `identification.ID`: ID del tipo de identificación del cliente
-      - `identification.name`: Nombre del tipo de identificación del cliente
-      - `identification.number`: Número de identificación del cliente
-      - `identification.other`: Otro tipo de identificación del cliente, en caso de no estar en la lista de `identification.name`
-      - `identification.authority`: Autordad emisora del tipo de identificación del cliente
+    - `identification`: OBJETO del tipo de identificación
+      - `identification.ID`: ID del tipo de identificación
+      - `identification.name`: Nombre del tipo de identificación
+      - `identification.number`: Número de identificación
+      - `identification.other`: Otro tipo de identificación, en caso de no estar en la lista de `identification.name`
+      - `identification.authority`: Autordad emisora del tipo de identificación
     - `person`: OBJETO Persona Física
-      - `person.CURP`: Clave Única de Registro de Población del cliente
+      - `person.CURP`: CURP
       - `person.birthDate`: Fecha de nacimiento del cliente (Formato: AAAA-MM-DD)
       - `person.birthCountryID`: ID del pais de nacimiento del cliente, ej: "MX". El caso de no tenerlo enviar `person.birthCountryName`
       - `person.birthCountryName`: Nombre del pais de nacimiento. Solo en caso de no tener `person.birthCountryID`
@@ -132,31 +131,31 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
         - `person.officialDocs.CURP`: CURP
         - `person.officialDocs.addreess`: Comprobante de domicilio
         - `person.officialDocs.RFC`: RFC
-      - `person.references`: OBJETO para Referencias Comerciales y/o Personales
+      - `person.references`: OBJETO Referencias Comerciales y/o Personales
         - `person.references.comm1FullName`: Nombre completo Referencia Comercial #1
-        - `person.references.comm1FullAddress`: Nombre completo Referencia Comercial #1
-        - `person.references.comm1Phone`: Nombre completo Referencia Comercial #1
+        - `person.references.comm1FullAddress`: Domicilio completo Referencia Comercial #1
+        - `person.references.comm1Phone`: Teléfono a 10 digitos Referencia Comercial #1
         - `person.references.comm2FullName`: Nombre completo Referencia Comercial #2
-        - `person.references.comm2FullAddress`: Nombre completo Referencia Comercial #2
-        - `person.references.comm2Phone`: Nombre completo Referencia Comercial #2
+        - `person.references.comm2FullAddress`: Domicilio completo Referencia Comercial #2
+        - `person.references.comm2Phone`: Teléfono a 10 digitos Referencia Comercial #2
         - `person.references.pers1FullName`: Nombre completo Referencia Personal #1
-        - `person.references.pers1FullAddress`: Nombre completo Referencia Personal  #1
-        - `person.references.pers1Phone`: Nombre completo Referencia Personal  #1
+        - `person.references.pers1FullAddress`: Domicilio completo Referencia Personal  #1
+        - `person.references.pers1Phone`: Teléfono a 10 digitos Referencia Personal  #1
         - `person.references.pers2FullName`: Nombre completo Referencia Personal  #2
-        - `person.references.pers2FullAddress`: Nombre completo Referencia Personal  #2
-        - `person.references.pers2Phone`: Nombre completo Referencia Personal  #2
+        - `person.references.pers2FullAddress`: Domicilio completo Referencia Personal  #2
+        - `person.references.pers2Phone`: Teléfono a 10 digitos Referencia Personal  #2
 
   - EN CASO DE PERSONA MORAL (Empresa):
 
-    - `nationalityID`: Nacionalidad de la empresa, 1=Mexicana, 2=Extranjera. En caso de no tenerlo enviar `nationalityName`
-    - `nationalityName`: Nombre de la Nacionalidad de la empresa, Mexicana o Extranjera
+    - `nationalityID`: ID de la Nacionalidad de la empresa, 1=Mexicana, 2=Extranjera. En caso de no tenerlo enviar `nationalityName`
+    - `nationalityName`: Nombre de la Nacionalidad de la empresa (Mexicana o Extranjera)
     - `company`: OBJETO Persona Moral
       - `company.typeID`: ID del Tipo de empresa. En caso de no tenerlo enviar `company.typeDescription`
       - `company.typeDescription`: Descripción del Tipo de empresa, ej "Sociedad Mercantiles o Civiles". Solo en caso de no tener `company.typeID`
-      - `company.establishmentDate`: Fecha de constitución o establecimiento de la empresa
-      - `company.publicPropRegDate`: Fecha del Registro público de la propiedad de la empresa
+      - `company.establishmentDate`: Fecha de constitución
+      - `company.publicPropRegDate`: Fecha del Registro Público de la Propiedad
       - `company.foreignEstablishmentDate`: Fecha de establecimiento de la empresa extranjera
-      - `company.legalRepresentative`: OBJETO para el Representante Legal de la empresa    
+      - `company.legalRepresentative`: OBJETO para el Representante Legal de la empresa
         - `company.legalRepresentative.firstName`: Nombre(s) del Representante Legal
         - `company.legalRepresentative.paternalLastName`: Apellido Paterno del Representante Legal
         - `company.legalRepresentative.maternalLastName`: Apellido Materno del Representante Legal
