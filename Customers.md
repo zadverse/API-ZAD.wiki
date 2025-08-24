@@ -162,12 +162,32 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
       - `notary.deedDate`: Fecha de Escritura del notario de la empresa
       - `notary.cityName`: Ciudad del notario de la empresa
       - `notary.stateName`: Estado del notario de la empresa
+      - `notary.representative`: OBJETO del representante del notario
+        - `notary.representative`: Número del representante del notario
+        - `notary.fullName`: NOmbre completo del representante del notario
+        - `notary.stateName`: Estado del representante del notario
+        - `notary.testimonyNumber`: Testimonio Notarial del representante del notario
+    - `publicServant`: Objeto para el Funcionario o Servidor público del sistema financiero
+      - `publicServant.firstName`: Objeto para el Funcionario o Servidor público del sistema financiero
+      - `publicServant.paternalLastName`: Objeto para el Funcionario o Servidor público del sistema financiero
+      - `publicServant.maternalLastName`: Objeto para el Funcionario o Servidor público del sistema financiero
+      - `publicServant.RFC`: Objeto para el Funcionario o Servidor público del sistema financiero
+      - `publicServant.CURP`: Objeto para el Funcionario o Servidor público del sistema financiero
+      - `publicServant.birthDate`: Objeto para el Funcionario o Servidor público del sistema financiero
 
-      "representative": {
-        "number": null,
-        "fullName": null,
-        "stateName": null,
-        "testimonyNumber": null
+    "": {
+      "": null,
+      "": null,
+      "": null,
+      "": null,
+      "": null,
+      "": null,
+      "identification": {
+        "ID": 4,
+        "name": "Credencial para votar",
+        "number": "1234567890",
+        "other": "",
+        "authority": "Instituto Nacional Electoral"
       }
 {
   "ID": 94500,
