@@ -13,6 +13,7 @@ Request body
   "vehicleID": 20,
   "VIN": "3GCPD9EKXPG338092",
   "vendorID": 7,
+  "vendorNumber": 1,
   "reserve": true
 }
 ```
