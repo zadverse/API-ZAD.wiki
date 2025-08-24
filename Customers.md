@@ -46,22 +46,22 @@ Se requiere un body del objeto [customer](https://github.com/JCZamudio22/API-ZAD
       - `company.contact.birthDate`: Fecha de nacimiento del contacto. Formato: AAAA-MM-DD
       - `company.contact.CURP`: Clave Única de Registro de Población del contacto
       - `company.contact.taxRegime`: OBJETO del Régimen fiscal del contacto
-        - `company.contact.taxRegime.ID`: ID del Régimen fiscal del contacto. En caso de no tenerlo disponible enviar `contact.taxRegime.description`, 
-        - `company.contact.taxRegime.description`: Descripción del régimen fiscal del contacto. Enviar en caso de no tener disponible `contact.taxRegime.ID`
+        - `company.contact.taxRegime.ID`: ID del Régimen fiscal del contacto. En caso de no tenerlo disponible enviar `company.contact.taxRegime.description`, 
+        - `company.contact.taxRegime.description`: Descripción del régimen fiscal del contacto. Enviar en caso de no tener disponible `company.contact.taxRegime.ID`
       - `company.contact.RFC`: Registro Federal de Contribuyentes del contacto
       - `company.contact.email`: Correo electrónico del contacto
       - `company.contact.addressStreet`: Calle del domicilio del contacto
       - `company.contact.addressExtNumber`: Número Exterior del domicilio del contacto
       - `company.contact.addressIntNumber`: Número Interior del domicilio del contacto
       - `company.contact.postCode`: Código postal del contacto
-      - `company.contact.colony.ID`: ID de la colonia del contacto en el DMS. En caso de no contar con este dato, enviar `contact.colony.name`
+      - `company.contact.colony.ID`: ID de la colonia del contacto en el DMS. En caso de no contar con este dato, enviar `company.contact.colony.name`
       - `company.contact.colony.name`: Nombre de la colonia del contacto
       - `company.contact.municipality`: Nombre del Municipio del contacto
       - `company.contact.city`: OBJETO Ciudad del contacto
-        - `company.contact.city.ID`: ID de la ciudad de residencia del contacto en el DMS. En caso de no contar con este dato enviar los siguientes 3 datos: `contact.city.name`, `contact.city.stateName` y `contact.city.countryName`
-        - `company.contact.city.name`: Nombre de la ciudad del contacto. Enviar en caso de no tener disponible `contact.city.ID`
-        - `company.contact.city.stateName`: Nombre del estado del contacto. Enviar en caso de no tener disponible `contact.city.ID`
-        - `company.contact.city.countryName`: Nombre del país del contacto. Enviar en caso de no tener disponible `contact.city.ID`
+        - `company.contact.city.ID`: ID de la ciudad de residencia del contacto en el DMS. En caso de no contar con este dato enviar los siguientes 3 datos: `company.contact.city.name`, `company.contact.city.stateName` y `company.contact.city.countryName`
+        - `company.contact.city.name`: Nombre de la ciudad del contacto. Enviar en caso de no tener disponible `company.contact.city.ID`
+        - `company.contact.city.stateName`: Nombre del estado del contacto. Enviar en caso de no tener disponible `company.contact.city.ID`
+        - `company.contact.city.countryName`: Nombre del país del contacto. Enviar en caso de no tener disponible `company.contact.city.ID`
       - `company.contact.phones`: Colección de los télefonos del contacto, enviar un objeto por cada teléfono del cliente
         - `company.contact.phones.type`: Solo se aceptan "celular", "casa" u "oficina"
         - `company.contact.phones.number`: Número de telefono a 10 dígitos (9999999999)
@@ -164,10 +164,10 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
         - `company.legalRepresentative.addressExtNumber` (Opcional): Número exterior del domicilio del Representante Legal
         - `company.legalRepresentative.addressIntNumber` (Opcional): Número interior del domicilio del Representante Legal
         - `company.legalRepresentative.city` (Opcional): OBJETO de la ciudad del Representante Legal
-          - `company.legalRepresentative.city.ID` (Opcional): ID de la ciudad en el DMS del Representante Legal. En caso de no tenerlo enviar `legalRepresentative.city.name`, `legalRepresentative.city.stateName` y `legalRepresentative.city.countryName`
-          - `company.legalRepresentative.city.name` (Opcional): Nombre de la ciudad del Representante Legal (Solo en caso de no tener `legalRepresentative.city.ID`)
-          - `company.legalRepresentative.city.stateName` (Opcional): Nombre del estado del Representante Legal (Solo en caso de no tener `legalRepresentative.city.ID`)
-          - `company.legalRepresentative.city.countryName` (Opcional): Nombre del pais del Representante Legal (Solo en caso de no tener `legalRepresentative.city.ID`)
+          - `company.legalRepresentative.city.ID` (Opcional): ID de la ciudad en el DMS del Representante Legal. En caso de no tenerlo enviar `company.legalRepresentative.city.name`, `company.legalRepresentative.city.stateName` y `company.legalRepresentative.city.countryName`
+          - `company.legalRepresentative.city.name` (Opcional): Nombre de la ciudad del Representante Legal (Solo en caso de no tener `company.legalRepresentative.city.ID`)
+          - `company.legalRepresentative.city.stateName` (Opcional): Nombre del estado del Representante Legal (Solo en caso de no tener `company.legalRepresentative.city.ID`)
+          - `company.legalRepresentative.city.countryName` (Opcional): Nombre del pais del Representante Legal (Solo en caso de no tener `company.legalRepresentative.city.ID`)
         - `company.legalRepresentative.colonyName` (Opcional): Nombre de la colonia del Representante Legal
         - `company.legalRepresentative.municipality` (Opcional): Municipio del Representante Legal
         - `company.legalRepresentative.postCode` (Opcional): Código postal del Representante Legal
@@ -179,7 +179,7 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
           - `company.legalRepresentative.identification.ID`: ID del tipo de identificación
           - `company.legalRepresentative.identification.name`: Nombre del tipo de identificación
           - `company.legalRepresentative.identification.number`: Número de identificación
-          - `company.legalRepresentative.identification.other`: Otra tipo de identificación, en caso de no estar en la lista de `legalRepresentative.identification.name`
+          - `company.legalRepresentative.identification.other`: Otra tipo de identificación, en caso de no estar en la lista de `company.legalRepresentative.identification.name`
           - `company.legalRepresentative.identification.authority`: Autordad emisora del tipo de identificación del Representante Legal
         - `company.legalRepresentative.officialDocs`: OBJETO para Documentos oficiales del Representante Legal
           - `company.legalRepresentative.officialDocs.incorpAct`: Acta constitutiva
@@ -234,27 +234,27 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
         - `company.references.pers2Phone`: Nombre completo Referencia Personal  #2
   - `beneficialOwner`: OBJETO Dueño Beneficiario
     - `beneficialOwner.personType`: 1=Persona Física, 2=Persona Física con actividad empresarial, 3=Persona Moral
-    - `beneficialOwner.firstNameOrCompanyName`: 
-    - `beneficialOwner.paternalLastName`: 
-    - `beneficialOwner.maternalLastName`: 
-    - `beneficialOwner.RFC`: 
-    - `beneficialOwner.CURP`: 
-    - `beneficialOwner.birthDate`: 
-    - `beneficialOwner.birthCountryID`: 
-    - `beneficialOwner.birthCountryName`: 
-    - `beneficialOwner.nationalityCountryID`: 
-    - `beneficialOwner.nationalityCountryName`: 
-    - `beneficialOwner.addressStreet`: 
-    - `beneficialOwner.addressIntNumber`: 
-    - `beneficialOwner.colonyName`: 
-    - `beneficialOwner.municipality`: 
-    - `beneficialOwner.cityName`: 
-    - `beneficialOwner.stateName`: 
-    - `beneficialOwner.countryName`: 
-    - `beneficialOwner.postCode`: 
-    - `beneficialOwner.phone1`: 
-    - `beneficialOwner.phone2`: 
-    - `beneficialOwner.email`: 
+    - `beneficialOwner.firstNameOrCompanyName`: Nombre(s) o Razón Social
+    - `beneficialOwner.paternalLastName`: Apellido Paterno
+    - `beneficialOwner.maternalLastName`: Apellido Materno
+    - `beneficialOwner.RFC`: RFC
+    - `beneficialOwner.CURP`: CURP
+    - `beneficialOwner.birthDate`: Fecha de nacimiento
+    - `beneficialOwner.birthCountryID`: ID del País de nacimiento
+    - `beneficialOwner.birthCountryName`: Nombre del País de nacimiento
+    - `beneficialOwner.nationalityCountryID`: ID del País de nacionalidad
+    - `beneficialOwner.nationalityCountryName`: Nombre del País de nacionalidad
+    - `beneficialOwner.addressStreet`: Calle y número exterior del domicilio
+    - `beneficialOwner.addressIntNumber`: Número interior del domicilio
+    - `beneficialOwner.colonyName`: Nombre de la colonia
+    - `beneficialOwner.municipality`: Nombre del municipio
+    - `beneficialOwner.cityName`: Nombre de la ciudad
+    - `beneficialOwner.stateName`: Nombre del Estado
+    - `beneficialOwner.countryName`: NOmbre del País
+    - `beneficialOwner.postCode`: Código Postal
+    - `beneficialOwner.phone1`: Telefono #1
+    - `beneficialOwner.phone2`: Telefono #2
+    - `beneficialOwner.email`: Correo electrónico
     - `beneficialOwner.commercialLine`: OBJETO Actividad económica (Persona Física) o Giro Mercantíl (Persona Moral)
       - `beneficialOwner.commercialLine.ID`: ID de la Actividad económica o Giro Mercantíl
       - `beneficialOwner.commercialLine.description`: Descripción de la Actividad económica o Giro Mercantíl
