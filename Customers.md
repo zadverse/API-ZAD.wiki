@@ -148,11 +148,17 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
       - `legalRepresentative.CURP` (Opcional): CURP del Representante Legal
       - `legalRepresentative.powerDate` (Opcional): Fecha Poder del Representante Legal
       - `legalRepresentative.birthDate`: Fecha de nacimiento del Representante Legal
-      - `legalRepresentative.identification.ID`: ID del tipo de identificación del Representante Legal
-      - `legalRepresentative.identification.name`: Nombre del tipo de identificación del Representante Legal
-      - `legalRepresentative.identification.number`: Número de identificación del Representante Legal
-      - `legalRepresentative.identification.other`: Otra tipo de identificación del Representante Legal, en caso de no estar en la lista de `legalRepresentative.identification.name`
-      - `legalRepresentative.identification.authority`: Autordad emisora del tipo de identificación del Representante Legal
+      - `legalRepresentative.identification`: OBJETO identificación del Representante Legal
+        - `legalRepresentative.identification.ID`: ID del tipo de identificación
+        - `legalRepresentative.identification.name`: Nombre del tipo de identificación
+        - `legalRepresentative.identification.number`: Número de identificación
+        - `legalRepresentative.identification.other`: Otra tipo de identificación, en caso de no estar en la lista de `legalRepresentative.identification.name`
+        - `legalRepresentative.identification.authority`: Autordad emisora del tipo de identificación del Representante Legal
+      - `legalRepresentative.officialDocs`: OBJETO para Documentos oficiales del Representante Legal
+        - `legalRepresentative.officialDocs.incorpAct`: Acta constitutiva
+        - `legalRepresentative.officialDocs.taxPayerID`: Cédula de indentificación fiscal
+        - `legalRepresentative.officialDocs.addreess`: Comprobante de domicilio
+        - `legalRepresentative.officialDocs.RFC`: Constancia de inscripción en el Registro Federal de Contribuyentes
     - `notary`: Objeto para los Datos Notariales de la empresa
       - `notary.number`: Número del notario de la empresa
       - `notary.fullName`: Nombre del notario de la empresa
@@ -164,31 +170,31 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
       - `notary.stateName`: Estado del notario de la empresa
       - `notary.representative`: OBJETO del representante del notario
         - `notary.representative`: Número del representante del notario
-        - `notary.fullName`: NOmbre completo del representante del notario
+        - `notary.fullName`: Nombre completo del representante del notario
         - `notary.stateName`: Estado del representante del notario
         - `notary.testimonyNumber`: Testimonio Notarial del representante del notario
     - `publicServant`: Objeto para el Funcionario o Servidor público del sistema financiero
-      - `publicServant.firstName`: Objeto para el Funcionario o Servidor público del sistema financiero
-      - `publicServant.paternalLastName`: Objeto para el Funcionario o Servidor público del sistema financiero
-      - `publicServant.maternalLastName`: Objeto para el Funcionario o Servidor público del sistema financiero
-      - `publicServant.RFC`: Objeto para el Funcionario o Servidor público del sistema financiero
-      - `publicServant.CURP`: Objeto para el Funcionario o Servidor público del sistema financiero
-      - `publicServant.birthDate`: Objeto para el Funcionario o Servidor público del sistema financiero
+      - `publicServant.firstName`: Nombre(s)
+      - `publicServant.paternalLastName`: Apellido Paterno
+      - `publicServant.maternalLastName`: Apellido Materno
+      - `publicServant.RFC`: RFC
+      - `publicServant.CURP` (Opcional): Clave Única de Registro de Población
+      - `publicServant.birthDate`: Fecha de nacimiento
+      - `publicServant.identification`: OBJETO Identificación del Funcionario o Servidor público del sistema financiero
+        - `publicServant.identification.ID`: ID del tipo de identificación
+        - `publicServant.identification.name`: Nombre del tipo de identificación
+        - `publicServant.identification.number`: Número de identificación
+        - `publicServant.identification.other`: Otra tipo de identificación
+        - `publicServant.identification.authority`: Autordad emisora del tipo de identificación
+      - `publicServant.officialDocs`: OBJETO para Documentos oficiales del Funcionario o Servidor público
+        - `publicServant.officialDocs.ID`: Identificación oficial
+        - `publicServant.officialDocs.CURP`: CURP
+        - `publicServant.officialDocs.addreess`: Comprobante de domicilio
+        - `publicServant.officialDocs.RFC`: RFC
+        - `publicServant.officialDocs.power`: Carta poder
 
-    "": {
-      "": null,
-      "": null,
-      "": null,
-      "": null,
-      "": null,
-      "": null,
-      "identification": {
-        "ID": 4,
-        "name": "Credencial para votar",
-        "number": "1234567890",
-        "other": "",
-        "authority": "Instituto Nacional Electoral"
-      }
+
+
 {
   "ID": 94500,
   "number": "011228",
