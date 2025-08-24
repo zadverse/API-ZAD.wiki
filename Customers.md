@@ -150,87 +150,88 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
 
     - `nationalityID`: Nacionalidad de la empresa, 1=Mexicana, 2=Extranjera. En caso de no tenerlo enviar `nationalityName`
     - `nationalityName`: Nombre de la Nacionalidad de la empresa, Mexicana o Extranjera
-    - `company.typeID`: ID del Tipo de empresa. En caso de no tenerlo enviar `typeDescription`
-    - `company.typeDescription`: Descripción del Tipo de empresa, ej "Sociedad Mercantiles o Civiles". Solo en caso de no tener `typeID`
-    - `company.establishmentDate`: Fecha de constitución o establecimiento de la empresa
-    - `company.publicPropRegDate`: Fecha del Registro público de la propiedad de la empresa
-    - `company.foreignEstablishmentDate`: Fecha de establecimiento de la empresa extranjera
-    - `legalRepresentative`: OBJETO para el Representante Legal de la empresa    
-      - `legalRepresentative.firstName`: Nombre(s) del Representante Legal
-      - `legalRepresentative.paternalLastName`: Apellido Paterno del Representante Legal
-      - `legalRepresentative.maternalLastName`: Apellido Materno del Representante Legal
-      - `legalRepresentative.addressStreet`: Calle del domicilio del Representante Legal
-      - `legalRepresentative.addressExtNumber` (Opcional): Número exterior del domicilio del Representante Legal
-      - `legalRepresentative.addressIntNumber` (Opcional): Número interior del domicilio del Representante Legal
-      - `legalRepresentative.city` (Opcional): OBJETO de la ciudad del Representante Legal
-        - `legalRepresentative.city.ID` (Opcional): ID de la ciudad en el DMS del Representante Legal. En caso de no tenerlo enviar `legalRepresentative.city.name`, `legalRepresentative.city.stateName` y `legalRepresentative.city.countryName`
-        - `legalRepresentative.city.name` (Opcional): Nombre de la ciudad del Representante Legal (Solo en caso de no tener `legalRepresentative.city.ID`)
-        - `legalRepresentative.city.stateName` (Opcional): Nombre del estado del Representante Legal (Solo en caso de no tener `legalRepresentative.city.ID`)
-        - `legalRepresentative.city.countryName` (Opcional): Nombre del pais del Representante Legal (Solo en caso de no tener `legalRepresentative.city.ID`)
-      - `legalRepresentative.colonyName` (Opcional): Nombre de la colonia del Representante Legal
-      - `legalRepresentative.municipality` (Opcional): Municipio del Representante Legal
-      - `legalRepresentative.postCode` (Opcional): Código postal del Representante Legal
-      - `legalRepresentative.RFC` (Opcional): RFC del Representante Legal
-      - `legalRepresentative.CURP` (Opcional): CURP del Representante Legal
-      - `legalRepresentative.powerDate` (Opcional): Fecha Poder del Representante Legal
-      - `legalRepresentative.birthDate`: Fecha de nacimiento del Representante Legal
-      - `legalRepresentative.identification`: OBJETO identificación del Representante Legal
-        - `legalRepresentative.identification.ID`: ID del tipo de identificación
-        - `legalRepresentative.identification.name`: Nombre del tipo de identificación
-        - `legalRepresentative.identification.number`: Número de identificación
-        - `legalRepresentative.identification.other`: Otra tipo de identificación, en caso de no estar en la lista de `legalRepresentative.identification.name`
-        - `legalRepresentative.identification.authority`: Autordad emisora del tipo de identificación del Representante Legal
-      - `legalRepresentative.officialDocs`: OBJETO para Documentos oficiales del Representante Legal
-        - `legalRepresentative.officialDocs.incorpAct`: Acta constitutiva
-        - `legalRepresentative.officialDocs.taxPayerID`: Cédula de indentificación fiscal
-        - `legalRepresentative.officialDocs.addreess`: Comprobante de domicilio
-        - `legalRepresentative.officialDocs.RFC`: Constancia de inscripción en el Registro Federal de Contribuyentes
-    - `notary`: OBJETO para los Datos Notariales de la empresa
-      - `notary.number`: Número del notario
-      - `notary.fullName`: Nombre del notario
-      - `notary.registryNumber`: Número de Registro del notario
-      - `notary.registryDate`: Fecha del Registro del notario
-      - `notary.deedNumber`: Número de Escritura del notario
-      - `notary.deedDate`: Fecha de Escritura del notario
-      - `notary.cityName`: Ciudad del notario
-      - `notary.stateName`: Estado del notario
-      - `notary.representative`: OBJETO del representante del notario
-        - `notary.representative.number`: Número del representante del notario
-        - `notary.representative.fullName`: Nombre completo del representante del notario
-        - `notary.representative.stateName`: Estado del representante del notario
-        - `notary.representative.testimonyNumber`: Testimonio Notarial del representante del notario
-    - `publicServant`: OBJETO para el Funcionario o Servidor público del sistema financiero
-      - `publicServant.firstName`: Nombre(s)
-      - `publicServant.paternalLastName`: Apellido Paterno
-      - `publicServant.maternalLastName`: Apellido Materno
-      - `publicServant.RFC`: RFC
-      - `publicServant.CURP` (Opcional): Clave Única de Registro de Población
-      - `publicServant.birthDate`: Fecha de nacimiento
-      - `publicServant.identification`: OBJETO Identificación del Funcionario o Servidor público del sistema financiero
-        - `publicServant.identification.ID`: ID del tipo de identificación
-        - `publicServant.identification.name`: Nombre del tipo de identificación
-        - `publicServant.identification.number`: Número de identificación
-        - `publicServant.identification.other`: Otra tipo de identificación
-        - `publicServant.identification.authority`: Autordad emisora del tipo de identificación
-      - `publicServant.officialDocs`: OBJETO para Documentos oficiales del Funcionario o Servidor público
-        - `publicServant.officialDocs.ID`: Identificación oficial
-        - `publicServant.officialDocs.CURP`: CURP
-        - `publicServant.officialDocs.addreess`: Comprobante de domicilio
-        - `publicServant.officialDocs.RFC`: RFC
-        - `publicServant.officialDocs.power`: Carta poder
-    - `references`: OBJETO para Referencias Comerciales y/o Personales
-      - `references.comm1FullName`: Nombre completo Referencia Comercial #1
-      - `references.comm1FullAddress`: Nombre completo Referencia Comercial #1
-      - `references.comm1Phone`: Nombre completo Referencia Comercial #1
-      - `references.comm2FullName`: Nombre completo Referencia Comercial #2
-      - `references.comm2FullAddress`: Nombre completo Referencia Comercial #2
-      - `references.comm2Phone`: Nombre completo Referencia Comercial #2
-      - `references.pers1FullName`: Nombre completo Referencia Personal #1
-      - `references.pers1FullAddress`: Nombre completo Referencia Personal  #1
-      - `references.pers1Phone`: Nombre completo Referencia Personal  #1
-      - `references.pers2FullName`: Nombre completo Referencia Personal  #2
-      - `references.pers2FullAddress`: Nombre completo Referencia Personal  #2
-      - `references.pers2Phone`: Nombre completo Referencia Personal  #2
+    - `company`: OBJETO Persona Moral
+      - `company.typeID`: ID del Tipo de empresa. En caso de no tenerlo enviar `company.typeDescription`
+      - `company.typeDescription`: Descripción del Tipo de empresa, ej "Sociedad Mercantiles o Civiles". Solo en caso de no tener `company.typeID`
+      - `company.establishmentDate`: Fecha de constitución o establecimiento de la empresa
+      - `company.publicPropRegDate`: Fecha del Registro público de la propiedad de la empresa
+      - `company.foreignEstablishmentDate`: Fecha de establecimiento de la empresa extranjera
+      - `company.legalRepresentative`: OBJETO para el Representante Legal de la empresa    
+        - `company.legalRepresentative.firstName`: Nombre(s) del Representante Legal
+        - `company.legalRepresentative.paternalLastName`: Apellido Paterno del Representante Legal
+        - `company.legalRepresentative.maternalLastName`: Apellido Materno del Representante Legal
+        - `company.legalRepresentative.addressStreet`: Calle del domicilio del Representante Legal
+        - `company.legalRepresentative.addressExtNumber` (Opcional): Número exterior del domicilio del Representante Legal
+        - `company.legalRepresentative.addressIntNumber` (Opcional): Número interior del domicilio del Representante Legal
+        - `company.legalRepresentative.city` (Opcional): OBJETO de la ciudad del Representante Legal
+          - `company.legalRepresentative.city.ID` (Opcional): ID de la ciudad en el DMS del Representante Legal. En caso de no tenerlo enviar `legalRepresentative.city.name`, `legalRepresentative.city.stateName` y `legalRepresentative.city.countryName`
+          - `company.legalRepresentative.city.name` (Opcional): Nombre de la ciudad del Representante Legal (Solo en caso de no tener `legalRepresentative.city.ID`)
+          - `company.legalRepresentative.city.stateName` (Opcional): Nombre del estado del Representante Legal (Solo en caso de no tener `legalRepresentative.city.ID`)
+          - `company.legalRepresentative.city.countryName` (Opcional): Nombre del pais del Representante Legal (Solo en caso de no tener `legalRepresentative.city.ID`)
+        - `company.legalRepresentative.colonyName` (Opcional): Nombre de la colonia del Representante Legal
+        - `company.legalRepresentative.municipality` (Opcional): Municipio del Representante Legal
+        - `company.legalRepresentative.postCode` (Opcional): Código postal del Representante Legal
+        - `company.legalRepresentative.RFC` (Opcional): RFC del Representante Legal
+        - `company.legalRepresentative.CURP` (Opcional): CURP del Representante Legal
+        - `company.legalRepresentative.powerDate` (Opcional): Fecha Poder del Representante Legal
+        - `company.legalRepresentative.birthDate`: Fecha de nacimiento del Representante Legal
+        - `company.legalRepresentative.identification`: OBJETO identificación del Representante Legal
+          - `company.legalRepresentative.identification.ID`: ID del tipo de identificación
+          - `company.legalRepresentative.identification.name`: Nombre del tipo de identificación
+          - `company.legalRepresentative.identification.number`: Número de identificación
+          - `company.legalRepresentative.identification.other`: Otra tipo de identificación, en caso de no estar en la lista de `legalRepresentative.identification.name`
+          - `company.legalRepresentative.identification.authority`: Autordad emisora del tipo de identificación del Representante Legal
+        - `company.legalRepresentative.officialDocs`: OBJETO para Documentos oficiales del Representante Legal
+          - `company.legalRepresentative.officialDocs.incorpAct`: Acta constitutiva
+          - `company.legalRepresentative.officialDocs.taxPayerID`: Cédula de indentificación fiscal
+          - `company.legalRepresentative.officialDocs.addreess`: Comprobante de domicilio
+          - `company.legalRepresentative.officialDocs.RFC`: Constancia de inscripción en el Registro Federal de Contribuyentes
+      - `company.notary`: OBJETO para los Datos Notariales de la empresa
+        - `company.notary.number`: Número del notario
+        - `company.notary.fullName`: Nombre del notario
+        - `company.notary.registryNumber`: Número de Registro del notario
+        - `company.notary.registryDate`: Fecha del Registro del notario
+        - `company.notary.deedNumber`: Número de Escritura del notario
+        - `company.notary.deedDate`: Fecha de Escritura del notario
+        - `company.notary.cityName`: Ciudad del notario
+        - `company.notary.stateName`: Estado del notario
+        - `company.notary.representative`: OBJETO del representante del notario
+          - `company.notary.representative.number`: Número del representante del notario
+          - `company.notary.representative.fullName`: Nombre completo del representante del notario
+          - `company.notary.representative.stateName`: Estado del representante del notario
+          - `company.notary.representative.testimonyNumber`: Testimonio Notarial del representante del notario
+      - `company.publicServant`: OBJETO para el Funcionario o Servidor público del sistema financiero
+        - `company.publicServant.firstName`: Nombre(s)
+        - `company.publicServant.paternalLastName`: Apellido Paterno
+        - `company.publicServant.maternalLastName`: Apellido Materno
+        - `company.publicServant.RFC`: RFC
+        - `company.publicServant.CURP` (Opcional): Clave Única de Registro de Población
+        - `company.publicServant.birthDate`: Fecha de nacimiento
+        - `company.publicServant.identification`: OBJETO Identificación del Funcionario o Servidor público del sistema financiero
+          - `company.publicServant.identification.ID`: ID del tipo de identificación
+          - `company.publicServant.identification.name`: Nombre del tipo de identificación
+          - `company.publicServant.identification.number`: Número de identificación
+          - `company.publicServant.identification.other`: Otra tipo de identificación
+          - `company.publicServant.identification.authority`: Autordad emisora del tipo de identificación
+        - `company.publicServant.officialDocs`: OBJETO para Documentos oficiales del Funcionario o Servidor público
+          - `company.publicServant.officialDocs.ID`: Identificación oficial
+          - `company.publicServant.officialDocs.CURP`: CURP
+          - `company.publicServant.officialDocs.addreess`: Comprobante de domicilio
+          - `company.publicServant.officialDocs.RFC`: RFC
+          - `company.publicServant.officialDocs.power`: Carta poder
+      - `company.references`: OBJETO para Referencias Comerciales y/o Personales
+        - `company.references.comm1FullName`: Nombre completo Referencia Comercial #1
+        - `company.references.comm1FullAddress`: Nombre completo Referencia Comercial #1
+        - `company.references.comm1Phone`: Nombre completo Referencia Comercial #1
+        - `company.references.comm2FullName`: Nombre completo Referencia Comercial #2
+        - `company.references.comm2FullAddress`: Nombre completo Referencia Comercial #2
+        - `company.references.comm2Phone`: Nombre completo Referencia Comercial #2
+        - `company.references.pers1FullName`: Nombre completo Referencia Personal #1
+        - `company.references.pers1FullAddress`: Nombre completo Referencia Personal  #1
+        - `company.references.pers1Phone`: Nombre completo Referencia Personal  #1
+        - `company.references.pers2FullName`: Nombre completo Referencia Personal  #2
+        - `company.references.pers2FullAddress`: Nombre completo Referencia Personal  #2
+        - `company.references.pers2Phone`: Nombre completo Referencia Personal  #2
   - `beneficialOwner`: OBJETO Dueño Beneficiario
     - `beneficialOwner.personType`: 1=Persona Física, 2=Persona Física con actividad empresarial, 3=Persona Moral
     - `beneficialOwner.firstNameOrCompanyName`: 
