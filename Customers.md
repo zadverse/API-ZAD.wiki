@@ -115,7 +115,7 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
     - `postCode`: Código postal
     - `addressExtNumber`: Número Exterior del domicilio
     - `foreignResidentOrVisitor`: Se trata de Extranjero 1=Residente Temporal/Permanente o 2=Visitante
-    - `identification`: OBJETO del tipo de identificación
+    - `identification`: OBJETO Tipo de identificación
       - `identification.ID`: ID del tipo de identificación
       - `identification.name`: Nombre del tipo de identificación
       - `identification.number`: Número de identificación
@@ -155,7 +155,7 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
       - `company.establishmentDate`: Fecha de constitución
       - `company.publicPropRegDate`: Fecha del Registro Público de la Propiedad
       - `company.foreignEstablishmentDate`: Fecha de establecimiento de la empresa extranjera
-      - `company.legalRepresentative`: OBJETO para el Representante Legal de la empresa
+      - `company.legalRepresentative`: OBJETO Representante Legal de la empresa
         - `company.legalRepresentative.firstName`: Nombre(s) del Representante Legal
         - `company.legalRepresentative.paternalLastName`: Apellido Paterno del Representante Legal
         - `company.legalRepresentative.maternalLastName`: Apellido Materno del Representante Legal
@@ -174,18 +174,18 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
         - `company.legalRepresentative.CURP` (Opcional): CURP del Representante Legal
         - `company.legalRepresentative.powerDate` (Opcional): Fecha Poder del Representante Legal
         - `company.legalRepresentative.birthDate`: Fecha de nacimiento del Representante Legal
-        - `company.legalRepresentative.identification`: OBJETO identificación del Representante Legal
+        - `company.legalRepresentative.identification`: OBJETO Identificación del Representante Legal
           - `company.legalRepresentative.identification.ID`: ID del tipo de identificación
           - `company.legalRepresentative.identification.name`: Nombre del tipo de identificación
           - `company.legalRepresentative.identification.number`: Número de identificación
           - `company.legalRepresentative.identification.other`: Otra tipo de identificación, en caso de no estar en la lista de `company.legalRepresentative.identification.name`
-          - `company.legalRepresentative.identification.authority`: Autordad emisora del tipo de identificación del Representante Legal
-        - `company.legalRepresentative.officialDocs`: OBJETO para Documentos oficiales del Representante Legal
+          - `company.legalRepresentative.identification.authority`: Autoridad emisora del tipo de identificación del Representante Legal
+        - `company.legalRepresentative.officialDocs`: OBJETO Documentos oficiales del Representante Legal
           - `company.legalRepresentative.officialDocs.incorpAct`: Acta constitutiva
           - `company.legalRepresentative.officialDocs.taxPayerID`: Cédula de indentificación fiscal
           - `company.legalRepresentative.officialDocs.addreess`: Comprobante de domicilio
-          - `company.legalRepresentative.officialDocs.RFC`: Constancia de inscripción en el Registro Federal de Contribuyentes
-      - `company.notary`: OBJETO para los Datos Notariales de la empresa
+          - `company.legalRepresentative.officialDocs.RFC`: Constancia de inscripción en el RFC
+      - `company.notary`: OBJETO Datos Notariales de la empresa
         - `company.notary.number`: Número del notario
         - `company.notary.fullName`: Nombre del notario
         - `company.notary.registryNumber`: Número de Registro del notario
@@ -194,12 +194,12 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
         - `company.notary.deedDate`: Fecha de Escritura del notario
         - `company.notary.cityName`: Ciudad del notario
         - `company.notary.stateName`: Estado del notario
-        - `company.notary.representative`: OBJETO del representante del notario
+        - `company.notary.representative`: OBJETO Representante del notario
           - `company.notary.representative.number`: Número del representante del notario
           - `company.notary.representative.fullName`: Nombre completo del representante del notario
           - `company.notary.representative.stateName`: Estado del representante del notario
           - `company.notary.representative.testimonyNumber`: Testimonio Notarial del representante del notario
-      - `company.publicServant`: OBJETO para el Funcionario o Servidor público del sistema financiero
+      - `company.publicServant`: OBJETO Funcionario o Servidor público del sistema financiero
         - `company.publicServant.firstName`: Nombre(s)
         - `company.publicServant.paternalLastName`: Apellido Paterno
         - `company.publicServant.maternalLastName`: Apellido Materno
@@ -211,8 +211,8 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
           - `company.publicServant.identification.name`: Nombre del tipo de identificación
           - `company.publicServant.identification.number`: Número de identificación
           - `company.publicServant.identification.other`: Otra tipo de identificación
-          - `company.publicServant.identification.authority`: Autordad emisora del tipo de identificación
-        - `company.publicServant.officialDocs`: OBJETO para Documentos oficiales del Funcionario o Servidor público
+          - `company.publicServant.identification.authority`: Autoridad emisora del tipo de identificación
+        - `company.publicServant.officialDocs`: OBJETO Documentos oficiales del Funcionario o Servidor público
           - `company.publicServant.officialDocs.ID`: Identificación oficial
           - `company.publicServant.officialDocs.CURP`: CURP
           - `company.publicServant.officialDocs.addreess`: Comprobante de domicilio
@@ -262,7 +262,7 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
       - `beneficialOwner.identification.name`: Nombre del tipo de identificación
       - `beneficialOwner.identification.number`: Número del tipo de identificación
       - `beneficialOwner.identification.other`: Otro tipo de identificación, en caso de que no esté en la lista de `beneficialOwner.identification.name`
-      - `beneficialOwner.identification.authority`: ID del tipo de identificación
+      - `beneficialOwner.identification.authority`: Autoridad emisora del tipo de identificación
     - `beneficialOwner.officialDocs`: OBJETO Documentos oficiales
       - `beneficialOwner.officialDocs.ID`: Identificación oficial
       - `beneficialOwner.officialDocs.CURP`: CURP
@@ -277,14 +277,14 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
         - `beneficialOwner.company.officialDocs.taxPayerID`: Cédula de indentificación fiscal
         - `beneficialOwner.company.officialDocs.addreess`: Comprobante de domicilio
         - `beneficialOwner.company.officialDocs.RFC`: Constancia de inscricpción al RFC
-      - `beneficialOwner.company.legalRepresentative`: OBJETO del Representante legal
+      - `beneficialOwner.company.legalRepresentative`: OBJETO Representante legal de la empresa Dueño beneficiario
         - `beneficialOwner.company.legalRepresentative.firstName`: Nombre(s)
         - `beneficialOwner.company.legalRepresentative.paternalLastName`: Apellido Paterno
         - `beneficialOwner.company.legalRepresentative.maternalLastName`: Apellido Materno
         - `beneficialOwner.company.legalRepresentative.addressStreet`: Calle del domicilio
         - `beneficialOwner.company.legalRepresentative.addressExtNumber`: Número exterior del domicilio
         - `beneficialOwner.company.legalRepresentative.addressIntNumber`: Número interior del domicilio
-        - `beneficialOwner.company.legalRepresentative.city`: OBJETO de la ciudad del Representante Legal
+        - `beneficialOwner.company.legalRepresentative.city`: OBJETO Ciudad del Representante Legal
           - `beneficialOwner.company.legalRepresentative.ID`: ID de la ciudad. En caso de no tenerlo enviar `beneficialOwner.company.legalRepresentative.city.name`, `beneficialOwner.company.legalRepresentative.city.stateName` y `beneficialOwner.company.legalRepresentative.city.countryName`
           - `beneficialOwner.company.legalRepresentative.name`: Nombre de la ciudad
           - `beneficialOwner.company.legalRepresentative.stateName`: Nombre del Estado
@@ -298,12 +298,12 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
         - `beneficialOwner.company.legalRepresentative.birthDate`: Fecha de nacimiento
         - `beneficialOwner.company.legalRepresentative.phone1`: Teléfono #1
         - `beneficialOwner.company.legalRepresentative.phone2`: Teléfono #2
-        - `beneficialOwner.company.legalRepresentative.identification`: OBJETO de Identificación
+        - `beneficialOwner.company.legalRepresentative.identification`: OBJETO Identificación
           - `beneficialOwner.company.legalRepresentative.identification.ID`: ID del tipo de identificación
           - `beneficialOwner.company.legalRepresentative.identification.name`: Nombre del tipo de identificación
           - `beneficialOwner.company.legalRepresentative.identification.number`: Número del tipo de identificación
           - `beneficialOwner.company.legalRepresentative.identification.other`: Otro tipo de identificación, en caso de que no esté en la lista de `beneficialOwner.company.legalRepresentative.identification.name`
-          - `beneficialOwner.company.legalRepresentative.identification.authority`: ID del tipo de identificación
+          - `beneficialOwner.company.legalRepresentative.identification.authority`: Autoridad emisora del tipo de identificación
         - `beneficialOwner.company.legalRepresentative.officialDocs`: OBJETO Documentos oficiales
           - `beneficialOwner.company.legalRepresentative.officialDocs.ID`: Identificación oficial
           - `beneficialOwner.company.legalRepresentative.officialDocs.CURP`: CURP
