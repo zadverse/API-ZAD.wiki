@@ -1,4 +1,4 @@
-## Servicio para registrar/modificar clientes en el DMS "ZAD Automotriz v2.X"
+## Servicio para consultar/registrar/modificar clientes en el DMS "ZAD Automotriz v2.X"
 
 URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customer`
 
@@ -224,70 +224,70 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
       - `references.pers2FullName`: Nombre completo Referencia Personal  #2
       - `references.pers2FullAddress`: Nombre completo Referencia Personal  #2
       - `references.pers2Phone`: Nombre completo Referencia Personal  #2
-  - ``
+  - `beneficialOwner`: OBJETO para el Dueño Beneficiario
+    - `beneficialOwner.personType`: 1=Persona Física, 2=Persona Física con actividad empresarial, 3=Persona Moral
+    - `beneficialOwner.firstNameOrCompanyName`: 
+    - `beneficialOwner.paternalLastName`: 
+    - `beneficialOwner.maternalLastName`: 
+    - `beneficialOwner.RFC`: 
+    - `beneficialOwner.CURP`: 
+    - `beneficialOwner.birthDate`: 
+    - `beneficialOwner.birthCountryID`: 
+    - `beneficialOwner.birthCountryName`: 
+    - `beneficialOwner.nationalityCountryID`: 
+    - `beneficialOwner.nationalityCountryName`: 
+    - `beneficialOwner.addressStreet`: 
+    - `beneficialOwner.addressIntNumber`: 
+    - `beneficialOwner.colonyName`: 
+    - `beneficialOwner.municipality`: 
+    - `beneficialOwner.cityName`: 
+    - `beneficialOwner.stateName`: 
+    - `beneficialOwner.countryName`: 
+    - `beneficialOwner.postCode`: 
+    - `beneficialOwner.phone1`: 
+    - `beneficialOwner.phone2`: 
+    - `beneficialOwner.email`: 
+    - `beneficialOwner.commercialLine`: OBJETO Actividad económica (Persona Física) o Giro Mercantíl (Persona Moral)
+      - `beneficialOwner.commercialLine.ID`: ID de la Actividad económica o Giro Mercantíl
+      - `beneficialOwner.commercialLine.description`: Descripción de la Actividad económica o Giro Mercantíl
+    - `beneficialOwner.identification`: OBJETO Tipo de identificación
+      - `beneficialOwner.identification.ID`: ID del tipo de identificación
+      - `beneficialOwner.identification.name`: Nombre del tipo de identificación
+      - `beneficialOwner.identification.number`: Número del tipo de identificación
+      - `beneficialOwner.identification.other`: Otro tipo de identificación, en caso de que no esté en la lista de `beneficialOwner.identification.name`
+      - `beneficialOwner.identification.authority`: ID del tipo de identificación
+    - `beneficialOwner.officialDocs`: OBJETO Documentos oficiales
+      - `beneficialOwner.officialDocs.ID`: Identificación oficial
+      - `beneficialOwner.officialDocs.CURP`: CURP
+      - `beneficialOwner.officialDocs.addreess`: Comprobante de domicilio
+      - `beneficialOwner.officialDocs.RFC`: RFC
+    - `beneficialOwner.company`: OBJETO Persona Moral (Empresa)
+      - `beneficialOwner.company.type`: Tipo de persona Moral, institución u Organismo
+      - `beneficialOwner.company.establishmentDate`: Fecha de constitución
+      - `beneficialOwner.company.publicPropRegDate`: Fecha Registro público de la propiedad
+      - `beneficialOwner.company.officialDocs`: OBJETO Documentos oficiales
+        - `beneficialOwner.company.officialDocs.incorpAct`: Acta constitutiva
+        - `beneficialOwner.company.officialDocs.taxPayerID`: Cédula de indentificación fiscal
+        - `beneficialOwner.company.officialDocs.addreess`: Comprobante de domicilio
+        - `beneficialOwner.company.officialDocs.RFC`: Constancia de inscricpción al RFC
+      - `beneficialOwner.company.legalRepresentative`: OBJETO del Representante legal
+        - `beneficialOwner.company.legalRepresentative.firstName`: Nombre(s)
+        - `beneficialOwner.company.legalRepresentative.paternalLastName`: Apellido Paterno
+        - `beneficialOwner.company.legalRepresentative.maternalLastName`: Apellido Materno
+        - `beneficialOwner.company.legalRepresentative.addressStreet`: Calle del domicilio
+        - `beneficialOwner.company.legalRepresentative.addressExtNumber`: Número exterior del domicilio
+        - `beneficialOwner.company.legalRepresentative.addressIntNumber`: Número interior del domicilio
+        - `beneficialOwner.company.legalRepresentative.city`: OBJETO de la ciudad del Representante Legal
+          - `beneficialOwner.company.legalRepresentative.ID`: ID de la ciudad
+          - `beneficialOwner.company.legalRepresentative.name`: ID de la ciudad
+          - `beneficialOwner.company.legalRepresentative.stateName`: ID de la ciudad
+          - `beneficialOwner.company.legalRepresentative.countryName`: ID de la ciudad
 
-  "beneficialOwner": {
-    "personType": 0,
-    "firstNameOrCompanyName": "",
-    "paternalLastName": "",
-    "maternalLastName": "",
-    "RFC": "",
-    "CURP": "",
-    "birthDate": "1979-11-04",
-    "birthCountryID": "MX",
-    "birthCountryName": "",
-    "nationalityCountryID": "MX",
-    "nationalityCountryName": "",
-    "addressStreet": "",
-    "addressIntNumber": "",
-    "colonyName": "",
-    "municipality": "",
-    "cityName": "",
-    "stateName": "",
-    "countryName": "",
-    "postCode": "",
-    "phone1": "",
-    "phone2": "",
-    "email": "",
-    "commercialLine": {
-      "ID": "5540014",
-      "description": ""
-    },
-    "identification": {
-      "ID": 4,
-      "name": "Credencial para votar",
-      "number": "1234567890",
-      "other": "",
-      "authority": "Instituto Nacional Electoral"
-    },
-    "officialDocs": {
-      "ID": null,
-      "CURP": null,
-      "addreess": null,
-      "RFC": null
-    },
-    "company": {
-      "type": null,
-      "establishmentDate": null,
-      "publicPropRegDate": null,
-      "officialDocs": {
-        "incorpAct": false,
-        "taxPayerID": false,
-        "addreess": false,
-        "RFC": false
-      },
-      "legalRepresentative": {
-        "firstName": null,
-        "paternalLastName": null,
-        "maternalLastName": null,
-        "addressStreet": null,
-        "addressExtNumber": null,
-        "addressIntNumber": null,
         "city": {
-          "ID": 38,
-          "name": "Los Mochis",
-          "stateName": "Sinaloa",
-          "countryName": "México"
+          "": 38,
+          "": "Los Mochis",
+          "": "Sinaloa",
+          "": "México"
         },
         "colonyName": null,
         "municipality": null,
