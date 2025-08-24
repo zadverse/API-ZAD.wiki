@@ -102,23 +102,42 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
   - `ID`: ID del cliente en el DMS a actualizar
   - `nationalityCountryID`: Clave del pais de nacionalidad, ej. "MX". En caso de no tenerla enviar `nationalityCountryName`
   - `nationalityCountryName`: Nombre del pais de nacionalidad. Solo en caso de no tener `nationalityCountryID`
+  - `commercialLine.ID`: Clave de la Actividad Económica del cliente. En caso de no tenerlo enviar `commercialLine.description`
+  - `commercialLine.description`: Descripción de la Actividad Económica del cliente. Solo en caso de no tener `commercialLine.ID`
 
   - EN CASO DE PERSONA FISICA:
 
-    - `person.CURP`: Clave Única de Registro de Población del cliente
-    - `person.birthDate`: Fecha de nacimiento del cliente (Formato: AAAA-MM-DD)
-    - `person.birthCountryID`: ID del pais de nacimiento del cliente, ej: "MX". El caso de no tenerlo enviar `person.birthCountryName`
-    - `person.birthCountryName`: Nombre del pais de nacimiento. Solo en caso de no tener `person.birthCountryID`
     - `postCode`: Código postal del cliente
     - `addressExtNumber`: Número Exterior del domicilio del cliente
     - `foreignResidentOrVisitor`: Se trata de Extranjero 1=Residente Temporal/Permanente o 2=Visitante
-    - `commercialLine.ID`: Clave de la Actividad Económica del cliente. En caso de no tenerlo enviar `commercialLine.description`
-    - `commercialLine.description`: Descripción de la Actividad Económica del cliente. Solo en caso de no tener `commercialLine.ID`
     - `identification.ID`: ID del tipo de identificación del cliente
     - `identification.name`: Nombre del tipo de identificación del cliente
     - `identification.number`: Número de identificación del cliente
     - `identification.other`: Otra tipo de identificación del cliente, en caso de no estar en la lista de `identification.name`
     - `identification.authority`: Autordad emisora del tipo de identificación del cliente
+    - `person`: OBJETO Persona Física
+      - `person.CURP`: Clave Única de Registro de Población del cliente
+      - `person.birthDate`: Fecha de nacimiento del cliente (Formato: AAAA-MM-DD)
+      - `person.birthCountryID`: ID del pais de nacimiento del cliente, ej: "MX". El caso de no tenerlo enviar `person.birthCountryName`
+      - `person.birthCountryName`: Nombre del pais de nacimiento. Solo en caso de no tener `person.birthCountryID`
+      - `person.officialDocs`: OBJETO Documentos oficiales persona física
+        - `person.officialDocs.ID`: Identificación Oficial
+        - `person.officialDocs.CURP`: CURP
+        - `person.officialDocs.addreess`: Comprobante de domicilio
+        - `person.officialDocs.RFC`: RFC
+      - `person.references`: OBJETO para Referencias Comerciales y/o Personales
+        - `person.references.comm1FullName`: Nombre completo Referencia Comercial #1
+        - `person.references.comm1FullAddress`: Nombre completo Referencia Comercial #1
+        - `person.references.comm1Phone`: Nombre completo Referencia Comercial #1
+        - `person.references.comm2FullName`: Nombre completo Referencia Comercial #2
+        - `person.references.comm2FullAddress`: Nombre completo Referencia Comercial #2
+        - `person.references.comm2Phone`: Nombre completo Referencia Comercial #2
+        - `person.references.pers1FullName`: Nombre completo Referencia Personal #1
+        - `person.references.pers1FullAddress`: Nombre completo Referencia Personal  #1
+        - `person.references.pers1Phone`: Nombre completo Referencia Personal  #1
+        - `person.references.pers2FullName`: Nombre completo Referencia Personal  #2
+        - `person.references.pers2FullAddress`: Nombre completo Referencia Personal  #2
+        - `person.references.pers2Phone`: Nombre completo Referencia Personal  #2
 
   - EN CASO DE PERSONA MORAL (Empresa):
 
@@ -192,8 +211,19 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
         - `publicServant.officialDocs.addreess`: Comprobante de domicilio
         - `publicServant.officialDocs.RFC`: RFC
         - `publicServant.officialDocs.power`: Carta poder
-
-
+    - `references`: OBJETO para Referencias Comerciales y/o Personales
+      - `references.comm1FullName`: Nombre completo Referencia Comercial #1
+      - `references.comm1FullAddress`: Nombre completo Referencia Comercial #1
+      - `references.comm1Phone`: Nombre completo Referencia Comercial #1
+      - `references.comm2FullName`: Nombre completo Referencia Comercial #2
+      - `references.comm2FullAddress`: Nombre completo Referencia Comercial #2
+      - `references.comm2Phone`: Nombre completo Referencia Comercial #2
+      - `references.pers1FullName`: Nombre completo Referencia Personal #1
+      - `references.pers1FullAddress`: Nombre completo Referencia Personal  #1
+      - `references.pers1Phone`: Nombre completo Referencia Personal  #1
+      - `references.pers2FullName`: Nombre completo Referencia Personal  #2
+      - `references.pers2FullAddress`: Nombre completo Referencia Personal  #2
+      - `references.pers2Phone`: Nombre completo Referencia Personal  #2
 
 {
   "ID": 94500,
