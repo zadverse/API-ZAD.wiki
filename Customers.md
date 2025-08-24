@@ -45,7 +45,6 @@ Se requiere un body del objeto [customer](https://github.com/JCZamudio22/API-ZAD
       - `contact.title` (Opcional): Título del contacto, ej. "Sr."
       - `contact.birthDate`: Fecha de nacimiento del contacto. Formato: AAAA-MM-DD
       - `contact.CURP`: Clave Única de Registro de Población del contacto
- 
       - `contact.taxRegime.ID`: ID del Régimen fiscal del contacto. En caso de no tenerlo disponible enviar `contact.taxRegime.description`, 
       - `contact.taxRegime.description`: Descripción del régimen fiscal del contacto. Enviar en caso de no tener disponible `contact.taxRegime.ID`
       - `contact.RFC`: Registro Federal de Contribuyentes del contacto
@@ -105,6 +104,7 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
   - `nationalityCountryName`: Nombre del pais de nacionalidad. Solo en caso de no tener `nationalityCountryID`
 
   - EN CASO DE PERSONA FISICA:
+
     - `person.CURP`: Clave Única de Registro de Población del cliente
     - `person.birthDate`: Fecha de nacimiento del cliente (Formato: AAAA-MM-DD)
     - `person.birthCountryID`: ID del pais de nacimiento del cliente, ej: "MX". El caso de no tenerlo enviar `person.birthCountryName`
@@ -129,40 +129,46 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
     - `company.establishmentDate`: Fecha de constitución o establecimiento de la empresa
     - `company.publicPropRegDate`: Fecha del Registro público de la propiedad de la empresa
     - `company.foreignEstablishmentDate`: Fecha de establecimiento de la empresa extranjera
-    - `legalRepresentative`: Objeto para el Representante Legal de la empresa
+    - `legalRepresentative`: Objeto para el Representante Legal de la empresa    
       - `legalRepresentative.firstName`: Nombre(s) del Representante Legal
       - `legalRepresentative.paternalLastName`: Apellido Paterno del Representante Legal
       - `legalRepresentative.maternalLastName`: Apellido Materno del Representante Legal
       - `legalRepresentative.addressStreet`: Calle del domicilio del Representante Legal
-      - `legalRepresentative.addressExtNumber`: Número exterior del domicilio del Representante Legal
-      - `legalRepresentative.addressIntNumber`: Número interior del domicilio del Representante Legal
+      - `legalRepresentative.addressExtNumber` (Opcional): Número exterior del domicilio del Representante Legal
+      - `legalRepresentative.addressIntNumber` (Opcional): Número interior del domicilio del Representante Legal
 
-      - `legalRepresentative.city.ID`: ID de la ciudad en el DMS del Representante Legal. En caso de no tenerlo enviar `legalRepresentative.city.name`, `legalRepresentative.city.stateName` y `legalRepresentative.city.countryName`
-      - `legalRepresentative.city.name`: Nombre de la ciudad del Representante Legal (Solo en caso de no tener `legalRepresentative.city.ID`)
-      - `legalRepresentative.city.stateName`: Nombre del estado del Representante Legal (Solo en caso de no tener `legalRepresentative.city.ID`)
-      - `legalRepresentative.city.countryName`: Nombre del pais del Representante Legal (Solo en caso de no tener `legalRepresentative.city.ID`)
+      - `legalRepresentative.city.ID` (Opcional): ID de la ciudad en el DMS del Representante Legal. En caso de no tenerlo enviar `legalRepresentative.city.name`, `legalRepresentative.city.stateName` y `legalRepresentative.city.countryName`
+      - `legalRepresentative.city.name` (Opcional): Nombre de la ciudad del Representante Legal (Solo en caso de no tener `legalRepresentative.city.ID`)
+      - `legalRepresentative.city.stateName` (Opcional): Nombre del estado del Representante Legal (Solo en caso de no tener `legalRepresentative.city.ID`)
+      - `legalRepresentative.city.countryName` (Opcional): Nombre del pais del Representante Legal (Solo en caso de no tener `legalRepresentative.city.ID`)
+      - `legalRepresentative.colonyName` (Opcional): Nombre de la colonia del Representante Legal
+      - `legalRepresentative.municipality` (Opcional): Municipio del Representante Legal
+      - `legalRepresentative.postCode` (Opcional): Código postal del Representante Legal
+      - `legalRepresentative.RFC` (Opcional): RFC del Representante Legal
+      - `legalRepresentative.CURP` (Opcional): CURP del Representante Legal
+      - `legalRepresentative.powerDate` (Opcional): Fecha Poder del Representante Legal
+      - `legalRepresentative.birthDate`: Fecha de nacimiento del Representante Legal
+      - `legalRepresentative.identification.ID`: ID del tipo de identificación del Representante Legal
+      - `legalRepresentative.identification.name`: Nombre del tipo de identificación del Representante Legal
+      - `legalRepresentative.identification.number`: Número de identificación del Representante Legal
+      - `legalRepresentative.identification.other`: Otra tipo de identificación del Representante Legal, en caso de no estar en la lista de `legalRepresentative.identification.name`
+      - `legalRepresentative.identification.authority`: Autordad emisora del tipo de identificación del Representante Legal
+    - `notary`: Objeto para los Datos Notariales de la empresa
+      - `notary.number`: Número del notario de la empresa
+      - `notary.fullName`: Nombre del notario de la empresa
+      - `notary.registryNumber`: Número de Registro del notario de la empresa
+      - `notary.registryDate`: Fecha del Registro del notario de la empresa
+      - `notary.deedNumber`: Número de Escritura del notario de la empresa
+      - `notary.deedDate`: Fecha de Escritura del notario de la empresa
+      - `notary.cityName`: Ciudad del notario de la empresa
+      - `notary.stateName`: Estado del notario de la empresa
 
-      - `legalRepresentative.colonyName`: Nombre de la colonia del Representante Legal
-      - `legalRepresentative.`:  del Representante Legal
-      - `legalRepresentative.`:  del Representante Legal
-      - `legalRepresentative.`:  del Representante Legal
-      - `legalRepresentative.`:  del Representante Legal
-      - `legalRepresentative.`:  del Representante Legal
-
-      "": null,
-      "municipality": null,
-      "postCode": null,
-      "RFC": null,
-      "CURP": null,
-      "powerDate": null,
-      "birthDate": null,
-      "identification": {
-        "ID": 4,
-        "name": "Credencial para votar",
-        "number": "1234567890",
-        "other": "",
-        "authority": "Instituto Nacional Electoral"
-      },
+      "representative": {
+        "number": null,
+        "fullName": null,
+        "stateName": null,
+        "testimonyNumber": null
+      }
 {
   "ID": 94500,
   "number": "011228",
