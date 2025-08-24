@@ -278,58 +278,49 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
         - `beneficialOwner.company.legalRepresentative.addressExtNumber`: Número exterior del domicilio
         - `beneficialOwner.company.legalRepresentative.addressIntNumber`: Número interior del domicilio
         - `beneficialOwner.company.legalRepresentative.city`: OBJETO de la ciudad del Representante Legal
-          - `beneficialOwner.company.legalRepresentative.ID`: ID de la ciudad
-          - `beneficialOwner.company.legalRepresentative.name`: ID de la ciudad
-          - `beneficialOwner.company.legalRepresentative.stateName`: ID de la ciudad
-          - `beneficialOwner.company.legalRepresentative.countryName`: ID de la ciudad
+          - `beneficialOwner.company.legalRepresentative.ID`: ID de la ciudad. En caso de no tenerlo enviar `beneficialOwner.company.legalRepresentative.city.name`, `beneficialOwner.company.legalRepresentative.city.stateName` y `beneficialOwner.company.legalRepresentative.city.countryName`
+          - `beneficialOwner.company.legalRepresentative.name`: Nombre de la ciudad
+          - `beneficialOwner.company.legalRepresentative.stateName`: Nombre del Estado
+          - `beneficialOwner.company.legalRepresentative.countryName`: Nombre del país
+        - `beneficialOwner.company.legalRepresentative.colonyName`: Nombre de la colonia
 
-        "city": {
-          "": 38,
-          "": "Los Mochis",
-          "": "Sinaloa",
-          "": "México"
-        },
-        "colonyName": null,
-        "municipality": null,
-        "postCode": null,
-        "RFC": null,
-        "CURP": null,
-        "powerDate": null,
-        "birthDate": null,
-        "phone1": null,
-        "phone2": null,
-        "identification": {
-          "ID": 4,
-          "name": "Credencial para votar",
-          "number": "1234567890",
-          "other": "",
-          "authority": "Instituto Nacional Electoral"
-        },
-        "officialDocs": {
-          "ID": false,
-          "CURP": false,
-          "addreess": false,
-          "RFC": false,
-          "power": false
-        }
-      },
-      "notary": {
-        "number": null,
-        "fullName": null,
-        "registryNumber": null,
-        "registryDate": null,
-        "deedNumber": null,
-        "deedDate": null,
-        "cityName": null,
-        "stateName": null,
-        "representative": {
-          "number": null,
-          "fullName": null,
-          "stateName": null,
-          "testimonyNumber": null
-        }
-      }
-    },
+        - `beneficialOwner.company.legalRepresentative.municipality`: Nombre del municipio
+        - `beneficialOwner.company.legalRepresentative.postCode`: Código postal
+        - `beneficialOwner.company.legalRepresentative.RFC`: RFC
+        - `beneficialOwner.company.legalRepresentative.CURP`: CURP
+        - `beneficialOwner.company.legalRepresentative.powerDate`: Fecha de la carta poder
+        - `beneficialOwner.company.legalRepresentative.birthDate`: Fecha de nacimiento
+        - `beneficialOwner.company.legalRepresentative.phone1`: Teléfono #1
+        - `beneficialOwner.company.legalRepresentative.phone2`: Teléfono #2
+        - `beneficialOwner.company.legalRepresentative.identification`: OBJETO de Identificación
+          - `beneficialOwner.company.legalRepresentative.identification.ID`: ID del tipo de identificación
+          - `beneficialOwner.company.legalRepresentative.identification.name`: Nombre del tipo de identificación
+          - `beneficialOwner.company.legalRepresentative.identification.number`: Número del tipo de identificación
+          - `beneficialOwner.company.legalRepresentative.identification.other`: Otro tipo de identificación, en caso de que no esté en la lista de `beneficialOwner.company.legalRepresentative.identification.name`
+          - `beneficialOwner.company.legalRepresentative.identification.authority`: ID del tipo de identificación
+        - `beneficialOwner.company.legalRepresentative.officialDocs`: OBJETO Documentos oficiales
+          - `beneficialOwner.company.legalRepresentative.officialDocs.ID`: Identificación oficial
+          - `beneficialOwner.company.legalRepresentative.officialDocs.CURP`: CURP
+          - `beneficialOwner.company.legalRepresentative.officialDocs.addreess`: Comprobante de domicilio
+          - `beneficialOwner.company.legalRepresentative.officialDocs.RFC`: RFC
+          - `beneficialOwner.company.legalRepresentative.officialDocs.power`: Carta poder
+      - `beneficialOwner.company.notary`: OBJETO Datos notariales del Dueño beneficiario
+        - `beneficialOwner.company.notary.number`: Número del notario
+      - `beneficialOwner.company.notary.fullName`: Nombre del notario
+      - `beneficialOwner.company.notary.registryNumber`: Número de Registro del notario
+      - `beneficialOwner.company.notary.registryDate`: Fecha del Registro del notario
+      - `beneficialOwner.company.notary.deedNumber`: Número de Escritura del notario
+      - `beneficialOwner.company.notary.deedDate`: Fecha de Escritura del notario
+      - `beneficialOwner.company.notary.cityName`: Ciudad del notario
+      - `beneficialOwner.company.notary.stateName`: Estado del notario
+      - `beneficialOwner.company.notary.representative`: OBJETO del representante del notario
+        - `beneficialOwner.company.notary.representative`: Número del representante del notario
+        - `beneficialOwner.company.notary.fullName`: Nombre completo del representante del notario
+        - `beneficialOwner.company.notary.stateName`: Estado del representante del notario
+        - `beneficialOwner.company.notary.testimonyNumber`: Testimonio Notarial del representante del notario
+  
+
+
     "references": {
       "comm1FullName": "",
       "comm1FullAddress": "",
@@ -345,6 +336,8 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
       "pers2Phone": ""
     }
   }
+
+
 
 ## Objeto customer
 ```json
