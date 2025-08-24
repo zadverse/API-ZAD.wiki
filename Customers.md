@@ -36,35 +36,35 @@ Se requiere un body del objeto [customer](https://github.com/JCZamudio22/API-ZAD
     - `company.name`: Razón Social de la empresa
     - `company.capitalRegimeID`: ID del Régimen capital de la empresa en el DMS, en caso de no tenerlo enviar `company.capitalRegimeDescription`
     - `company.capitalRegimeDescription`: Descripción del Régimen capital de la empresa, ej. "SA DE CV"
-    - `contact`: OBJETO del contacto de la empresa
-      - `contact.personType`: 1=Persona Física, 2=Persona Física con actividad empresarial
-      - `contact.firstName`: Nombre(s) del contacto
-      - `contact.paternalLastName`: Apellido Paterno del contacto
-      - `contact.maternalLastName`: Apellido Materno del contacto
-      - `contact.gender` (Opcional): Género del contacto, ej. "1" = Femenino, "2" = Masculino
-      - `contact.title` (Opcional): Título del contacto, ej. "Sr."
-      - `contact.birthDate`: Fecha de nacimiento del contacto. Formato: AAAA-MM-DD
-      - `contact.CURP`: Clave Única de Registro de Población del contacto
-      - `contact.taxRegime`: OBJETO del Régimen fiscal del contacto
-        - `contact.taxRegime.ID`: ID del Régimen fiscal del contacto. En caso de no tenerlo disponible enviar `contact.taxRegime.description`, 
-        - `contact.taxRegime.description`: Descripción del régimen fiscal del contacto. Enviar en caso de no tener disponible `contact.taxRegime.ID`
-      - `contact.RFC`: Registro Federal de Contribuyentes del contacto
-      - `contact.email`: Correo electrónico del contacto
-      - `contact.addressStreet`: Calle del domicilio del contacto
-      - `contact.addressExtNumber`: Número Exterior del domicilio del contacto
-      - `contact.addressIntNumber`: Número Interior del domicilio del contacto
-      - `contact.postCode`: Código postal del contacto
-      - `contact.colony.ID`: ID de la colonia del contacto en el DMS. En caso de no contar con este dato, enviar `contact.colony.name`
-      - `contact.colony.name`: Nombre de la colonia del contacto
-      - `contact.municipality`: Nombre del Municipio del contacto
-      - `contact.city`: OBJETO Ciudad del contacto
-        - `contact.city.ID`: ID de la ciudad de residencia del contacto en el DMS. En caso de no contar con este dato enviar los siguientes 3 datos: `contact.city.name`, `contact.city.stateName` y `contact.city.countryName`
-        - `contact.city.name`: Nombre de la ciudad del contacto. Enviar en caso de no tener disponible `contact.city.ID`
-        - `contact.city.stateName`: Nombre del estado del contacto. Enviar en caso de no tener disponible `contact.city.ID`
-        - `contact.city.countryName`: Nombre del país del contacto. Enviar en caso de no tener disponible `contact.city.ID`
-      - `contact.phones`: Colección de los télefonos del contacto, enviar un objeto por cada teléfono del cliente
-        - `contact.phones.type`: Solo se aceptan "celular", "casa" u "oficina"
-        - `contact.phones.number`: Número de telefono a 10 dígitos (9999999999)
+    - `company.contact`: OBJETO del contacto de la empresa
+      - `company.contact.personType`: 1=Persona Física, 2=Persona Física con actividad empresarial
+      - `company.contact.firstName`: Nombre(s) del contacto
+      - `company.contact.paternalLastName`: Apellido Paterno del contacto
+      - `company.contact.maternalLastName`: Apellido Materno del contacto
+      - `company.contact.gender` (Opcional): Género del contacto, ej. "1" = Femenino, "2" = Masculino
+      - `company.contact.title` (Opcional): Título del contacto, ej. "Sr."
+      - `company.contact.birthDate`: Fecha de nacimiento del contacto. Formato: AAAA-MM-DD
+      - `company.contact.CURP`: Clave Única de Registro de Población del contacto
+      - `company.contact.taxRegime`: OBJETO del Régimen fiscal del contacto
+        - `company.contact.taxRegime.ID`: ID del Régimen fiscal del contacto. En caso de no tenerlo disponible enviar `contact.taxRegime.description`, 
+        - `company.contact.taxRegime.description`: Descripción del régimen fiscal del contacto. Enviar en caso de no tener disponible `contact.taxRegime.ID`
+      - `company.contact.RFC`: Registro Federal de Contribuyentes del contacto
+      - `company.contact.email`: Correo electrónico del contacto
+      - `company.contact.addressStreet`: Calle del domicilio del contacto
+      - `company.contact.addressExtNumber`: Número Exterior del domicilio del contacto
+      - `company.contact.addressIntNumber`: Número Interior del domicilio del contacto
+      - `company.contact.postCode`: Código postal del contacto
+      - `company.contact.colony.ID`: ID de la colonia del contacto en el DMS. En caso de no contar con este dato, enviar `contact.colony.name`
+      - `company.contact.colony.name`: Nombre de la colonia del contacto
+      - `company.contact.municipality`: Nombre del Municipio del contacto
+      - `company.contact.city`: OBJETO Ciudad del contacto
+        - `company.contact.city.ID`: ID de la ciudad de residencia del contacto en el DMS. En caso de no contar con este dato enviar los siguientes 3 datos: `contact.city.name`, `contact.city.stateName` y `contact.city.countryName`
+        - `company.contact.city.name`: Nombre de la ciudad del contacto. Enviar en caso de no tener disponible `contact.city.ID`
+        - `company.contact.city.stateName`: Nombre del estado del contacto. Enviar en caso de no tener disponible `contact.city.ID`
+        - `company.contact.city.countryName`: Nombre del país del contacto. Enviar en caso de no tener disponible `contact.city.ID`
+      - `company.contact.phones`: Colección de los télefonos del contacto, enviar un objeto por cada teléfono del cliente
+        - `company.contact.phones.type`: Solo se aceptan "celular", "casa" u "oficina"
+        - `company.contact.phones.number`: Número de telefono a 10 dígitos (9999999999)
 
   - `taxRegime`: OBJETO del Régimen fiscal del cliente
     - `taxRegime.ID`: ID del Régimen fiscal del cliente. En caso de no tenerlo disponible enviar `taxRegime.description`, 
