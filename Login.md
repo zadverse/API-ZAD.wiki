@@ -1,18 +1,18 @@
 Servicio de autenticación de la API Rest de ZAD. Este regresa un token de acceso para los demas servicios de la API
 
+URL: `http://apps.grupo-premier.com.mx:1100/api/zad/dealers`
+
 Método: `POST`
 
-URL: `.../login`
+* La propiedad _password_ debe estar codificada en Base64.
 
-request body
+Request:
 ```json
 {
   "username": "zad",
   "password": "ejRtdWQxMFA0c3M="
 }
 ```
-
-La propiedad _password_ debe estar codificada en Base64.
 
 Response exitoso:
 ```json
