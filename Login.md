@@ -16,7 +16,6 @@ Request:
 
 Response exitoso:
 ```json
--- en caso de exito
 {
   "success": true,
   "message": "",
@@ -25,7 +24,6 @@ Response exitoso:
 ```
 
 Response con errores:
-Response exitoso:
 ```json
 {
   "success": false,
