@@ -4,6 +4,7 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/salesOrders`
 
 <details>
 <summary>Método POST</summary>
+<br>
 
 * Parámetros:
   - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/dealers)
@@ -75,6 +76,7 @@ Response con error:
 
 <details>
 <summary>Método PUT</summary>
+<br>
 
 Este método es similar al Método POST.
 
