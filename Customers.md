@@ -102,7 +102,7 @@ El método regresa una colección del objeto [customer](https://github.com/zadve
   - `vendorVehicles`: OBJETO del Asesor
     - `vendorVehicles.ID`: ID del asesor en el DMS. En caso de no tenerlo enviar _`vendorVehicles.number`_
     - `vendorVehicles.number`: Número de asesor en el DMS, en caso de no tenerlo ni _`vendorVehicles.ID`_ enviar estos 3 datos _`vendorVehicles.firstName`_, _`vendorVehicles.paternalLastName`_ y _`vendorVehicles.maternalLastName`_.
-    - `vendorVehicles.firstName`: Nombre(s) del asesor. Enviar en caso de no tener `_vendorVehicles.ID`_ o _`vendorVehicles.number`_
+    - `vendorVehicles.firstName`: Nombre(s) del asesor. Enviar en caso de no tener _`vendorVehicles.ID`_ o _`vendorVehicles.number`_
     - `vendorVehicles.paternalLastName`: Apellido Paterno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener _`vendorVehicles.ID`_ o _`vendorVehicles.number`_
     - `vendorVehicles.maternalLastName`: Apellido Materno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener _`vendorVehicles.ID`_ o _`vendorVehicles.number`_
 
@@ -124,11 +124,11 @@ El método regresa una colección del objeto [customer](https://github.com/zadve
 * Datos requeridos:
 
   - `ID`: ID del cliente en el DMS
-  - `nationalityCountryID`: Clave del pais de nacionalidad, ej. "MX". En caso de no tenerla enviar `nationalityCountryName`
-  - `nationalityCountryName`: Nombre del pais de nacionalidad. Solo en caso de no tener `nationalityCountryID`
+  - `nationalityCountryID`: Clave del pais de nacionalidad, ej. "MX". En caso de no tenerla enviar _`nationalityCountryName`_
+  - `nationalityCountryName`: Nombre del pais de nacionalidad. Solo en caso de no tener _`nationalityCountryID`_
   - `commercialLine`: OBJETO de la Actividad Económica del cliente
-    - `commercialLine.ID`: Clave de la Actividad Económica del cliente. En caso de no tenerlo enviar `commercialLine.description`
-    - `commercialLine.description`: Descripción de la Actividad Económica del cliente. Solo en caso de no tener `commercialLine.ID`
+    - `commercialLine.ID`: Clave de la Actividad Económica del cliente. En caso de no tenerlo enviar _`commercialLine.description`_
+    - `commercialLine.description`: Descripción de la Actividad Económica del cliente. Solo en caso de no tener _`commercialLine.ID`_
 
   EN CASO DE PERSONA FISICA:
 
@@ -136,16 +136,16 @@ El método regresa una colección del objeto [customer](https://github.com/zadve
   - `addressExtNumber`: Número Exterior del domicilio
   - `foreignResidentOrVisitor`: Se trata de Extranjero 1=Residente Temporal/Permanente o 2=Visitante
   - `identification`: OBJETO Tipo de identificación
-    - `identification.ID`: ID del tipo de identificación. En caso de no tenerlo enviar `identification.name`
+    - `identification.ID`: ID del tipo de identificación. En caso de no tenerlo enviar _`identification.name`_
     - `identification.name`: Nombre del tipo de identificación
     - `identification.number`: Número de identificación
-    - `identification.other`: Otro tipo de identificación, en caso de no estar en la lista de `identification.name`
+    - `identification.other`: Otro tipo de identificación, en caso de no estar en la lista de _`identification.name`_
     - `identification.authority`: Autordad emisora del tipo de identificación
   - `person`: OBJETO Persona Física
     - `person.CURP`: CURP
     - `person.birthDate`: Fecha de nacimiento del cliente (Formato: AAAA-MM-DD)
-    - `person.birthCountryID`: ID del pais de nacimiento del cliente, ej: "MX". El caso de no tenerlo enviar `person.birthCountryName`
-    - `person.birthCountryName`: Nombre del pais de nacimiento. Solo en caso de no tener `person.birthCountryID`
+    - `person.birthCountryID`: ID del pais de nacimiento del cliente, ej: "MX". El caso de no tenerlo enviar _`person.birthCountryName`_
+    - `person.birthCountryName`: Nombre del pais de nacimiento. Solo en caso de no tener _`person.birthCountryID`_
     - `person.officialDocs`: OBJETO Documentos oficiales persona física
       - `person.officialDocs.ID`: Identificación Oficial
       - `person.officialDocs.CURP`: CURP
@@ -167,11 +167,11 @@ El método regresa una colección del objeto [customer](https://github.com/zadve
 
   EN CASO DE PERSONA MORAL (Empresa):
 
-  - `nationalityID`: ID de la Nacionalidad de la empresa, 1=Mexicana, 2=Extranjera. En caso de no tenerlo enviar `nationalityName`
-  - `nationalityName`: Nombre de la Nacionalidad de la empresa (Mexicana o Extranjera)
+  - `nationalityID`: ID de la Nacionalidad de la empresa, 1=Mexicana, 2=Extranjera. En caso de no tenerlo enviar _`nationalityName`_
+  - `nationalityName`: Nombre de la Nacionalidad de la empresa (Mexicana o Extranjera). Enviar en caso de no tener _`nationalityID`_
   - `company`: OBJETO Persona Moral
-    - `company.typeID`: ID del Tipo de empresa. En caso de no tenerlo enviar `company.typeDescription`
-    - `company.typeDescription`: Descripción del Tipo de empresa, ej "Sociedad Mercantiles o Civiles". Solo en caso de no tener `company.typeID`
+    - `company.typeID`: ID del Tipo de empresa. En caso de no tenerlo enviar _`company.typeDescription`_
+    - `company.typeDescription`: Descripción del Tipo de empresa, ej "Sociedad Mercantiles o Civiles". Solo en caso de no tener _`company.typeID`_
     - `company.establishmentDate`: Fecha de constitución
     - `company.publicPropRegDate`: Fecha del Registro Público de la Propiedad
     - `company.foreignEstablishmentDate`: Fecha de establecimiento de la empresa extranjera
@@ -183,10 +183,10 @@ El método regresa una colección del objeto [customer](https://github.com/zadve
       - `company.legalRepresentative.addressExtNumber` (Opcional): Número exterior del domicilio del Representante Legal
       - `company.legalRepresentative.addressIntNumber` (Opcional): Número interior del domicilio del Representante Legal
       - `company.legalRepresentative.city` (Opcional): OBJETO de la ciudad del Representante Legal
-        - `company.legalRepresentative.city.ID` (Opcional): ID de la ciudad en el DMS del Representante Legal. En caso de no tenerlo enviar `company.legalRepresentative.city.name`, `company.legalRepresentative.city.stateName` y `company.legalRepresentative.city.countryName`
-        - `company.legalRepresentative.city.name` (Opcional): Nombre de la ciudad del Representante Legal (Solo en caso de no tener `company.legalRepresentative.city.ID`)
-        - `company.legalRepresentative.city.stateName` (Opcional): Nombre del estado del Representante Legal (Solo en caso de no tener `company.legalRepresentative.city.ID`)
-        - `company.legalRepresentative.city.countryName` (Opcional): Nombre del pais del Representante Legal (Solo en caso de no tener `company.legalRepresentative.city.ID`)
+        - `company.legalRepresentative.city.ID` (Opcional): ID de la ciudad en el DMS del Representante Legal. En caso de no tenerlo enviar _`company.legalRepresentative.city.name`_, _`company.legalRepresentative.city.stateName`_ y _`company.legalRepresentative.city.countryName`_
+        - `company.legalRepresentative.city.name` (Opcional): Nombre de la ciudad del Representante Legal (Solo en caso de no tener _`company.legalRepresentative.city.ID`_)
+        - `company.legalRepresentative.city.stateName` (Opcional): Nombre del estado del Representante Legal (Solo en caso de no tener _`company.legalRepresentative.city.ID`_)
+        - `company.legalRepresentative.city.countryName` (Opcional): Nombre del pais del Representante Legal (Solo en caso de no tener _`company.legalRepresentative.city.ID`_)
       - `company.legalRepresentative.colonyName` (Opcional): Nombre de la colonia del Representante Legal
       - `company.legalRepresentative.municipality` (Opcional): Municipio del Representante Legal
       - `company.legalRepresentative.postCode` (Opcional): Código postal del Representante Legal
@@ -275,11 +275,11 @@ El método regresa una colección del objeto [customer](https://github.com/zadve
     - `beneficialOwner.phone2`: Telefono #2
     - `beneficialOwner.email`: Correo electrónico
     - `beneficialOwner.commercialLine`: OBJETO Actividad económica (Persona Física) o Giro Mercantíl (Persona Moral)
-      - `beneficialOwner.commercialLine.ID`: ID de la Actividad económica o Giro Mercantíl
-      - `beneficialOwner.commercialLine.description`: Descripción de la Actividad económica o Giro Mercantíl
+      - `beneficialOwner.commercialLine.ID`: ID de la Actividad económica o Giro Mercantíl. En caso de no tenerlo enviar _`beneficialOwner.commercialLine.description`_
+      - `beneficialOwner.commercialLine.description`: Descripción de la Actividad económica o Giro Mercantíl. Enviar solo si no se tiene _`beneficialOwner.commercialLine.ID`_
     - `beneficialOwner.identification`: OBJETO Tipo de identificación
-      - `beneficialOwner.identification.ID`: ID del tipo de identificación
-      - `beneficialOwner.identification.name`: Nombre del tipo de identificación
+      - `beneficialOwner.identification.ID`: ID del tipo de identificación. Enviar en caso de no tenerlo enviar _`beneficialOwner.identification.name`_
+      - `beneficialOwner.identification.name`: Nombre del tipo de identificación. Solo enviar en caso de no tener _`beneficialOwner.identification.ID`_
       - `beneficialOwner.identification.number`: Número del tipo de identificación
       - `beneficialOwner.identification.other`: Otro tipo de identificación, en caso de que no esté en la lista de `beneficialOwner.identification.name`
       - `beneficialOwner.identification.authority`: Autoridad emisora del tipo de identificación
@@ -305,7 +305,7 @@ El método regresa una colección del objeto [customer](https://github.com/zadve
         - `beneficialOwner.company.legalRepresentative.addressExtNumber`: Número exterior del domicilio
         - `beneficialOwner.company.legalRepresentative.addressIntNumber`: Número interior del domicilio
         - `beneficialOwner.company.legalRepresentative.city`: OBJETO Ciudad del Representante Legal
-          - `beneficialOwner.company.legalRepresentative.city.ID`: ID de la ciudad. En caso de no tenerlo enviar `beneficialOwner.company.legalRepresentative.city.name`, `beneficialOwner.company.legalRepresentative.city.stateName` y `beneficialOwner.company.legalRepresentative.city.countryName`
+          - `beneficialOwner.company.legalRepresentative.city.ID`: ID de la ciudad. En caso de no tenerlo enviar _`beneficialOwner.company.legalRepresentative.city.name`_, _`beneficialOwner.company.legalRepresentative.city.stateName`_ y _`beneficialOwner.company.legalRepresentative.city.countryName`_
           - `beneficialOwner.company.legalRepresentative.city.name`: Nombre de la ciudad
           - `beneficialOwner.company.legalRepresentative.city.stateName`: Nombre del Estado
           - `beneficialOwner.company.legalRepresentative.city.countryName`: Nombre del país
@@ -319,7 +319,7 @@ El método regresa una colección del objeto [customer](https://github.com/zadve
         - `beneficialOwner.company.legalRepresentative.phone1`: Teléfono #1
         - `beneficialOwner.company.legalRepresentative.phone2`: Teléfono #2
         - `beneficialOwner.company.legalRepresentative.identification`: OBJETO Identificación
-          - `beneficialOwner.company.legalRepresentative.identification.ID`: ID del tipo de identificación
+          - `beneficialOwner.company.legalRepresentative.identification.ID`: ID del tipo de identificación. En caso de no tenerlo enviar _`beneficialOwner.company.legalRepresentative.identification.name`_
           - `beneficialOwner.company.legalRepresentative.identification.name`: Nombre del tipo de identificación
           - `beneficialOwner.company.legalRepresentative.identification.number`: Número del tipo de identificación
           - `beneficialOwner.company.legalRepresentative.identification.other`: Otro tipo de identificación, en caso de que no esté en la lista de `beneficialOwner.company.legalRepresentative.identification.name`
