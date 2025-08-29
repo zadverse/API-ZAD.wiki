@@ -1,4 +1,4 @@
-## Servicio de autenticación de la API Rest de ZAD.
+## Servicio de autenticación de la API Rest
 
 Este servicio es para obtener el token de autenticación requerido para los demas servicios de la API: `Authorization: Bearer <token>`
 
