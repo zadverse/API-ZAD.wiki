@@ -198,7 +198,7 @@ El método regresa una colección del objeto [customer](https://github.com/zadve
         - `company.legalRepresentative.identification.ID`: ID del tipo de identificación
         - `company.legalRepresentative.identification.name`: Nombre del tipo de identificación
         - `company.legalRepresentative.identification.number`: Número de identificación
-        - `company.legalRepresentative.identification.other`: Otra tipo de identificación, en caso de no estar en la lista de `company.legalRepresentative.identification.name`
+        - `company.legalRepresentative.identification.other`: Otra tipo de identificación, en caso de no estar en la lista de _`company.legalRepresentative.identification.name`_
         - `company.legalRepresentative.identification.authority`: Autoridad emisora del tipo de identificación del Representante Legal
         - `company.legalRepresentative.officialDocs`: OBJETO Documentos oficiales del Representante Legal
           - `company.legalRepresentative.officialDocs.incorpAct`: Acta constitutiva
