@@ -32,8 +32,8 @@ Response con error:
 ```
 
 * Datos requeridos
-
 >>>
+</details>
 
 <details>
 <summary>Método PUT</summary>
@@ -42,7 +42,6 @@ Response con error:
 Este método es similar al Método POST.
 
 >>>
-
 </details>
 
 ## OBJETO salesOrder
