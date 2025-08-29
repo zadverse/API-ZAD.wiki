@@ -110,12 +110,14 @@ Enviar en el body el objeto [customer](https://github.com/zadverse/API-ZAD/wiki/
 <summary>Método PUT</summary>
 <br>
 
-Enviar en el body el objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#objeto-customer), con los datos requeridos.
-
 * Parametros:
-  - `dealerID`: ID de la agencia donde se desea actualizar el cliente. (Este ID está disponible en el servicio `.../api/zad/dealers`)
+  - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/login)
 
-La mayoría de los datos a actualizar están condicionados por los tipos de persona, favor de verificarlo en la documentación proporcionada por el Cliente.
+* Request:
+  - Enviar en el body el objeto [customer](https://github.com/zadverse/API-ZAD/wiki/Customers#objeto-customer), con los datos requeridos.
+
+* Consideraciones:
+  - La mayoría de los datos a actualizar están condicionados por los tipos de persona, favor de verificarlo en la documentación proporcionada.
 
 * Datos requeridos:
 
