@@ -2,26 +2,22 @@
 
 URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/salesOrders`
 
-## Método: `POST`
+<details>
+<summary>Método POST</summary>
+>>>
 
 * Parametros:
   - `dealerID`: ID de la agencia (M)
 
 * Requiere Autenticación: `Authorization: Bearer <token>`: [`.../api/zad/login`](https://github.com/JCZamudio22/API-ZAD/wiki/login)
 
-- Se espera recibir request body del objeto [`salesOrder`](https://gitlab.com/sadverse/api-zad/-/wikis/Veh%C3%ADculos/Pedidos#objeto-salesorder) para registrar el pedido
-- Se ejecutará el "Query" tanto para validar como para registrar, y este regresará el resultado correspondiente. En caso de ERROR del "Query" el servicio debe devolver el Response con error: "salesOrderID" = null y "message" = (mensaje de error)
-
-### Acciones
-
-- Reemplazar las variables del Query por las propiedades del json
-- Las colecciones **upsellConcepts** y **promissoryNotes ** se llenan con cada objeto de cada colección, el resto se deben dejar _null_ todas las propiedades
+- Se espera recibir request body del objeto [`salesOrder`](https://github.com/zadverse/API-ZAD/wiki/Pedidos-de-veh%C3%ADculos#objeto-salesorder) para registrar el pedido.
 
 Response exitoso:
 ```json
 {
   "success": true,
-  "salesOrderID": = null,
+  "salesOrderID": = 1234,
   "message": "Pedido registrado exitosamente"
 }
 ```
@@ -35,14 +31,15 @@ Response con error:
 }
 ```
 
-## Método PUT
-
-<details>
-<summary>Método PUT</summary>
+* Datos requeridos
 
 >>>
 
-Este método realizará lo mismo que el Método POST. En el query existe la variable `@metodoAPI` para identificar su validación.
+<details>
+<summary>Método PUT</summary>
+>>>
+
+Este método es similar al Método POST.
 
 >>>
 
