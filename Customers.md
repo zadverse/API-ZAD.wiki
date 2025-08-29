@@ -322,7 +322,7 @@ El método regresa una colección del objeto [customer](https://github.com/zadve
           - `beneficialOwner.company.legalRepresentative.identification.ID`: ID del tipo de identificación. En caso de no tenerlo enviar _`beneficialOwner.company.legalRepresentative.identification.name`_
           - `beneficialOwner.company.legalRepresentative.identification.name`: Nombre del tipo de identificación
           - `beneficialOwner.company.legalRepresentative.identification.number`: Número del tipo de identificación
-          - `beneficialOwner.company.legalRepresentative.identification.other`: Otro tipo de identificación, en caso de que no esté en la lista de `beneficialOwner.company.legalRepresentative.identification.name`
+          - `beneficialOwner.company.legalRepresentative.identification.other`: Otro tipo de identificación, en caso de que no esté en la lista de _`beneficialOwner.company.legalRepresentative.identification.name`_
           - `beneficialOwner.company.legalRepresentative.identification.authority`: Autoridad emisora del tipo de identificación
         - `beneficialOwner.company.legalRepresentative.officialDocs`: OBJETO Documentos oficiales
           - `beneficialOwner.company.legalRepresentative.officialDocs.ID`: Identificación oficial
