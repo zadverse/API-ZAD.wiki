@@ -4,7 +4,7 @@ Este servicio regresa un token de acceso para los demas servicios de la API que 
 
 URL: `http://apps.grupo-premier.com.mx:1100/api/zad/login`
 
-## Método: POST
+### Método: POST
 
 * La propiedad _password_ debe estar codificada en Base64.
 
