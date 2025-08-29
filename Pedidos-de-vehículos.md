@@ -75,11 +75,9 @@ Response con error:
 
 <details>
 <summary>Método PUT</summary>
->>>
 
 Este método es similar al Método POST.
 
->>>
 </details>
 
 ## OBJETO salesOrder
