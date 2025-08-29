@@ -6,12 +6,12 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/salesOrders`
 <summary>Método POST</summary>
 >>>
 
-* Parametros:
-  - `dealerID`: ID de la agencia (M)
+* Parámetros:
+  - `dealerID`: ID de la agencia
 
 * Requiere Autenticación: `Authorization: Bearer <token>`: [`.../api/zad/login`](https://github.com/JCZamudio22/API-ZAD/wiki/login)
 
-- Se espera recibir request body del objeto [`salesOrder`](https://github.com/zadverse/API-ZAD/wiki/Pedidos-de-veh%C3%ADculos#objeto-salesorder) para registrar el pedido.
+- Se espera recibir un request body del objeto [`salesOrder`](https://github.com/zadverse/API-ZAD/wiki/Pedidos-de-veh%C3%ADculos#objeto-salesorder) para registrar el pedido.
 
 Response exitoso:
 ```json
@@ -27,11 +27,89 @@ Response con error:
 {
   "success": false,
   "salesOrderID": = null,
-  "message": $Query.message
+  "message": 'Falta el dato: '
 }
 ```
 
 * Datos requeridos
+
+  -`vehicle`: OBJETO Vehículo del pedido
+    -`vehicle.ID`: ID del vehiculo en el DMS. En caso de no tenerlo enviar `vehicle.inventoryNumber`
+    -`vehicle.inventoryNumber`: Número de inventario del vehículo en el DMS. En caso de no tenerlo enviar `vehicle.VIN` y solo en caso de no tener `vehicle.ID`
+    -`vehicle.VIN`: Número de serie o VIN del vehiculo. Solo en caso de no tener `vehicle.ID` y `vehicle.inventoryNumber`
+  -`vendor`: OBJETO Asesor de ventas que realiza el pedido
+    -`vendor.ID`: ID del asesor en el DMS. En caso de no tenerlo enviar `vendor.number`
+    -`vendor.number`: Número del asesor en el DMS. En caso de no tenerlo y no tener `vendor.ID` enviar lo siguiente: `vendor.firstName`, `vendor.paternalLastName` y `vendor.maternalLastName`
+    -`vendor.firstName`: Nombre(s) del asesor, solo en caso de no tener `vendor.ID` y `vendor.number`
+    -`vendor.paternalLastName`: Apellido Paterno del asesor, solo en caso de no tener `vendor.ID` y `vendor.number`
+    -`vendor.maternalLastName`: Apellido Materno del asesor, solo en caso de no tener `vendor.ID` y `vendor.number`
+
+  "vendor": {
+    "": 1,
+    "": 205,
+    "": "GABRIEL",
+    "": "CAMARGO",
+    "": "CRUZ"
+  },
+  "customerID": 13,
+  "salesType": {
+    "ID": 4,
+    "description": "CONTADO"
+  },
+  "totalAmount": 385000,
+  "financialAttempt": false,
+  "financialAmount": 3000000,
+  "taxAmount": 24062.5,
+  "taxPercentage": 258500,
+  "ISANAmount": 0.00,
+  "depositAmount": 0,
+  "participationAmmount": 0,
+  "bonusAmmount": 0,
+  "usedVehicle": {
+    "ID": 58951,
+    "inventoryNmber": 58951,
+    "VIN": "JN8BT27T8GW015174",
+    "amount": 125000
+  },
+  "upsellConcepts": [
+    {
+      "ID": 25,
+      "description": "COMISION X APERTURA",
+      "amount": 1500,
+      "reference": "2470",
+      "expirationDate": "2025-09-20"
+    },
+    {
+      "ID": 17,
+      "description": "GASTOS POR COMPROBAR",
+      "amount": 1500,
+      "reference": "2470",
+      "expirationDate": "2025-09-20"
+    },
+    {
+      "ID": 18,
+      "description": "GASTOS POR COMPROBAR2(REGALOS)",
+      "amount": 1500,
+      "reference": "2470",
+      "expirationDate": "2025-09-20"
+    }
+  ],
+  "promissoryNotes": [
+    {
+      "reference": "1",
+      "expirationDate": "2025-09-21",
+      "amount": 100000
+    }
+  ],
+  "CFDIUsage": {
+    "code": "G03",
+    "description": "Gastos en general"
+  },
+  "additional": {
+    "salesOrderID": ""
+  }
+}
+
 >>>
 </details>
 
