@@ -9,7 +9,7 @@ Método: `POST`
 Request:
 ```json
 {
-  "username": "zad",
+  "username": "usuario",
   "password": "cGFzc3dvcmQ="
 }
 ```
