@@ -26,7 +26,7 @@ Response con error:
 {
   "success": false,
   "salesOrderID": = null,
-  "message": 'Falta el dato: '
+  "message": 'Falta: (datos faltante o inexistente)'
 }
 ```
 
