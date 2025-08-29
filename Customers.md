@@ -22,10 +22,11 @@ El método regresa una colección del objeto [customer](https://github.com/zadve
 <summary>Método POST</summary>
 <br>
 
-Enviar en el body el objeto [customer](https://github.com/zadverse/API-ZAD/wiki/Customers#objeto-customer), solo con los datos requeridos.
-
 * Parámetros:
   - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/login)
+
+* Request:
+  - Enviar en el body el objeto [customer](https://github.com/zadverse/API-ZAD/wiki/Customers#objeto-customer), con los datos requeridos.
 
 * Datos requeridos:
 
