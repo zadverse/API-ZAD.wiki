@@ -55,58 +55,22 @@ Response con error:
   - `participationAmmount`: Importe de Participación.
   - `bonusAmmount`: Importe de Bonificación.
   - `usedVehicle`: OBJETO Vehículo Usado a cuenta.
-    - `usedVehicle.ID`: ID del vehículo usado en el DMS.
+    - `usedVehicle.ID`: ID del vehículo usado en el DMS. En caso de no tenerlo enviar `usedVehicle.inventoryNumber`
     - `usedVehicle.inventoryNumber`: Número de inventario del vehículo usado en el DMS. Solo en caso de no tener `usedVehicle.ID`
     - `usedVehicle.VIN`: Número de serie o VIN del vehículo usado en el DMS. Solo en caso de no tener `usedVehicle.ID` y `usedVehicle.inventoryNumber`
-    - `usedVehicle.amount`: ID del vehiculo usado en el DMS.
+    - `usedVehicle.amount`: Importe a como se recibe el vehiculo usado.
+  - upsellConcepts": COLECCION DE OBJETOS Otros Conceptos adicionales de venta
+    - `upsellConcepts.ID`: ID del concepto adicional de venta. En caso de no tenerlo enviar `upsellConcepts.description`
+    - `upsellConcepts.description`: Descripción del concepto adicional de venta. Enviar solo en caso de no tener `upsellConcepts.ID`
+    - `upsellConcepts.amount`: Importe del concepto adicional de venta.
+    - `upsellConcepts.reference`: Referencia del concepto adicional de venta.
+    - `upsellConcepts.expirationDate`: Fecha de vencimiento del concepto adicional de venta.
+  - `CFDIUsage`: OBJETO Uso de CFDI
+    - `CFDIUsage.code`: Código del Uso del CFDI. En caso de no tenerlo enviar `CFDIUsage.description`
+    - `CFDIUsage.description`: Descripción del Uso del CFDI. Enviar solo en caso de no tener `CFDIUsage.code`
+  - `additional`: OBJETO Datos adicionales
+  - `additional.salesOrderID`: OBJETO Datos adicionales
 
-
-  "usedVehicle": {
-    "": 58951,
-    "": 58951,
-    "": "JN8BT27T8GW015174",
-    "": 125000
-  },
-  "upsellConcepts": [
-    {
-      "ID": 25,
-      "description": "COMISION X APERTURA",
-      "amount": 1500,
-      "reference": "2470",
-      "expirationDate": "2025-09-20"
-    },
-    {
-      "ID": 17,
-      "description": "GASTOS POR COMPROBAR",
-      "amount": 1500,
-      "reference": "2470",
-      "expirationDate": "2025-09-20"
-    },
-    {
-      "ID": 18,
-      "description": "GASTOS POR COMPROBAR2(REGALOS)",
-      "amount": 1500,
-      "reference": "2470",
-      "expirationDate": "2025-09-20"
-    }
-  ],
-  "promissoryNotes": [
-    {
-      "reference": "1",
-      "expirationDate": "2025-09-21",
-      "amount": 100000
-    }
-  ],
-  "CFDIUsage": {
-    "code": "G03",
-    "description": "Gastos en general"
-  },
-  "additional": {
-    "salesOrderID": ""
-  }
-}
-
->>>
 </details>
 
 <details>
