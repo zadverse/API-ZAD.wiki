@@ -43,33 +43,29 @@ Response con error:
     -`vendor.firstName`: Nombre(s) del asesor, solo en caso de no tener `vendor.ID` y `vendor.number`
     -`vendor.paternalLastName`: Apellido Paterno del asesor, solo en caso de no tener `vendor.ID` y `vendor.number`
     -`vendor.maternalLastName`: Apellido Materno del asesor, solo en caso de no tener `vendor.ID` y `vendor.number`
+  - `customerID`: ID del cliente en el DMS
+  - `salesType`: OBJETO Tipo de venta.
+    - `salesType.ID`: ID del Tipo de venta en el DMS. En caso de no tenerlo enviar `salesType.description`
+    - `salesType.description`: Descripción del Tipo de venta en el DMS. Enviar solo en caso de no contar con `salesType.ID`
+  - `totalAmount`: Importe total de venta del vehículo.
+  - `financialAttempt`: Si el asesor intentó vender primero por financiera.
+  - `financialAmount`: Importe total de venta del vehículo.
+  - `taxPercentage`: Porcentaje de IVA. En caso de no enviar se tomará el predeterminado del DMS
+  - `depositAmount`: Importe del enganche.
+  - `participationAmmount`: Importe de Participación.
+  - `bonusAmmount`: Importe de Bonificación.
+  - `usedVehicle`: OBJETO Vehículo Usado a cuenta.
+    - `usedVehicle.ID`: ID del vehículo usado en el DMS.
+    - `usedVehicle.inventoryNumber`: Número de inventario del vehículo usado en el DMS. Solo en caso de no tener `usedVehicle.ID`
+    - `usedVehicle.VIN`: Número de serie o VIN del vehículo usado en el DMS. Solo en caso de no tener `usedVehicle.ID` y `usedVehicle.inventoryNumber`
+    - `usedVehicle.amount`: ID del vehiculo usado en el DMS.
 
-  "vendor": {
-    "": 1,
-    "": 205,
-    "": "GABRIEL",
-    "": "CAMARGO",
-    "": "CRUZ"
-  },
-  "customerID": 13,
-  "salesType": {
-    "ID": 4,
-    "description": "CONTADO"
-  },
-  "totalAmount": 385000,
-  "financialAttempt": false,
-  "financialAmount": 3000000,
-  "taxAmount": 24062.5,
-  "taxPercentage": 258500,
-  "ISANAmount": 0.00,
-  "depositAmount": 0,
-  "participationAmmount": 0,
-  "bonusAmmount": 0,
+
   "usedVehicle": {
-    "ID": 58951,
-    "inventoryNmber": 58951,
-    "VIN": "JN8BT27T8GW015174",
-    "amount": 125000
+    "": 58951,
+    "": 58951,
+    "": "JN8BT27T8GW015174",
+    "": 125000
   },
   "upsellConcepts": [
     {
