@@ -1,4 +1,4 @@
-## Servicio para apartar/desapartar vehículos.
+## Servicio para apartar/desapartar vehículos
 
 URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/reserves`
 
@@ -19,9 +19,9 @@ Request body
 ```
 
 * Datos requeridos:
-  - `dealerID`: ID de la agencia de donde se realizará el apartado
-  - `vehicleID`: ID del vehículo en el DMS. En caso de no tenerlo, enviar `VIN`
-  - `VIN`: Número de serie o VIN del vehículo a 17 caracteres, solo enviar en caso de no tener `vehicleID`
-  - `vendorID`: ID del Asesor en el DMS. En caso de no tenerlo enviar `vendorNumber`
-  - `vendorNumber`: ID del Asesor en el DMS. Enviar solo en caso de no tener `vendorID` 
-  - `reserve`: Indica si se aparta o desaparta el vehículo. true = apartar, false = desapartar
+  - `dealerID`: ID de la agencia de donde se realizará el apartado.
+  - `vehicleID`: ID del vehículo en el DMS. En caso de no tenerlo, enviar `VIN`.
+  - `VIN`: Número de serie o VIN del vehículo a 17 caracteres, solo enviar en caso de no tener `vehicleID`.
+  - `vendorID`: ID del Asesor en el DMS. En caso de no tenerlo enviar `vendorNumber`.
+  - `vendorNumber`: ID del Asesor en el DMS. Enviar solo en caso de no tener `vendorID` .
+  - `reserve`: Indica si se aparta o desaparta el vehículo. true = apartar, false = desapartar.
