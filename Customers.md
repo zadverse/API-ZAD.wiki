@@ -2,6 +2,8 @@
 
 URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customers`
 
+* Requiere Autenticación con BearerToken: [`.../api/zad/login`](https://github.com/JCZamudio22/API-ZAD/wiki/login)
+
 ## Método GET
 
 El método regresa una colección del objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#objeto-customer)
