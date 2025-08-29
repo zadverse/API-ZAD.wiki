@@ -14,7 +14,7 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/salesOrders`
 * Indicaciones:
   - Se espera recibir un request body del objeto [`salesOrder`](https://github.com/zadverse/API-ZAD/wiki/Pedidos-de-veh%C3%ADculos#objeto-salesorder) para registrar el pedido.
 
-* Datos requeridos
+* Datos requeridos:
   - `vehicle`: OBJETO Vehículo.
     - `vehicle.ID`: ID del vehículo en el DMS. En caso de no tenerlo enviar `vehicle.inventoryNumber`.
     - `vehicle.inventoryNumber`: Número de inventario del vehículo en el DMS. En caso de no tenerlo enviar `vehicle.VIN` y solo en caso de no tener `vehicle.ID`.
@@ -79,7 +79,7 @@ Response con error:
 
 Este método es similar al Método POST.
 
-* Datos requeridos
+* Datos requeridos:
   - `ID`: ID del pedido en el DMS (Esta propiedad se obtiene del response del Metodo POST).
   - Además se requieren los mismos _Datos requeridos_ en el Método POST.
 
