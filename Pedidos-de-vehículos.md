@@ -67,7 +67,7 @@ Response con error:
 {
   "success": false,
   "salesOrderID": null,
-  "message": "Falta: (datos faltante o inexistente)"
+  "message": "Falta: (dato faltante o inexistente)"
 }
 ```
 
@@ -93,13 +93,13 @@ Este método es similar al Método POST.
   "date": "2025-08-18",
   "vehicle": {
     "ID": 58956,
-    "inventoryNmber": 58956,
+    "inventoryNumber": 58956,
     "VIN": "LK6SMAE38TB073706"
   },
   "vendor": {
     "ID": 1,
     "number": 205,
-    "names": "GABRIEL",
+    "firstName": "GABRIEL",
     "paternalLastName": "CAMARGO",
     "maternalLastName": "CRUZ"
   },
