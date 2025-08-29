@@ -2,16 +2,16 @@
 
 URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customers`
 
-* Requiere Autenticación: `Authorization: Bearer <token>`: [`.../login`](https://github.com/JCZamudio22/API-ZAD/wiki/login)
+* Requiere Autenticación: `Authorization: Bearer <token>`: [`.../login`](https://github.com/zadverse/API-ZAD/wiki/login)
 
 <details>
 <summary>Método GET</summary>
 <br>
 
-El método regresa una colección del objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#objeto-customer)
+El método regresa una colección del objeto [customer](https://github.com/zadverse/API-ZAD/wiki/Customers#objeto-customer)
 
 * Parámetros:
-  - `dealerID`: ID de la agencia (Este ID está disponible en el servicio [`.../api/zad/dealers`](https://github.com/JCZamudio22/API-ZAD/wiki/login))
+  - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/login)
   - `firstNameOrCompanyName`: Nombre(s) del cliente o Razón Social de la empresa (no debe llevar Régimen Capital: SA, SA de CV, etc.)
   - `paternalLastName`: Apellido Paterno del cliente
   - `maternalLastName`: Apellido Materno del cliente
@@ -22,10 +22,10 @@ El método regresa una colección del objeto [customer](https://github.com/JCZam
 <summary>Método POST</summary>
 <br>
 
-Enviar en el body el objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#objeto-customer), solo con los datos requeridos.
+Enviar en el body el objeto [customer](https://github.com/zadverse/API-ZAD/wiki/Customers#objeto-customer), solo con los datos requeridos.
 
 * Parámetros:
-  - `dealerID`: ID de la agencia donde se registra el cliente. (Este ID está disponible en el servicio `.../api/zad/dealers`)
+  - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/login)
 
 * Datos requeridos:
 
