@@ -2,6 +2,8 @@ Servicio de autenticación de la API Rest de ZAD. Este regresa un token de acces
 
 URL: `http://apps.grupo-premier.com.mx:1100/api/zad/dealers`
 
+* Requiere Autenticación: `Authorization: Bearer <token>`: [`.../login`](https://github.com/JCZamudio22/API-ZAD/wiki/login)
+
 Método: POST
 
 * La propiedad _password_ debe estar codificada en Base64.
