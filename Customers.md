@@ -47,7 +47,7 @@ El método regresa una colección del objeto [customer](https://github.com/zadve
 
   - `company`: OBJETO Cliente Persona Moral
     - `company.name`: Razón Social
-    - `company.capitalRegimeID`: ID del Régimen capital en el DMS, en caso de no tenerlo enviar `company.capitalRegimeDescription`
+    - `company.capitalRegimeID`: ID del Régimen capital en el DMS, en caso de no tenerlo enviar _`company.capitalRegimeDescription`_
     - `company.capitalRegimeDescription`: Descripción del Régimen capital, ej. "SA DE CV"
     - `company.contact`: OBJETO del contacto de la empresa
       - `company.contact.personType`: 1=Persona Física, 2=Persona Física con actividad empresarial
@@ -59,51 +59,52 @@ El método regresa una colección del objeto [customer](https://github.com/zadve
       - `company.contact.birthDate`: Fecha de nacimiento del contacto. Formato: AAAA-MM-DD
       - `company.contact.CURP`: CURP del contacto
       - `company.contact.taxRegime`: OBJETO del Régimen Fiscal del contacto
-        - `company.contact.taxRegime.ID`: ID del Régimen Fiscal del contacto. En caso de no tenerlo enviar `company.contact.taxRegime.description`, 
-        - `company.contact.taxRegime.description`: Descripción del régimen fiscal del contacto. Solo en caso de no tener `company.contact.taxRegime.ID`
+        - `company.contact.taxRegime.ID`: ID del Régimen Fiscal del contacto. En caso de no tenerlo enviar _`company.contact.taxRegime.description`_, 
+        - `company.contact.taxRegime.description`: Descripción del régimen fiscal del contacto. Solo en caso de no tener _`company.contact.taxRegime.ID`_
       - `company.contact.RFC`: RFC del contacto
       - `company.contact.email`: Correo electrónico del contacto
       - `company.contact.addressStreet`: Calle del domicilio del contacto
       - `company.contact.addressExtNumber`: Número Exterior del domicilio del contacto
       - `company.contact.addressIntNumber`: Número Interior del domicilio del contacto
       - `company.contact.postCode`: Código postal del contacto
-      - `company.contact.colony.ID`: ID de la colonia del contacto en el DMS. En caso de no tenerlo enviar `company.contact.colony.name`
-      - `company.contact.colony.name`: Nombre de la colonia del contacto
+      - `company.contact.colony`: OBJETO Colonia
+        - `company.contact.colony.ID`: ID de la colonia del contacto en el DMS. En caso de no tenerlo enviar _`company.contact.colony.name`_
+        - `company.contact.colony.name`: Nombre de la colonia del contacto
       - `company.contact.municipality`: Nombre del Municipio del contacto
       - `company.contact.city`: OBJETO Ciudad del contacto
-        - `company.contact.city.ID`: ID de la ciudad del contacto en el DMS. En caso de no tenerlo enviar los siguientes 3 datos: `company.contact.city.name`, `company.contact.city.stateName` y `company.contact.city.countryName`
-        - `company.contact.city.name`: Nombre de la ciudad del contacto. Enviar en caso de no tener `company.contact.city.ID`
-        - `company.contact.city.stateName`: Nombre del estado del contacto. Enviar en caso de no tener `company.contact.city.ID`
-        - `company.contact.city.countryName`: Nombre del país del contacto. Enviar en caso de no tener `company.contact.city.ID`
+        - `company.contact.city.ID`: ID de la ciudad del contacto en el DMS. En caso de no tenerlo enviar los siguientes 3 datos: _`company.contact.city.name`_, _`company.contact.city.stateName`_ y _`company.contact.city.countryName`_
+        - `company.contact.city.name`: Nombre de la ciudad del contacto. Enviar en caso de no tener _`company.contact.city.ID`_
+        - `company.contact.city.stateName`: Nombre del estado del contacto. Enviar en caso de no tener _`company.contact.city.ID`_
+        - `company.contact.city.countryName`: Nombre del país del contacto. Enviar en caso de no tener _`company.contact.city.ID`_
       - `company.contact.phones`: Colección de los télefonos del contacto, enviar un objeto por cada teléfono del cliente
         - `company.contact.phones.type`: Solo se aceptan "celular", "casa" u "oficina"
         - `company.contact.phones.number`: Número de telefono a 10 dígitos (9999999999)
   - `taxRegime`: OBJETO del Régimen fiscal del cliente
-    - `taxRegime.ID`: ID del Régimen fiscal del cliente. En caso de no tenerlo enviar `taxRegime.description`, 
-    - `taxRegime.description`: Descripción del régimen fiscal del cliente. Enviar en caso de no tener disponible `taxRegime.ID`
+    - `taxRegime.ID`: ID del Régimen fiscal del cliente. En caso de no tenerlo enviar _`taxRegime.description`_, 
+    - `taxRegime.description`: Descripción del régimen fiscal del cliente. Enviar en caso de no tener disponible _`taxRegime.ID`_
   - `RFC`: RFC del cliente
   - `email`: Correo electrónico del cliente
   - `addressStreet`: Calle del domicilio del cliente
   - `addressExtNumber`: Número Exterior del domicilio del cliente
   - `addressIntNumber`: Número Interior del domicilio del cliente
   - `postCode`: Código postal del cliente
-  - `colony.ID`: ID de la colonia del cliente. En caso de no tenerlo enviar `colony.name`
-  - `colony.name`: Nombre de la colonia del cliente (Solo en caso de no contar con `colony.ID`).
+  - `colony.ID`: ID de la colonia del cliente. En caso de no tenerlo enviar _`colony.name`_
+  - `colony.name`: Nombre de la colonia del cliente (Solo en caso de no contar con _`colony.ID`_).
   - `municipality`: Nombre del Municipio del cliente
   - `city`: OBJETO de la ciudad del cliente
-    - `city.ID`: ID de la ciudad del cliente en el DMS. En caso de no tenerlo enviar estos 3 datos: `city.name`, `city.stateName` y `city.countryName`
-    - `city.name`: Nombre de la ciudad del cliente. Enviar en caso de no tener `city.ID`
-    - `city.stateName`: Nombre del estado del cliente. Enviar en caso de no tener `city.ID`
-    - `city.countryName`: Nombre del país del cliente. Enviar en caso de no tener `city.ID`
+    - `city.ID`: ID de la ciudad del cliente en el DMS. En caso de no tenerlo enviar estos 3 datos: _`city.name`_, _`city.stateName`_ y _`city.countryName`_
+    - `city.name`: Nombre de la ciudad del cliente. Enviar en caso de no tener _`city.ID`_
+    - `city.stateName`: Nombre del estado del cliente. Enviar en caso de no tener _`city.ID`_
+    - `city.countryName`: Nombre del país del cliente. Enviar en caso de no tener _`city.ID`_
   - `phones`: COLECCION de los télefonos del cliente, enviar un objeto por cada teléfono del cliente
     - `phones.type`: Solo se aceptan "celular", "casa" y "oficina"
     - `phones.number`: Número de telefono a 10 dígitos (9999999999)
   - `vendorVehicles`: OBJETO del Asesor
-    - `vendorVehicles.ID`: ID del asesor en el DMS. En caso de no tenerlo enviar `vendorVehicles.number`
-    - `vendorVehicles.number`: Número de asesor en el DMS, en caso de no tenerlo ni `vendorVehicles.ID` enviar estos 3 datos `vendorVehicles.firstName`, `vendorVehicles.paternalLastName` y `vendorVehicles.maternalLastName`.
-    - `vendorVehicles.firstName`: Nombre(s) del asesor. Enviar en caso de no tener `vendorVehicles.ID` o `vendorVehicles.number`
-    - `vendorVehicles.paternalLastName`: Apellido Paterno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener `vendorVehicles.ID` o `vendorVehicles.number`
-    - `vendorVehicles.maternalLastName`: Apellido Materno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener `vendorVehicles.ID` o `vendorVehicles.number`
+    - `vendorVehicles.ID`: ID del asesor en el DMS. En caso de no tenerlo enviar _`vendorVehicles.number`_
+    - `vendorVehicles.number`: Número de asesor en el DMS, en caso de no tenerlo ni _`vendorVehicles.ID`_ enviar estos 3 datos _`vendorVehicles.firstName`_, _`vendorVehicles.paternalLastName`_ y _`vendorVehicles.maternalLastName`_.
+    - `vendorVehicles.firstName`: Nombre(s) del asesor. Enviar en caso de no tener `_vendorVehicles.ID`_ o _`vendorVehicles.number`_
+    - `vendorVehicles.paternalLastName`: Apellido Paterno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener `_vendorVehicles.ID`_ o _`vendorVehicles.number`_
+    - `vendorVehicles.maternalLastName`: Apellido Materno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener `_vendorVehicles.ID`_ o _`vendorVehicles.number`_
 
 </details>
 
