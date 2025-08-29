@@ -1,4 +1,4 @@
-## Servicio para consultar/registrar/modificar Clientes
+## Servicio para administrar Clientes
 
 URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customers`
 
