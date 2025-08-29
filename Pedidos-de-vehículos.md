@@ -16,6 +16,15 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/salesOrders`
 
 * Datos requeridos
 
+-`vehicle`: OBJETO Vehiculo
+  -`vehicle.ID`: ID del vehiculo en el DMS. En caso de no tenerlo enviar `vehicle.inventoryNumber`
+
+* Datos requeridos
+
+-`vehicle`: OBJETO Vehículo
+  -`vehicle.ID`: ID del vehículo en el DMS. En caso de no tenerlo enviar `vehicle.inventoryNumber`
+
+
 -`vehicle`: OBJETO Vehículo.
     -`vehicle.ID`: ID del vehículo en el DMS. En caso de no tenerlo enviar `vehicle.inventoryNumber`.
     -`vehicle.inventoryNumber`: Número de inventario del vehículo en el DMS. En caso de no tenerlo enviar `vehicle.VIN` y solo en caso de no tener `vehicle.ID`.
