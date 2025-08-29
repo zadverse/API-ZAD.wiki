@@ -14,7 +14,7 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/reserves`
   - `vendorNumber`: ID del Asesor en el DMS. Enviar solo en caso de no tener `vendorID` .
   - `reserve`: true = Apartar, false = Desapartar.
 
-Request
+Request:
 ```json
 {
   "dealerID": 2040,
@@ -26,14 +26,15 @@ Request
 }
 ```
 
-Response con éxito
+Response con éxito:
 ```json
 {
   "success": true,
   "message": "Vehículo Apartado/Desapartado exitosamente"
 }
 ```
-Response sin éxito
+
+Response sin éxito:
 ```json
 {
   "success": false,
