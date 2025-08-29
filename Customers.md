@@ -103,8 +103,8 @@ El método regresa una colección del objeto [customer](https://github.com/zadve
     - `vendorVehicles.ID`: ID del asesor en el DMS. En caso de no tenerlo enviar _`vendorVehicles.number`_
     - `vendorVehicles.number`: Número de asesor en el DMS, en caso de no tenerlo ni _`vendorVehicles.ID`_ enviar estos 3 datos _`vendorVehicles.firstName`_, _`vendorVehicles.paternalLastName`_ y _`vendorVehicles.maternalLastName`_.
     - `vendorVehicles.firstName`: Nombre(s) del asesor. Enviar en caso de no tener `_vendorVehicles.ID`_ o _`vendorVehicles.number`_
-    - `vendorVehicles.paternalLastName`: Apellido Paterno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener `_vendorVehicles.ID`_ o _`vendorVehicles.number`_
-    - `vendorVehicles.maternalLastName`: Apellido Materno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener `_vendorVehicles.ID`_ o _`vendorVehicles.number`_
+    - `vendorVehicles.paternalLastName`: Apellido Paterno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener _`vendorVehicles.ID`_ o _`vendorVehicles.number`_
+    - `vendorVehicles.maternalLastName`: Apellido Materno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener _`vendorVehicles.ID`_ o _`vendorVehicles.number`_
 
 </details>
 
