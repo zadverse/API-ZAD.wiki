@@ -34,7 +34,7 @@ Response con error:
 
 * Datos requeridos
 
-  -`vehicle`: OBJETO Vehículo.
+-`vehicle`: OBJETO Vehículo.
     -`vehicle.ID`: ID del vehículo en el DMS. En caso de no tenerlo enviar `vehicle.inventoryNumber`.
     -`vehicle.inventoryNumber`: Número de inventario del vehículo en el DMS. En caso de no tenerlo enviar `vehicle.VIN` y solo en caso de no tener `vehicle.ID`.
     -`vehicle.VIN`: Número de serie o VIN del vehículo. Solo en caso de no tener `vehicle.ID` y `vehicle.inventoryNumber`.
