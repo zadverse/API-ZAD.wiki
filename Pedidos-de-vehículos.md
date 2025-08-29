@@ -35,6 +35,7 @@ Response con error:
 * Datos requeridos
 
   -`vehicle`: OBJETO Vehículo.
+
     -`vehicle.ID`: ID del vehículo en el DMS. En caso de no tenerlo enviar `vehicle.inventoryNumber`.
     -`vehicle.inventoryNumber`: Número de inventario del vehículo en el DMS. En caso de no tenerlo enviar `vehicle.VIN` y solo en caso de no tener `vehicle.ID`.
     -`vehicle.VIN`: Número de serie o VIN del vehículo. Solo en caso de no tener `vehicle.ID` y `vehicle.inventoryNumber`.
@@ -60,7 +61,7 @@ Response con error:
     - `usedVehicle.inventoryNumber`: Número de inventario del vehículo usado en el DMS. Solo en caso de no tener `usedVehicle.ID`.
     - `usedVehicle.VIN`: Número de serie o VIN del vehículo usado en el DMS. Solo en caso de no tener `usedVehicle.ID` y `usedVehicle.inventoryNumber`.
     - `usedVehicle.amount`: Importe a como se recibe el vehículo usado.
-  - upsellConcepts": COLECCION DE OBJETOS Otros Conceptos adicionales de venta.
+  - `upsellConcepts": COLECCION DE OBJETOS Otros Conceptos adicionales de venta.
     - `upsellConcepts.ID`: ID del concepto adicional de venta. En caso de no tenerlo enviar `upsellConcepts.description`.
     - `upsellConcepts.description`: Descripción del concepto adicional de venta. Enviar solo en caso de no tener `upsellConcepts.ID`.
     - `upsellConcepts.amount`: Importe del concepto adicional de venta.
