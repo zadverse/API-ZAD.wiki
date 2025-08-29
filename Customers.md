@@ -367,20 +367,6 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
       "CURP": false,
       "addreess": false,
       "RFC": false
-    },
-    "references": {
-      "comm1FullName": null,
-      "comm1FullAddress": null,
-      "comm1Phone": null,
-      "comm2FullName": null,
-      "comm2FullAddress": null,
-      "comm2Phone": null,
-      "pers1FullName": null,
-      "pers1FullAddress": null,
-      "pers1Phone": null,
-      "pers2FullName": null,
-      "pers2FullAddress": null,
-      "pers2Phone": null
     }
   },
   "company": {
@@ -575,6 +561,20 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
   "nationalityCountryID": "MX",
   "nationalityCountryName": "",
   "observations": "BUEN CLIENTE",
+  "references": {
+    "comm1FullName": null,
+    "comm1FullAddress": null,
+    "comm1Phone": null,
+    "comm2FullName": null,
+    "comm2FullAddress": null,
+    "comm2Phone": null,
+    "pers1FullName": null,
+    "pers1FullAddress": null,
+    "pers1Phone": null,
+    "pers2FullName": null,
+    "pers2FullAddress": null,
+    "pers2Phone": null
+  },
   "beneficialOwner": {
     "personType": 0,
     "firstNameOrCompanyName": "",
