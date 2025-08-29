@@ -6,7 +6,15 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/reserves`
 
 * Requiere Autenticación: `Authorization: Bearer <token>`: [`.../login`](https://github.com/JCZamudio22/API-ZAD/wiki/login)
 
-Request body
+* Datos requeridos:
+  - `dealerID`: ID de la agencia de donde se realizará el apartado.
+  - `vehicleID`: ID del vehículo en el DMS. En caso de no tenerlo enviar `VIN`.
+  - `VIN`: Número de serie o VIN del vehículo a 17 caracteres, solo enviar en caso de no tener `vehicleID`.
+  - `vendorID`: ID del Asesor en el DMS. En caso de no tenerlo enviar `vendorNumber`.
+  - `vendorNumber`: ID del Asesor en el DMS. Enviar solo en caso de no tener `vendorID` .
+  - `reserve`: true = Apartar, false = Desapartar.
+
+Request
 ```json
 {
   "dealerID": 2040,
@@ -18,10 +26,17 @@ Request body
 }
 ```
 
-* Datos requeridos:
-  - `dealerID`: ID de la agencia de donde se realizará el apartado.
-  - `vehicleID`: ID del vehículo en el DMS. En caso de no tenerlo, enviar `VIN`.
-  - `VIN`: Número de serie o VIN del vehículo a 17 caracteres, solo enviar en caso de no tener `vehicleID`.
-  - `vendorID`: ID del Asesor en el DMS. En caso de no tenerlo enviar `vendorNumber`.
-  - `vendorNumber`: ID del Asesor en el DMS. Enviar solo en caso de no tener `vendorID` .
-  - `reserve`: Indica si se aparta o desaparta el vehículo. true = apartar, false = desapartar.
+Response con éxito
+```json
+{
+  "success": true,
+  "message": "Vehículo Apartado/Desapartado exitosamente"
+}
+```
+Response sin éxito
+```json
+{
+  "success": false,
+  "message": "El Vehículo ya fue apartado"
+}
+```
