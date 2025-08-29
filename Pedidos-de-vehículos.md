@@ -11,8 +11,8 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/salesOrders`
 
 * Requiere Autenticación: `Authorization: Bearer <token>`: [`.../login`](https://github.com/zadverse/API-ZAD/wiki/login)
 
-* Indicaciones:
-  - Se espera recibir un request body del objeto [`salesOrder`](https://github.com/zadverse/API-ZAD/wiki/Pedidos-de-veh%C3%ADculos#objeto-salesorder) para registrar el pedido.
+* Body:
+  - Se espera recibir un request del objeto [`salesOrder`](https://github.com/zadverse/API-ZAD/wiki/Pedidos-de-veh%C3%ADculos#objeto-salesorder) para registrar el pedido.
 
 * Datos requeridos:
   - `vehicle`: OBJETO Vehículo.
