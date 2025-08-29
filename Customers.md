@@ -23,7 +23,9 @@ Enviar en el body el objeto [customer](https://github.com/JCZamudio22/API-ZAD/wi
 
   - `personType`: 1=Persona Física, 2=Persona Física con actividad empresarial, 3=Persona Moral
 
-  - EN CASO DE PERSONA FISICA:
+  EN CASO DE PERSONA FISICA:
+
+  - `person`: OBJETO Cliente Persona Física
     - `person.firstName`: Nombre(s)
     - `person.paternalLastName`: Apellido paterno
     - `person.maternalLastName`: Apellido materno
@@ -32,7 +34,9 @@ Enviar en el body el objeto [customer](https://github.com/JCZamudio22/API-ZAD/wi
     - `person.CURP`: Clave Única de Registro de Población
     - `person.birthDate`: Fecha de nacimiento (Formato: AAAA-MM-DD)
 
-  - EN CASO DE PERSONA MORAL (Empresa):
+  EN CASO DE PERSONA MORAL (Empresa):
+
+  - `company`: OBJETO Cliente Persona Moral
     - `company.name`: Razón Social
     - `company.capitalRegimeID`: ID del Régimen capital en el DMS, en caso de no tenerlo enviar `company.capitalRegimeDescription`
     - `company.capitalRegimeDescription`: Descripción del Régimen capital, ej. "SA DE CV"
@@ -82,7 +86,7 @@ Enviar en el body el objeto [customer](https://github.com/JCZamudio22/API-ZAD/wi
     - `city.name`: Nombre de la ciudad del cliente. Enviar en caso de no tener `city.ID`
     - `city.stateName`: Nombre del estado del cliente. Enviar en caso de no tener `city.ID`
     - `city.countryName`: Nombre del país del cliente. Enviar en caso de no tener `city.ID`
-  - `phones`: Colección de los télefonos del cliente, enviar un objeto por cada teléfono del cliente
+  - `phones`: COLECCION de los télefonos del cliente, enviar un objeto por cada teléfono del cliente
     - `phones.type`: Solo se aceptan "celular", "casa" y "oficina"
     - `phones.number`: Número de telefono a 10 dígitos (9999999999)
   - `vendorVehicles`: OBJETO del Asesor
