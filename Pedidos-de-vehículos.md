@@ -119,7 +119,7 @@ Este método es similar al Método POST.
   "bonusAmmount": 0,
   "usedVehicle": {
     "ID": 58951,
-    "inventoryNmber": 58951,
+    "inventoryNumber": 58951,
     "VIN": "JN8BT27T8GW015174",
     "amount": 125000
   },
