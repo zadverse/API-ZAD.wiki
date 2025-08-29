@@ -8,4 +8,4 @@ API Rest de ZAD
 
 * Módulo de Vehículos
   - [Apartados (reserves)](https://github.com/JCZamudio22/API-ZAD/wiki/Apartados)
-  - [Pedidos (SalesOrders)](https://github.com/JCZamudio22/API-ZAD/wiki/Pedidos)
+  - [Pedidos (SalesOrders)](https://github.com/zadverse/API-ZAD/wiki/Pedidos-de-veh%C3%ADculos)
