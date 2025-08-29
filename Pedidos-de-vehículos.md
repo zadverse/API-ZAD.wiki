@@ -6,9 +6,9 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/salesOrders`
 <summary>Método POST</summary>
 
 * Parámetros:
-  - `dealerID`: ID de la agencia
+  - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/dealers)
 
-* Requiere Autenticación: `Authorization: Bearer <token>`: [`.../api/zad/login`](https://github.com/JCZamudio22/API-ZAD/wiki/login)
+* Requiere Autenticación: `Authorization: Bearer <token>`: [`.../login`](https://github.com/zadverse/API-ZAD/wiki/login)
 
 * Indicaciones:
   - Se espera recibir un request body del objeto [`salesOrder`](https://github.com/zadverse/API-ZAD/wiki/Pedidos-de-veh%C3%ADculos#objeto-salesorder) para registrar el pedido.
