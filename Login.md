@@ -10,7 +10,7 @@ Request:
 ```json
 {
   "username": "zad",
-  "password": "ejRtdWQxMFA0c3M="
+  "password": "cGFzc3dvcmQ="
 }
 ```
 
