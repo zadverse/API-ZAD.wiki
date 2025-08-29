@@ -10,13 +10,14 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/salesOrders`
 
 * Requiere Autenticación: `Authorization: Bearer <token>`: [`.../api/zad/login`](https://github.com/JCZamudio22/API-ZAD/wiki/login)
 
-- Se espera recibir un request body del objeto [`salesOrder`](https://github.com/zadverse/API-ZAD/wiki/Pedidos-de-veh%C3%ADculos#objeto-salesorder) para registrar el pedido.
+* Indicaciones:
+  - Se espera recibir un request body del objeto [`salesOrder`](https://github.com/zadverse/API-ZAD/wiki/Pedidos-de-veh%C3%ADculos#objeto-salesorder) para registrar el pedido.
 
 Response exitoso:
 ```json
 {
   "success": true,
-  "salesOrderID": = 1234,
+  "salesOrderID": 1234,
   "message": "Pedido registrado exitosamente"
 }
 ```
@@ -25,7 +26,7 @@ Response con error:
 ```json
 {
   "success": false,
-  "salesOrderID": = null,
+  "salesOrderID": null,
   "message": 'Falta: (datos faltante o inexistente)'
 }
 ```
