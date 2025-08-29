@@ -6,6 +6,7 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customers`
 
 <details>
 <summary>Método GET</summary>
+<br>
 
 El método regresa una colección del objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#objeto-customer)
 
@@ -19,6 +20,7 @@ El método regresa una colección del objeto [customer](https://github.com/JCZam
 
 <details>
 <summary>Método POST</summary>
+<br>
 
 Enviar en el body el objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#objeto-customer), solo con los datos requeridos.
 
@@ -106,6 +108,7 @@ Enviar en el body el objeto [customer](https://github.com/JCZamudio22/API-ZAD/wi
 
 <details>
 <summary>Método PUT</summary>
+<br>
 
 Enviar en el body el objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#objeto-customer), con los datos requeridos.
 
