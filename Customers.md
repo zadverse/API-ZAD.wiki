@@ -1,4 +1,4 @@
-## Servicio para consultar/registrar/modificar clientes en el DMS "ZAD Automotriz v2.X"
+## Servicio para consultar/registrar/modificar Clientes
 
 URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customers`
 
