@@ -81,8 +81,8 @@ Response con error:
 Este método es similar al Método POST.
 
 * Datos requeridos
-  - `ID`: ID del pedido en el DMS.
-  - Además se requieren todos los mismos _Datos requeridos_ en el Método POST.
+  - `ID`: ID del pedido en el DMS (Esta propiedad se obtiene del response del Metodo POST).
+  - Además se requieren los mismos _Datos requeridos_ en el Método POST.
 
 </details>
 
