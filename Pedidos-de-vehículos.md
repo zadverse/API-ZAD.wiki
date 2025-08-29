@@ -4,7 +4,6 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/salesOrders`
 
 <details>
 <summary>Método POST</summary>
->>>
 
 * Parámetros:
   - `dealerID`: ID de la agencia
