@@ -2,9 +2,9 @@
 
 URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/reserves`
 
-## Método: `POST`
+## Método: POST
 
-* Requiere Autenticación: `Authorization: Bearer <token>`: [`.../api/zad/login`](https://github.com/JCZamudio22/API-ZAD/wiki/login)
+* Requiere Autenticación: `Authorization: Bearer <token>`: [`.../login`](https://github.com/JCZamudio22/API-ZAD/wiki/login)
 
 Request body
 ```json
