@@ -15,25 +15,18 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/salesOrders`
   - Se espera recibir un request body del objeto [`salesOrder`](https://github.com/zadverse/API-ZAD/wiki/Pedidos-de-veh%C3%ADculos#objeto-salesorder) para registrar el pedido.
 
 * Datos requeridos
-  - `vehicle`: OBJETO Vehículo
-    - `vehicle.ID`: ID del vehículo en el DMS. En caso de no tenerlo enviar `vehicle.inventoryNumber`
-
-* Datos requeridos
-
-  -`vehicle`: OBJETO Vehículo
-    -`vehicle.ID`: ID del vehículo en el DMS. En caso de no tenerlo enviar `vehicle.inventoryNumber`
-
-
+  - `vehicle`: OBJETO Vehículo.
+    - `vehicle.ID`: ID del vehículo en el DMS. En caso de no tenerlo enviar `vehicle.inventoryNumber`.
 -`vehicle`: OBJETO Vehículo.
-    -`vehicle.ID`: ID del vehículo en el DMS. En caso de no tenerlo enviar `vehicle.inventoryNumber`.
-    -`vehicle.inventoryNumber`: Número de inventario del vehículo en el DMS. En caso de no tenerlo enviar `vehicle.VIN` y solo en caso de no tener `vehicle.ID`.
-    -`vehicle.VIN`: Número de serie o VIN del vehículo. Solo en caso de no tener `vehicle.ID` y `vehicle.inventoryNumber`.
-  -`vendor`: OBJETO Asesor de ventas que realiza el pedido.
-    -`vendor.ID`: ID del asesor en el DMS. En caso de no tenerlo enviar `vendor.number`.
-    -`vendor.number`: Número del asesor en el DMS. En caso de no tenerlo y no tener `vendor.ID` enviar lo siguiente: `vendor.firstName`, `vendor.paternalLastName` y `vendor.maternalLastName`.
-    -`vendor.firstName`: Nombre(s) del asesor, solo en caso de no tener `vendor.ID` y `vendor.number`.
-    -`vendor.paternalLastName`: Apellido Paterno del asesor, solo en caso de no tener `vendor.ID` y `vendor.number`.
-    -`vendor.maternalLastName`: Apellido Materno del asesor, solo en caso de no tener `vendor.ID` y `vendor.number`.
+    - `vehicle.ID`: ID del vehículo en el DMS. En caso de no tenerlo enviar `vehicle.inventoryNumber`.
+    - `vehicle.inventoryNumber`: Número de inventario del vehículo en el DMS. En caso de no tenerlo enviar `vehicle.VIN` y solo en caso de no tener `vehicle.ID`.
+    - `vehicle.VIN`: Número de serie o VIN del vehículo. Solo en caso de no tener `vehicle.ID` y `vehicle.inventoryNumber`.
+  - `vendor`: OBJETO Asesor de ventas que realiza el pedido.
+    - `vendor.ID`: ID del asesor en el DMS. En caso de no tenerlo enviar `vendor.number`.
+    - `vendor.number`: Número del asesor en el DMS. En caso de no tenerlo y no tener `vendor.ID` enviar lo siguiente: `vendor.firstName`, `vendor.paternalLastName` y `vendor.maternalLastName`.
+    - `vendor.firstName`: Nombre(s) del asesor, solo en caso de no tener `vendor.ID` y `vendor.number`.
+    - `vendor.paternalLastName`: Apellido Paterno del asesor, solo en caso de no tener `vendor.ID` y `vendor.number`.
+    - `vendor.maternalLastName`: Apellido Materno del asesor, solo en caso de no tener `vendor.ID` y `vendor.number`.
   - `customerID`: ID del cliente en el DMS.
   - `salesType`: OBJETO Tipo de venta.
     - `salesType.ID`: ID del Tipo de venta en el DMS. En caso de no tenerlo enviar `salesType.description`.
