@@ -4,7 +4,8 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customers`
 
 * Requiere Autenticación: `Authorization: Bearer <token>`: [`.../login`](https://github.com/JCZamudio22/API-ZAD/wiki/login)
 
-## Método GET
+<details>
+<summary>Método GET</summary>
 
 El método regresa una colección del objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#objeto-customer)
 
@@ -14,7 +15,10 @@ El método regresa una colección del objeto [customer](https://github.com/JCZam
   - `paternalLastName`: Apellido Paterno del cliente
   - `maternalLastName`: Apellido Materno del cliente
 
-## Método POST
+</details>
+
+<details>
+<summary>Método POST</summary>
 
 Enviar en el body el objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#objeto-customer), solo con los datos requeridos.
 
@@ -98,7 +102,10 @@ Enviar en el body el objeto [customer](https://github.com/JCZamudio22/API-ZAD/wi
     - `vendorVehicles.paternalLastName`: Apellido Paterno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener `vendorVehicles.ID` o `vendorVehicles.number`
     - `vendorVehicles.maternalLastName`: Apellido Materno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener `vendorVehicles.ID` o `vendorVehicles.number`
 
-## Método PUT
+</details>
+
+<details>
+<summary>Método PUT</summary>
 
 Enviar en el body el objeto [customer](https://github.com/JCZamudio22/API-ZAD/wiki/Customers#objeto-customer), con los datos requeridos.
 
@@ -343,6 +350,8 @@ La mayoría de los datos a actualizar están condicionados por los tipos de pers
       - `beneficialOwner.references.pers2FullName`: Nombre completo Referencia Personal  #2
       - `beneficialOwner.references.pers2FullAddress`: Nombre completo Referencia Personal  #2
       - `beneficialOwner.references.pers2Phone`: Nombre completo Referencia Personal  #2
+
+</details>
 
 ## Objeto customer
 ```json
