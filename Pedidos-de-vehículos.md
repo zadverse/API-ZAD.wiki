@@ -15,9 +15,8 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/salesOrders`
   - Se espera recibir un request body del objeto [`salesOrder`](https://github.com/zadverse/API-ZAD/wiki/Pedidos-de-veh%C3%ADculos#objeto-salesorder) para registrar el pedido.
 
 * Datos requeridos
-
--`vehicle`: OBJETO Vehiculo
-  -`vehicle.ID`: ID del vehiculo en el DMS. En caso de no tenerlo enviar `vehicle.inventoryNumber`
+  - `vehicle`: OBJETO Vehículo
+    - `vehicle.ID`: ID del vehículo en el DMS. En caso de no tenerlo enviar `vehicle.inventoryNumber`
 
 * Datos requeridos
 
