@@ -11,7 +11,7 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customers`
 El método regresa una colección del objeto [customer](https://github.com/zadverse/API-ZAD/wiki/Customers#objeto-customer)
 
 * Parámetros:
-  - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/login)
+  - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/dealers)
   - `firstNameOrCompanyName`: Nombre(s) del cliente o Razón Social de la empresa (no debe llevar Régimen Capital: SA, SA de CV, etc.)
   - `paternalLastName`: Apellido Paterno del cliente
   - `maternalLastName`: Apellido Materno del cliente
@@ -23,7 +23,7 @@ El método regresa una colección del objeto [customer](https://github.com/zadve
 <br>
 
 * Parámetros:
-  - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/login)
+  - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/dealers)
 
 * Request:
   - Enviar en el body el objeto [customer](https://github.com/zadverse/API-ZAD/wiki/Customers#objeto-customer), con los datos requeridos.
@@ -113,7 +113,7 @@ El método regresa una colección del objeto [customer](https://github.com/zadve
 <br>
 
 * Parametros:
-  - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/login)
+  - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/dealers)
 
 * Request:
   - Enviar en el body el objeto [customer](https://github.com/zadverse/API-ZAD/wiki/Customers#objeto-customer), con los datos requeridos.
