@@ -16,19 +16,19 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/salesOrders`
 
 * Datos requeridos:
   - `vehicle`: OBJETO Vehículo.
-    - `vehicle.ID`: ID del vehículo en el DMS. En caso de no tenerlo enviar `vehicle.inventoryNumber`.
-    - `vehicle.inventoryNumber`: Número de inventario del vehículo en el DMS. En caso de no tenerlo enviar `vehicle.VIN` y solo en caso de no tener `vehicle.ID`.
-    - `vehicle.VIN`: Número de serie o VIN del vehículo. Solo en caso de no tener `vehicle.ID` y `vehicle.inventoryNumber`.
+    - `vehicle.ID`: ID del vehículo en el DMS. En caso de no tenerlo enviar _`vehicle.inventoryNumber`_.
+    - `vehicle.inventoryNumber`: Número de inventario del vehículo en el DMS. En caso de no tenerlo enviar _`vehicle.VIN`_ y solo en caso de no tener _`vehicle.ID`_.
+    - `vehicle.VIN`: Número de serie o VIN del vehículo. Solo en caso de no tener _`vehicle.ID`_ y _`vehicle.inventoryNumber`_.
   - `vendor`: OBJETO Asesor de ventas que realiza el pedido.
-    - `vendor.ID`: ID del asesor en el DMS. En caso de no tenerlo enviar `vendor.number`.
-    - `vendor.number`: Número del asesor en el DMS. En caso de no tenerlo y no tener `vendor.ID` enviar lo siguiente: `vendor.firstName`, `vendor.paternalLastName` y `vendor.maternalLastName`.
-    - `vendor.firstName`: Nombre(s) del asesor, solo en caso de no tener `vendor.ID` y `vendor.number`.
-    - `vendor.paternalLastName`: Apellido Paterno del asesor, solo en caso de no tener `vendor.ID` y `vendor.number`.
-    - `vendor.maternalLastName`: Apellido Materno del asesor, solo en caso de no tener `vendor.ID` y `vendor.number`.
+    - `vendor.ID`: ID del asesor en el DMS. En caso de no tenerlo enviar _`vendor.number`_.
+    - `vendor.number`: Número del asesor en el DMS. En caso de no tenerlo y no tener `vendor.ID` enviar lo siguiente: _`vendor.firstName`_, _`vendor.paternalLastName`_ y _`vendor.maternalLastName`_.
+    - `vendor.firstName`: Nombre(s) del asesor, solo en caso de no tener _`vendor.ID`_ y _`vendor.number`_.
+    - `vendor.paternalLastName`: Apellido Paterno del asesor, solo en caso de no tener _`vendor.ID`_ y _`vendor.number`_.
+    - `vendor.maternalLastName`: Apellido Materno del asesor, solo en caso de no tener _`vendor.ID`_ y _`vendor.number`_.
   - `customerID`: ID del cliente en el DMS.
   - `salesType`: OBJETO Tipo de venta.
-    - `salesType.ID`: ID del Tipo de venta en el DMS. En caso de no tenerlo enviar `salesType.description`.
-    - `salesType.description`: Descripción del Tipo de venta en el DMS. Enviar solo en caso de no contar con `salesType.ID`.
+    - `salesType.ID`: ID del Tipo de venta en el DMS. En caso de no tenerlo enviar _`salesType.description`_.
+    - `salesType.description`: Descripción del Tipo de venta en el DMS. Enviar solo en caso de no contar con _`salesType.ID`_.
   - `totalAmount`: Importe total de venta del vehículo.
   - `financialAttempt`: Si el asesor intentó vender primero por financiera.
   - `financialAmount`: Importe total de venta del vehículo.
@@ -37,21 +37,21 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/salesOrders`
   - `participationAmmount`: Importe de Participación.
   - `bonusAmmount`: Importe de Bonificación.
   - `usedVehicle`: OBJETO Vehículo Usado a cuenta.
-    - `usedVehicle.ID`: ID del vehículo usado en el DMS. En caso de no tenerlo enviar `usedVehicle.inventoryNumber`.
-    - `usedVehicle.inventoryNumber`: Número de inventario del vehículo usado en el DMS. Solo en caso de no tener `usedVehicle.ID`.
-    - `usedVehicle.VIN`: Número de serie o VIN del vehículo usado en el DMS. Solo en caso de no tener `usedVehicle.ID` y `usedVehicle.inventoryNumber`.
+    - `usedVehicle.ID`: ID del vehículo usado en el DMS. En caso de no tenerlo enviar _`usedVehicle.inventoryNumber`_.
+    - `usedVehicle.inventoryNumber`: Número de inventario del vehículo usado en el DMS. Solo en caso de no tener _`usedVehicle.ID`_.
+    - `usedVehicle.VIN`: Número de serie o VIN del vehículo usado en el DMS. Solo en caso de no tener _`usedVehicle.ID`_ y _`usedVehicle.inventoryNumber`_.
     - `usedVehicle.amount`: Importe a como se recibe el vehículo usado.
   - `upsellConcepts": COLECCION DE OBJETOS Otros Conceptos adicionales de venta.
-    - `upsellConcepts.ID`: ID del concepto adicional de venta. En caso de no tenerlo enviar `upsellConcepts.description`.
-    - `upsellConcepts.description`: Descripción del concepto adicional de venta. Enviar solo en caso de no tener `upsellConcepts.ID`.
-    - `upsellConcepts.amount`: Importe del concepto adicional de venta.
-    - `upsellConcepts.reference`: Referencia del concepto adicional de venta.
-    - `upsellConcepts.expirationDate`: Fecha de vencimiento del concepto adicional de venta.
+    - `upsellConcepts.ID`: ID del concepto. En caso de no tenerlo enviar _`upsellConcepts.description`_.
+    - `upsellConcepts.description`: Descripción del concepto. Enviar solo en caso de no tener _`upsellConcepts.ID`_.
+    - `upsellConcepts.amount`: Importe del concepto.
+    - `upsellConcepts.reference`: Referencia del concepto.
+    - `upsellConcepts.expirationDate`: Fecha de vencimiento del concepto.
   - `CFDIUsage`: OBJETO Uso de CFDI.
-    - `CFDIUsage.code`: Código del Uso del CFDI. En caso de no tenerlo enviar `CFDIUsage.description`.
-    - `CFDIUsage.description`: Descripción del Uso del CFDI. Enviar solo en caso de no tener `CFDIUsage.code`.
+    - `CFDIUsage.code`: Código del Uso del CFDI. En caso de no tenerlo enviar _`CFDIUsage.description`_.
+    - `CFDIUsage.description`: Descripción del Uso del CFDI. Enviar solo en caso de no tener _`CFDIUsage.code`_.
   - `additional`: OBJETO Datos adicionales.
-    - `additional.salesOrderID`: ID del pedido del proveedor para actualizarlo posteriormente.
+    - `additional.salesOrderID`: ID del pedido del proveedor externo para actualizarlo posteriormente.
 
 Response exitoso:
 ```json
@@ -80,8 +80,8 @@ Response con error:
 Este método es similar al Método POST.
 
 * Datos requeridos:
-  - `ID`: ID del pedido en el DMS (Esta propiedad se obtiene del response del Metodo POST).
-  - Además se requieren los mismos _Datos requeridos_ en el Método POST.
+  - `ID`: ID del pedido en el DMS (Esta propiedad se obtiene en el response del Metodo POST).
+  - Además se requieren los mismos _Datos requeridos_ del Método POST.
 
 </details>
 
