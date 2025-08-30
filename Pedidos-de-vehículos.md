@@ -85,7 +85,7 @@ Este método es similar al Método POST.
 
 </details>
 
-### OBJETO salesOrder
+### Objeto salesOrder
 ```json
 {
   "ID": null,
