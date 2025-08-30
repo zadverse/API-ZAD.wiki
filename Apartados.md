@@ -7,7 +7,7 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/reserves`
 * Requiere Autenticación: `Authorization: Bearer <token>`: [`.../login`](https://github.com/JCZamudio22/API-ZAD/wiki/login)
 
 * Datos requeridos:
-  - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/login)
+  - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/dealers)
   - `vehicleID`: ID del vehículo en el DMS. En caso de no tenerlo enviar `VIN`.
   - `VIN`: Número de serie o VIN del vehículo a 17 caracteres, solo enviar en caso de no tener `vehicleID`.
   - `vendorID`: ID del Asesor en el DMS. En caso de no tenerlo enviar `vendorNumber`.
