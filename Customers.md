@@ -14,8 +14,7 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customers`
   - `paternalLastName`: Apellido Paterno del cliente
   - `maternalLastName`: Apellido Materno del cliente
 
-Response:
-
+* Response:
 En caso de encontrar coincidencias el método regresa una colección `data` del objeto [customer](https://github.com/zadverse/API-ZAD/wiki/Customers#objeto-customer)
 
 ```json
@@ -384,6 +383,7 @@ En caso de encontrar coincidencias el método regresa una colección `data` del 
   "customerID": 123,
   "message": "Cliente Actualizado exitosamente/Falta algún dato requerido"
 }
+```
 
 </details>
 
