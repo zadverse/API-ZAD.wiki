@@ -1,4 +1,4 @@
-## Servicio para registrar/actualizar pedidos de vehículos
+## Servicio para administrar pedidos de vehículos
 
 URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/salesOrders`
 
