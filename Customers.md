@@ -16,15 +16,16 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customers`
 
 Response:
 
-El método regresa una colección `data` del objeto [customer](https://github.com/zadverse/API-ZAD/wiki/Customers#objeto-customer)
+En caso de encontrar coincidencias el método regresa una colección `data` del objeto [customer](https://github.com/zadverse/API-ZAD/wiki/Customers#objeto-customer)
 
-```
+```json
 {
   "success": true/false,
   "message": "Consulta exitosa/No existen coincidencias",
   "data": []
 }
 ```
+
 </details>
 
 <details>
