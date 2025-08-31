@@ -130,7 +130,7 @@ Response:
 <summary>Método PUT</summary>
 <br>
 
-* Parametros:
+* Parámetros:
   - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/dealers)
 
 * Request:
