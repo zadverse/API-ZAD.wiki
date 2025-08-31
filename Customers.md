@@ -8,14 +8,23 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customers`
 <summary>Método GET</summary>
 <br>
 
-El método regresa una colección del objeto [customer](https://github.com/zadverse/API-ZAD/wiki/Customers#objeto-customer)
-
 * Parámetros:
   - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/dealers)
   - `firstNameOrCompanyName`: Nombre(s) del cliente o Razón Social de la empresa (no debe llevar Régimen Capital: SA, SA de CV, etc.)
   - `paternalLastName`: Apellido Paterno del cliente
   - `maternalLastName`: Apellido Materno del cliente
 
+Response:
+
+El método regresa una colección `data` del objeto [customer](https://github.com/zadverse/API-ZAD/wiki/Customers#objeto-customer)
+
+```
+{
+  "success": true/false,
+  "message": "Consulta exitosa/No existen coincidencias",
+  "data": []
+}
+```
 </details>
 
 <details>
