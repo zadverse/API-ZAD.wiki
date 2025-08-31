@@ -32,43 +32,34 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/salesOrders`
     - `salesType.description`: Descripción del Tipo de venta en el DMS. Enviar solo en caso de no contar con _`salesType.ID`_.
   - `totalAmount`: Importe total de venta del vehículo.
   - `financialAttempt`: Si el asesor intentó vender primero por financiera.
-  - `financialAmount`: Importe total de venta del vehículo.
+  - `financialAmount`: Importe Financiado.
   - `taxPercentage`: Porcentaje de IVA. En caso de no enviar se tomará el predeterminado del DMS.
-  - `depositAmount`: Importe del enganche.
+  - `depositAmount`: Importe del Enganche.
   - `participationAmmount`: Importe de Participación.
   - `bonusAmmount`: Importe de Bonificación.
   - `usedVehicle`: OBJETO Vehículo Usado a cuenta.
     - `usedVehicle.ID`: ID del vehículo usado en el DMS. En caso de no tenerlo enviar _`usedVehicle.inventoryNumber`_.
     - `usedVehicle.inventoryNumber`: Número de inventario del vehículo usado en el DMS. Solo en caso de no tener _`usedVehicle.ID`_.
     - `usedVehicle.VIN`: Número de serie o VIN del vehículo usado en el DMS. Solo en caso de no tener _`usedVehicle.ID`_ y _`usedVehicle.inventoryNumber`_.
-    - `usedVehicle.amount`: Importe a como se recibe el vehículo usado.
+    - `usedVehicle.amount`: Importe del valor del vehículo usado.
   - `upsellConcepts`: COLECCION DE OBJETOS Otros Conceptos adicionales de venta.
     - `upsellConcepts.ID`: ID del concepto. En caso de no tenerlo enviar _`upsellConcepts.description`_.
     - `upsellConcepts.description`: Descripción del concepto. Enviar solo en caso de no tener _`upsellConcepts.ID`_.
     - `upsellConcepts.amount`: Importe del concepto.
-    - `upsellConcepts.reference`: Referencia del concepto.
-    - `upsellConcepts.expirationDate`: Fecha de vencimiento del concepto.
-  - `CFDIUsage`: OBJETO Uso de CFDI.
+    - `upsellConcepts.reference`: Referencia del concepto (en caso de aplicar).
+    - `upsellConcepts.expirationDate`: Fecha de vencimiento del concepto (en caso de aplicar).
+  - `CFDIUsage`: OBJETO Uso del CFDI.
     - `CFDIUsage.code`: Código del Uso del CFDI. En caso de no tenerlo enviar _`CFDIUsage.description`_.
     - `CFDIUsage.description`: Descripción del Uso del CFDI. Enviar solo en caso de no tener _`CFDIUsage.code`_.
   - `additional`: OBJETO Datos adicionales.
     - `additional.salesOrderID`: ID del pedido del proveedor externo para actualizarlo posteriormente.
 
-Response exitoso:
+Response:
 ```json
 {
-  "success": true,
-  "salesOrderID": 1234,
-  "message": "Pedido registrado exitosamente"
-}
-```
-
-Response con error:
-```json
-{
-  "success": false,
-  "salesOrderID": null,
-  "message": "Falta: (dato faltante o inexistente)"
+  "success": true/false,
+  "salesOrderID": 1234/null,
+  "message": "Pedido registrado exitosamente / Falta: (dato faltante o inexistente)"
 }
 ```
 
@@ -81,8 +72,8 @@ Response con error:
 Este método es similar al Método POST.
 
 * Datos requeridos:
+  - Los mismos _Datos requeridos_ del Método POST.
   - `ID`: ID del pedido en el DMS (Esta propiedad se obtiene en el response del Metodo POST).
-  - Además se requieren los mismos _Datos requeridos_ del Método POST.
 
 </details>
 
