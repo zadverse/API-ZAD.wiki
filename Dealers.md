@@ -18,7 +18,7 @@ Response
   },
   {
     "dealerID": 2,
-    "dealerName": "KIA",
+    "dealerName": "BYD",
     "active": true,
     "appointmentDaysMin": null,
     "appointmentDaysMax": null
