@@ -42,7 +42,7 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/salesOrders`
     - `usedVehicle.inventoryNumber`: Número de inventario del vehículo usado en el DMS. Solo en caso de no tener _`usedVehicle.ID`_.
     - `usedVehicle.VIN`: Número de serie o VIN del vehículo usado en el DMS. Solo en caso de no tener _`usedVehicle.ID`_ y _`usedVehicle.inventoryNumber`_.
     - `usedVehicle.amount`: Importe a como se recibe el vehículo usado.
-  - `upsellConcepts": COLECCION DE OBJETOS Otros Conceptos adicionales de venta.
+  - `upsellConcepts`: COLECCION DE OBJETOS Otros Conceptos adicionales de venta.
     - `upsellConcepts.ID`: ID del concepto. En caso de no tenerlo enviar _`upsellConcepts.description`_.
     - `upsellConcepts.description`: Descripción del concepto. Enviar solo en caso de no tener _`upsellConcepts.ID`_.
     - `upsellConcepts.amount`: Importe del concepto.
