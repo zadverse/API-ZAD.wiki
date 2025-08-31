@@ -1,1 +1,1 @@
-ZAD - Todos los derechos reservados. [Volver a Home](https://github.com/zadverse/API-ZAD/wiki)
+API Rest ZAD. [Volver a Home](https://github.com/zadverse/API-ZAD/wiki)
