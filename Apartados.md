@@ -19,25 +19,18 @@ Request:
 {
   "dealerID": 2040,
   "vehicleID": 20,
-  "VIN": "3GCPD9EKXPG338092",
+  "VIN": "3GCPD9EKXPG000000",
   "vendorID": 7,
   "vendorNumber": 1,
   "reserve": true
 }
 ```
 
-Response con éxito:
+Response:
 ```json
 {
-  "success": true,
-  "message": "Vehículo Apartado/Desapartado exitosamente"
+  "success": true/false,
+  "message": "Vehículo Apartado (Desapartado) exitosamente / El Vehículo ya fue apartado"
 }
 ```
 
-Response sin éxito:
-```json
-{
-  "success": false,
-  "message": "El Vehículo ya fue apartado"
-}
-```
