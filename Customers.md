@@ -14,9 +14,9 @@ URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customers`
   - `paternalLastName`: Apellido Paterno del cliente
   - `maternalLastName`: Apellido Materno del cliente
 
-* Response:
-En caso de encontrar coincidencias el método regresa una colección `data` del objeto [customer](https://github.com/zadverse/API-ZAD/wiki/Customers#objeto-customer)
+Response:
 
+En caso de encontrar coincidencias el método regresa una colección `data` del objeto [customer](https://github.com/zadverse/API-ZAD/wiki/Customers#objeto-customer)
 ```json
 {
   "success": true/false,
@@ -115,7 +115,7 @@ En caso de encontrar coincidencias el método regresa una colección `data` del 
     - `vendorVehicles.paternalLastName`: Apellido Paterno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener _`vendorVehicles.ID`_ o _`vendorVehicles.number`_
     - `vendorVehicles.maternalLastName`: Apellido Materno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener _`vendorVehicles.ID`_ o _`vendorVehicles.number`_
 
-* Response:
+Response:
 ```json
 {
   "success": true/false,
@@ -376,7 +376,7 @@ En caso de encontrar coincidencias el método regresa una colección `data` del 
       - `beneficialOwner.references.pers2FullAddress`: Nombre completo Referencia Personal  #2
       - `beneficialOwner.references.pers2Phone`: Nombre completo Referencia Personal  #2
 
-* Response:
+Response:
 ```json
 {
   "success": true/false,
