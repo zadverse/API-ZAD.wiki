@@ -387,7 +387,7 @@ Response:
 
 </details>
 
-## Objeto customer
+### Objeto customer
 ```json
 {
   "ID": 94500,
