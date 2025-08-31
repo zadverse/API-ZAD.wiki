@@ -115,6 +115,15 @@ El método regresa una colección `data` del objeto [customer](https://github.co
     - `vendorVehicles.paternalLastName`: Apellido Paterno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener _`vendorVehicles.ID`_ o _`vendorVehicles.number`_
     - `vendorVehicles.maternalLastName`: Apellido Materno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener _`vendorVehicles.ID`_ o _`vendorVehicles.number`_
 
+* Response:
+```json
+{
+  "success": true/false,
+  "customerID": 123/null,
+  "message": "Cliente registrado exitosamente/Falta algún dato requerido"
+}
+```
+
 </details>
 
 <details>
@@ -366,6 +375,14 @@ El método regresa una colección `data` del objeto [customer](https://github.co
       - `beneficialOwner.references.pers2FullName`: Nombre completo Referencia Personal  #2
       - `beneficialOwner.references.pers2FullAddress`: Nombre completo Referencia Personal  #2
       - `beneficialOwner.references.pers2Phone`: Nombre completo Referencia Personal  #2
+
+* Response:
+```json
+{
+  "success": true/false,
+  "customerID": 123,
+  "message": "Cliente Actualizado exitosamente/Falta algún dato requerido"
+}
 
 </details>
 
