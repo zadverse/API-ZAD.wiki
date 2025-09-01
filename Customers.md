@@ -20,7 +20,7 @@ En caso de encontrar coincidencias el método regresa una colección `data` del 
 ```json
 {
   "success": true/false,
-  "message": "Consulta exitosa/No existen coincidencias",
+  "message": "Consulta exitosa / No existen coincidencias",
   "data": []
 }
 ```
@@ -120,7 +120,7 @@ Response:
 {
   "success": true/false,
   "customerID": 123/null,
-  "message": "Cliente registrado exitosamente/Falta algún dato requerido"
+  "message": "Cliente registrado exitosamente / Falta algún dato requerido"
 }
 ```
 
@@ -190,6 +190,8 @@ Response:
   - `company`: OBJETO Persona Moral
     - `company.typeID`: ID del Tipo de empresa. En caso de no tenerlo enviar _`company.typeDescription`_
     - `company.typeDescription`: Descripción del Tipo de empresa, ej "Sociedad Mercantiles o Civiles". Solo en caso de no tener _`company.typeID`_
+    - `company.subTypeID`: ID del Sub Tipo de empresa. En caso de no tenerlo enviar _`company.subTypeDescription`_
+    - `company.subTypeDescription`: Descripción del Sub Tipo de empresa, en caso de ser Tipo de empresa del _Sistema Finaciero_ o del _Derecho Público_, ej. "Casas de Bolsa o Secretaría de Gobernación". Solo en caso de no tener _`company.subTypeID`_
     - `company.establishmentDate`: Fecha de constitución
     - `company.publicPropRegDate`: Fecha del Registro Público de la Propiedad
     - `company.foreignEstablishmentDate`: Fecha de establecimiento de la empresa extranjera
@@ -424,6 +426,8 @@ Response:
     "nationalityName": null,
     "typeID": null,
     "typeDescription": null,
+    "subTypeID": null,
+    "subTypeDescription": null,
     "capitalRegimeID": null,
     "capitalRegimeDescription": null,
     "establishmentDate": null,
@@ -744,5 +748,4 @@ Response:
     }
   }
 }
-
 ```
