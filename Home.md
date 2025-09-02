@@ -9,4 +9,4 @@
 
 * Módulo de Vehículos
   - [Apartados (reserves)](https://github.com/JCZamudio22/API-ZAD/wiki/Apartados)
-  - [Pedidos (SalesOrders)](https://github.com/zadverse/API-ZAD/wiki/Pedidos-de-veh%C3%ADculos)
+  - [Pedidos (salesOrders)](https://github.com/zadverse/API-ZAD/wiki/Pedidos-de-veh%C3%ADculos)
