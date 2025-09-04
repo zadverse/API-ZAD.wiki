@@ -1,5 +1,7 @@
 ## Servicios de la API Rest de ZAD
 
+URL: `http://premier.zad.mx:1100/api`
+
 * Generales
   - [Login](https://github.com/JCZamudio22/API-ZAD/wiki/Login)
   - [Dealers](https://github.com/JCZamudio22/API-ZAD/wiki/Dealers)
