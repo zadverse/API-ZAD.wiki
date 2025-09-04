@@ -1,6 +1,6 @@
 ## Servicio para apartar/desapartar vehículos
 
-URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/reserves`
+URL: URL Base + `/vehicles/reserves`
 
 ### Método: POST
 
