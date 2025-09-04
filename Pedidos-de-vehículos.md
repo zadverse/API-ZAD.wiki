@@ -1,6 +1,6 @@
 ## Servicio para administrar pedidos de vehículos
 
-URL: `http://apps.grupo-premier.com.mx:1100/api/zad/vehicles/salesOrders`
+URL: `/vehicles/salesOrders`
 
 <details>
 <summary>Método POST</summary>
