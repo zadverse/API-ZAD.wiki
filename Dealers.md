@@ -1,6 +1,6 @@
 ## Servicio para obtener la lista de agencias o dealers disponibles.
 
-URL: `http://apps.grupo-premier.com.mx:1100/api/zad/dealers`
+URL: `/dealers`
 
 ## Método: GET
 
