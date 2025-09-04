@@ -1,6 +1,6 @@
 ## Servicio para apartar/desapartar vehículos
 
-URL: URL Base + `/vehicles/reserves`
+URL: `/vehicles/reserves`
 
 ### Método: POST
 
