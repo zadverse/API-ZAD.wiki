@@ -1,6 +1,6 @@
 ## Servicio para administrar los Clientes
 
-URL: `http://apps.grupo-premier.com.mx:1100/api/zad/customers/customers`
+URL: `/customers/customers`
 
 * Requiere Autenticación: `Authorization: Bearer <token>`: [`.../login`](https://github.com/zadverse/API-ZAD/wiki/login)
 
