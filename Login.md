@@ -2,7 +2,7 @@
 
 Este servicio es para obtener el token de autenticación requerido para los demas servicios de la API: `Authorization: Bearer <token>`
 
-URL: `http://apps.grupo-premier.com.mx:1100/api/zad/login`
+URL: `/login`
 
 ### Método: POST
 
