@@ -1,1 +1,1 @@
-API Rest ZAD. [Volver a la página principal](https://github.com/zadverse/API-ZAD/wiki)
+API Rest ZAD. [Ir a la página principal](https://github.com/zadverse/API-ZAD/wiki)
