@@ -1,5 +1,9 @@
 ## Servicio para administrar pedidos de vehículos
 
+| Fecha | Usuario | Revisión |
+| ----- | ------- | -------- |
+| 01/10/2025 | JC | En caso de no contar con alguna propiedad de los objetos upsellConcepts y enviar valor _null_ y |
+
 URL: `/vehicles/salesOrders`
 
 <details>
@@ -38,12 +42,12 @@ URL: `/vehicles/salesOrders`
   - `participationAmmount`: Importe de Participación.
   - `bonusAmmount`: Importe de Bonificación.
   - `usedVehicle`: OBJETO Vehículo Usado a cuenta.
-    - `usedVehicle.ID`: ID del vehículo usado en el DMS. En caso de no tenerlo enviar _`usedVehicle.inventoryNumber`_.
+    - `usedVehicle.ID`: ID del vehículo usado en el DMS. En caso de no tenerlo mandarlo null y enviar la propiedad _`usedVehicle.inventoryNumber`_.
     - `usedVehicle.inventoryNumber`: Número de inventario del vehículo usado en el DMS. Solo en caso de no tener _`usedVehicle.ID`_.
     - `usedVehicle.VIN`: Número de serie o VIN del vehículo usado en el DMS. Solo en caso de no tener _`usedVehicle.ID`_ y _`usedVehicle.inventoryNumber`_.
     - `usedVehicle.amount`: Importe del valor del vehículo usado.
   - `upsellConcepts`: COLECCION DE OBJETOS Otros Conceptos adicionales de venta.
-    - `upsellConcepts.ID`: ID del concepto. En caso de no tenerlo enviar _`upsellConcepts.description`_.
+    - `upsellConcepts.ID`: ID del concepto. En caso de no tenerlo mandar _null_ y enviar la propiedad _`upsellConcepts.description`_.
     - `upsellConcepts.description`: Descripción del concepto. Enviar solo en caso de no tener _`upsellConcepts.ID`_.
     - `upsellConcepts.amount`: Importe del concepto.
     - `upsellConcepts.reference`: Referencia del concepto (en caso de aplicar).
