@@ -2,7 +2,8 @@
 
 | Fecha | Usuario | Revisión |
 | ----- | ------- | -------- |
-| 01/10/2025 | JC | En caso de no contar con alguna propiedad de los objetos upsellConcepts y enviar valor _null_ y |
+| 01/10/2025 | JC | Se agrega el objeto promissoryNotes, se omitió por error |
+| 01/10/2025 | JC | En caso de no contar con alguna propiedad de los objetos `upsellConcepts` y `promissoryNotes` enviarlas con valor _null_ |
 
 URL: `/vehicles/salesOrders`
 
