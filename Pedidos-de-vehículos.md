@@ -54,9 +54,9 @@ URL: `/vehicles/salesOrders`
     - `upsellConcepts.reference`: Referencia del concepto (en caso de aplicar).
     - `upsellConcepts.expirationDate`: Fecha de vencimiento del concepto (en caso de aplicar).
   - `promissoryNotes`: COLECCION DE OBJETOS Documentos o Pagarés.
-    - `upsellConcepts.reference`: Número o referencia del pagaré.
-    - `upsellConcepts.expirationDate`: Fecha de vencimiento del pagaré.
-    - `upsellConcepts.amount`: Importe del pagaré.
+    - `promissoryNotes.reference`: Número o referencia del pagaré.
+    - `promissoryNotes.expirationDate`: Fecha de vencimiento del pagaré.
+    - `promissoryNotes.amount`: Importe del pagaré.
   - `CFDIUsage`: OBJETO Uso del CFDI.
     - `CFDIUsage.code`: Código del Uso del CFDI. En caso de no tenerlo enviar _`CFDIUsage.description`_.
     - `CFDIUsage.description`: Descripción del Uso del CFDI. Enviar solo en caso de no tener _`CFDIUsage.code`_.
