@@ -1,5 +1,9 @@
 ## Servicio para administrar los Clientes
 
+| Fecha | Usuario | Revisión |
+| ----- | ------- | -------- |
+| 03/10/2025 | JC | Se quitar `dealerID` como parámetro y se agrega al body, objeto `customer` |
+
 URL: `/customers/customers`
 
 * Requiere Autenticación: `Authorization: Bearer <token>`: [`.../login`](https://github.com/zadverse/API-ZAD/wiki/login)
