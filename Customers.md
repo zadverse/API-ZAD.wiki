@@ -31,14 +31,12 @@ En caso de encontrar coincidencias el método regresa una colección `data` del 
 <summary>Método POST</summary>
 <br>
 
-* Parámetros:
-  - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/dealers)
-
 * Request:
   - Enviar en el body el objeto [customer](https://github.com/zadverse/API-ZAD/wiki/Customers#objeto-customer), con los datos requeridos.
 
 * Datos requeridos:
 
+  - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/dealers)
   - `personType`: 1=Persona Física, 2=Persona Física con actividad empresarial, 3=Persona Moral
 
   EN CASO DE PERSONA FISICA:
@@ -130,9 +128,6 @@ Response:
 <summary>Método PUT</summary>
 <br>
 
-* Parámetros:
-  - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/dealers)
-
 * Request:
   - Enviar en el body el objeto [customer](https://github.com/zadverse/API-ZAD/wiki/Customers#objeto-customer), con los datos requeridos.
 
@@ -141,6 +136,7 @@ Response:
 
 * Datos requeridos:
 
+  - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/dealers)
   - `ID`: ID del cliente en el DMS
   - `nationalityCountryID`: Clave del pais de nacionalidad, ej. "MX". En caso de no tenerla enviar _`nationalityCountryName`_
   - `nationalityCountryName`: Nombre del pais de nacionalidad. Solo en caso de no tener _`nationalityCountryID`_
@@ -392,6 +388,7 @@ Response:
 ### Objeto customer
 ```json
 {
+  "dealerID": 2040,
   "ID": 94500,
   "number": "011228",
   "personType": 2,
