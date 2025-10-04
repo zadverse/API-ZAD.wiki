@@ -610,7 +610,7 @@ Response:
     "officialDoc2": false,
     "officialDoc3": false,
     "officialDoc4": false
-  }
+  },
   "references": {
     "comm1FullName": null,
     "comm1FullAddress": null,
@@ -664,7 +664,7 @@ Response:
       "officialDoc2": false,
       "officialDoc3": false,
       "officialDoc4": true,
-      "officialDoc5": false,
+      "officialDoc5": false
     },
     "company": {
       "type": null,
@@ -674,7 +674,7 @@ Response:
         "officialDoc1": true,
         "officialDoc2": false,
         "officialDoc3": false,
-        "officialDoc4": true,
+        "officialDoc4": true
       },
       "legalRepresentative": {
         "firstName": null,
@@ -710,7 +710,7 @@ Response:
           "officialDoc2": false,
           "officialDoc3": false,
           "officialDoc4": true,
-          "officialDoc5": true,
+          "officialDoc5": true
         }
       },
       "notary": {
