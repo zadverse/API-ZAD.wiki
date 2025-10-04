@@ -1,5 +1,6 @@
 ## Servicio para administrar los Clientes
 
+## REVISIONES
 | Fecha | Usuario | Revisión |
 | ----- | ------- | -------- |
 | 03/10/2025 | JC | Se quitar `dealerID` como parámetro y se agrega al body, objeto `customer` |
