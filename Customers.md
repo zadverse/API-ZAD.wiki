@@ -415,12 +415,6 @@ Response:
       "number": "1234567890",
       "other": "",
       "authority": "Instituto Nacional Electoral"
-    },
-    "officialDocs": {
-      "officialDoc1": false,
-      "officialDoc2": false,
-      "officialDoc3": false,
-      "officialDoc4": false
     }
   },
   "company": {
@@ -436,12 +430,6 @@ Response:
     "establishmentDate": null,
     "publicPropRegDate": null,
     "foreignEstablishmentDate": null,
-    "officialDocs": {
-      "officialDoc1": false,
-      "officialDoc2": false,
-      "officialDoc3": false,
-      "officialDoc4": false
-    },
     "contact": {
       "ID": null,
       "number": "011228",
@@ -617,6 +605,12 @@ Response:
   "nationalityCountryID": "MX",
   "nationalityCountryName": "",
   "observations": "BUEN CLIENTE",
+  "officialDocs": {
+    "officialDoc1": false,
+    "officialDoc2": false,
+    "officialDoc3": false,
+    "officialDoc4": false
+  }
   "references": {
     "comm1FullName": null,
     "comm1FullAddress": null,
