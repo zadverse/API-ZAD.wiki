@@ -164,11 +164,11 @@ Response:
     - `person.birthDate`: Fecha de nacimiento del cliente (Formato: AAAA-MM-DD)
     - `person.birthCountryID`: ID del pais de nacimiento del cliente, ej: "MX". El caso de no tenerlo enviar _`person.birthCountryName`_
     - `person.birthCountryName`: Nombre del pais de nacimiento. Solo en caso de no tener _`person.birthCountryID`_
-    - `person.officialDocs`: OBJETO Documentos oficiales persona física
-      - `person.officialDocs.ID`: Identificación Oficial
-      - `person.officialDocs.CURP`: CURP
-      - `person.officialDocs.addreess`: Comprobante de domicilio
-      - `person.officialDocs.RFC`: RFC
+    - `person.officialDocs`: OBJETO Documentos oficiales persona física (ID, CURP,Comprobante de domicilio, RFC, etc... segun el orden capturado)
+      - `person.officialDocs.officialDoc1`
+      - `person.officialDocs.officialDoc2`
+      - `person.officialDocs.officialDoc3`
+      - `person.officialDocs.officialDoc4`
     - `person.references`: OBJETO Referencias Comerciales y/o Personales
       - `person.references.comm1FullName`: Nombre completo Referencia Comercial #1
       - `person.references.comm1FullAddress`: Domicilio completo Referencia Comercial #1
@@ -220,11 +220,11 @@ Response:
         - `company.legalRepresentative.identification.number`: Número de identificación
         - `company.legalRepresentative.identification.other`: Otra tipo de identificación, en caso de no estar en la lista de _`company.legalRepresentative.identification.name`_
         - `company.legalRepresentative.identification.authority`: Autoridad emisora del tipo de identificación del Representante Legal
-        - `company.legalRepresentative.officialDocs`: OBJETO Documentos oficiales del Representante Legal
-          - `company.legalRepresentative.officialDocs.incorpAct`: Acta constitutiva
-          - `company.legalRepresentative.officialDocs.taxPayerID`: Cédula de indentificación fiscal
-          - `company.legalRepresentative.officialDocs.addreess`: Comprobante de domicilio
-          - `company.legalRepresentative.officialDocs.RFC`: Constancia de inscripción en el RFC
+        - `company.legalRepresentative.officialDocs`: OBJETO Documentos oficiales del Representante Legal (Acta constitutiva, Cédula de indentificación fiscal, Comprobante de domicilio, Constancia de inscripción en el RFC, etc...)
+          - `company.legalRepresentative.officialDocs.officialDoc1`
+          - `company.legalRepresentative.officialDocs.officialDoc2` 
+          - `company.legalRepresentative.officialDocs.officialDoc3` 
+          - `company.legalRepresentative.officialDocs.officialDoc4` 
     - `company.notary`: OBJETO Datos Notariales de la empresa
       - `company.notary.number`: Número del notario
       - `company.notary.fullName`: Nombre del notario
@@ -252,12 +252,12 @@ Response:
         - `company.publicServant.identification.number`: Número de identificación
         - `company.publicServant.identification.other`: Otra tipo de identificación
         - `company.publicServant.identification.authority`: Autoridad emisora del tipo de identificación
-      - `company.publicServant.officialDocs`: OBJETO Documentos oficiales del Funcionario o Servidor público
-        - `company.publicServant.officialDocs.ID`: Identificación oficial
-        - `company.publicServant.officialDocs.CURP`: CURP
-        - `company.publicServant.officialDocs.addreess`: Comprobante de domicilio
-        - `company.publicServant.officialDocs.RFC`: RFC
-        - `company.publicServant.officialDocs.power`: Carta poder
+      - `company.publicServant.officialDocs`: OBJETO Documentos oficiales del Funcionario o Servidor público (Identificación oficial, CURP, Comprobante de domicilio, RFC, Carta poder, etc...)
+        - `company.publicServant.officialDocs.officialDoc1`: 
+        - `company.publicServant.officialDocs.officialDoc2`: 
+        - `company.publicServant.officialDocs.officialDoc3`: 
+        - `company.publicServant.officialDocs.officialDoc4`: 
+        - `company.publicServant.officialDocs.officialDoc5`: 
   - `references`: OBJETO para Referencias Comerciales y/o Personales
     - `references.comm1FullName`: Nombre completo Referencia Comercial #1
     - `references.comm1FullAddress`: Nombre completo Referencia Comercial #1
@@ -303,20 +303,21 @@ Response:
       - `beneficialOwner.identification.number`: Número del tipo de identificación
       - `beneficialOwner.identification.other`: Otro tipo de identificación, en caso de que no esté en la lista de _`beneficialOwner.identification.name`_
       - `beneficialOwner.identification.authority`: Autoridad emisora del tipo de identificación
-    - `beneficialOwner.officialDocs`: OBJETO Documentos oficiales
-      - `beneficialOwner.officialDocs.ID`: Identificación oficial
-      - `beneficialOwner.officialDocs.CURP`: CURP
-      - `beneficialOwner.officialDocs.addreess`: Comprobante de domicilio
-      - `beneficialOwner.officialDocs.RFC`: RFC
+    - `beneficialOwner.officialDocs`: OBJETO Documentos oficiales (Identificación oficial, CURP, Comprobante de domicilio, RFC, etc...)
+      - `beneficialOwner.officialDocs.officialDoc1`
+      - `beneficialOwner.officialDocs.officialDoc2` 
+      - `beneficialOwner.officialDocs.officialDoc3` 
+      - `beneficialOwner.officialDocs.officialDoc4` 
+      - `beneficialOwner.officialDocs.officialDoc5` 
     - `beneficialOwner.company`: OBJETO Persona Moral (Empresa)
       - `beneficialOwner.company.type`: Tipo de persona Moral, institución u Organismo
       - `beneficialOwner.company.establishmentDate`: Fecha de constitución
       - `beneficialOwner.company.publicPropRegDate`: Fecha Registro público de la propiedad
-      - `beneficialOwner.company.officialDocs`: OBJETO Documentos oficiales
-        - `beneficialOwner.company.officialDocs.incorpAct`: Acta constitutiva
-        - `beneficialOwner.company.officialDocs.taxPayerID`: Cédula de indentificación fiscal
-        - `beneficialOwner.company.officialDocs.addreess`: Comprobante de domicilio
-        - `beneficialOwner.company.officialDocs.RFC`: Constancia de inscricpción al RFC
+      - `beneficialOwner.company.officialDocs`: OBJETO Documentos oficiales (Acta constitutiva, Cédula de indentificación fiscal, Comprobante de domicilio, Constancia de inscricpción al RFC, etc...)
+        - `beneficialOwner.company.officialDocs.officialDoc1`
+        - `beneficialOwner.company.officialDocs.officialDoc2`
+        - `beneficialOwner.company.officialDocs.officialDoc3` 
+        - `beneficialOwner.company.officialDocs.officialDoc4` 
       - `beneficialOwner.company.legalRepresentative`: OBJETO Representante legal de la empresa Dueño beneficiario
         - `beneficialOwner.company.legalRepresentative.firstName`: Nombre(s)
         - `beneficialOwner.company.legalRepresentative.paternalLastName`: Apellido Paterno
@@ -344,12 +345,12 @@ Response:
           - `beneficialOwner.company.legalRepresentative.identification.number`: Número del tipo de identificación
           - `beneficialOwner.company.legalRepresentative.identification.other`: Otro tipo de identificación, en caso de que no esté en la lista de _`beneficialOwner.company.legalRepresentative.identification.name`_
           - `beneficialOwner.company.legalRepresentative.identification.authority`: Autoridad emisora del tipo de identificación
-        - `beneficialOwner.company.legalRepresentative.officialDocs`: OBJETO Documentos oficiales
-          - `beneficialOwner.company.legalRepresentative.officialDocs.ID`: Identificación oficial
-          - `beneficialOwner.company.legalRepresentative.officialDocs.CURP`: CURP
-          - `beneficialOwner.company.legalRepresentative.officialDocs.addreess`: Comprobante de domicilio
-          - `beneficialOwner.company.legalRepresentative.officialDocs.RFC`: RFC
-          - `beneficialOwner.company.legalRepresentative.officialDocs.power`: Carta poder
+        - `beneficialOwner.company.legalRepresentative.officialDocs`: OBJETO Documentos oficiales (Identificación oficial, CURP, Comprobante de domicilio, RFC,  Carta poder, etc...)
+          - `beneficialOwner.company.legalRepresentative.officialDocs.officialDoc1`
+          - `beneficialOwner.company.legalRepresentative.officialDocs.officialDoc2` 
+          - `beneficialOwner.company.legalRepresentative.officialDocs.officialDoc3`
+          - `beneficialOwner.company.legalRepresentative.officialDocs.officialDoc4`
+          - `beneficialOwner.company.legalRepresentative.officialDocs.officialDoc4`
       - `beneficialOwner.company.notary`: OBJETO Datos notariales del Dueño beneficiario
         - `beneficialOwner.company.notary.number`: Número del notario
         - `beneficialOwner.company.notary.fullName`: Nombre del notario
@@ -415,10 +416,10 @@ Response:
       "authority": "Instituto Nacional Electoral"
     },
     "officialDocs": {
-      "ID": false,
-      "CURP": false,
-      "addreess": false,
-      "RFC": false
+      "officialDoc1": false,
+      "officialDoc2": false,
+      "officialDoc3": false,
+      "officialDoc4": false
     }
   },
   "company": {
@@ -435,10 +436,10 @@ Response:
     "publicPropRegDate": null,
     "foreignEstablishmentDate": null,
     "officialDocs": {
-      "incorpAct": false,
-      "taxPayerID": false,
-      "addreess": false,
-      "RFC": false
+      "officialDoc1": false,
+      "officialDoc2": false,
+      "officialDoc3": false,
+      "officialDoc4": false
     },
     "contact": {
       "ID": null,
@@ -515,11 +516,11 @@ Response:
         "authority": "Instituto Nacional Electoral"
       },
       "officialDocs": {
-        "ID": true,
-        "CURP": false,
-        "addreess": false,
-        "RFC": true,
-        "power": false
+        "officialDoc1": true,
+        "officialDoc2": false,
+        "officialDoc3": false,
+        "officialDoc4": true,
+        "officialDoc5": false
       }
     },
     "notary": {
@@ -664,20 +665,21 @@ Response:
       "authority": "Instituto Nacional Electoral"
     },
     "officialDocs": {
-      "ID": null,
-      "CURP": null,
-      "addreess": null,
-      "RFC": null
+      "officialDoc1": true,
+      "officialDoc2": false,
+      "officialDoc3": false,
+      "officialDoc4": true,
+      "officialDoc5": false,
     },
     "company": {
       "type": null,
       "establishmentDate": null,
       "publicPropRegDate": null,
       "officialDocs": {
-        "incorpAct": false,
-        "taxPayerID": false,
-        "addreess": false,
-        "RFC": false
+        "officialDoc1": true,
+        "officialDoc2": false,
+        "officialDoc3": false,
+        "officialDoc4": true,
       },
       "legalRepresentative": {
         "firstName": null,
@@ -709,11 +711,11 @@ Response:
           "authority": "Instituto Nacional Electoral"
         },
         "officialDocs": {
-          "ID": false,
-          "CURP": false,
-          "addreess": false,
-          "RFC": false,
-          "power": false
+          "officialDoc1": true,
+          "officialDoc2": false,
+          "officialDoc3": false,
+          "officialDoc4": true,
+          "officialDoc5": true,
         }
       },
       "notary": {
