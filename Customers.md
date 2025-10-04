@@ -3,7 +3,7 @@
 | Fecha | Usuario | Revisión |
 | ----- | ------- | -------- |
 | 03/10/2025 | JC | Se quitar `dealerID` como parámetro y se agrega al body, objeto `customer` |
-| 04/10/2025 | JC | Las propiedades especificas de `officialDocs` se cambian todas a `officialDoc1, 2, 3` y etc... en todos los objetos, estos debido a cambios de ley en México |
+| 04/10/2025 | JC | Las propiedades especificas de `officialDocs` se cambian todas a `officialDoc1, 2, 3` y etc... en todos los objetos, estos debido a cambios de ley en México, además el objeto `officialDocs` de los objetos person y company se pasan a un nivel anterior, o sea al raiz, para reutilizarlos en ambos casos |
 
 URL: `/customers/customers`
 
