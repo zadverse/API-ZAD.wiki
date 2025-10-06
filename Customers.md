@@ -671,12 +671,6 @@ Response:
       "type": null,
       "establishmentDate": null,
       "publicPropRegDate": null,
-      "officialDocs": {
-        "officialDoc1": true,
-        "officialDoc2": false,
-        "officialDoc3": false,
-        "officialDoc4": true
-      },
       "legalRepresentative": {
         "firstName": null,
         "paternalLastName": null,
