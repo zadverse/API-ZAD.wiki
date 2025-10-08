@@ -122,7 +122,7 @@ En caso de encontrar coincidencias el método regresa una colección `data` del 
 Request Persona Física
 ```json
 {
-	"dealerID": 2040,
+  "dealerID": 2040,
   "personType": 1,
   "person": {
     "firstName": "NOMBRE3",
