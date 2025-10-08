@@ -119,6 +119,148 @@ En caso de encontrar coincidencias el método regresa una colección `data` del 
     - `vendorVehicles.paternalLastName`: Apellido Paterno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener _`vendorVehicles.ID`_ o _`vendorVehicles.number`_
     - `vendorVehicles.maternalLastName`: Apellido Materno del asesor (Obligatorio al menos un apellido). Enviar en caso de no tener _`vendorVehicles.ID`_ o _`vendorVehicles.number`_
 
+Request Persona Física
+```json
+{
+	"dealerID": 2040,
+  "personType": 1,
+  "person": {
+    "firstName": "NOMBRE3",
+    "paternalLastName": "PATERNO",
+    "maternalLastName": "MATERNO",
+    "gender": null,
+    "title": null,
+    "CURP": "XAXX010101HSLMRN05",
+    "birthDate": "1980-01-01"
+  },
+  "taxRegime": {
+    "ID": null,
+    "description": null
+  },
+  "RFC": "XAXX010101000",
+  "email": "correo@dominio.com",
+  "addressStreet": "CALLE",
+  "addressExtNumber": "EXT",
+  "addressIntNumber": "INT",
+  "postCode": "80000",
+  "colony": {
+    "ID": null,
+    "name": "COLONIA"
+  },
+  "municipality": "MUNICIPIO",
+  "city": {
+    "ID": null,
+    "name": "LOS MOCHIS",
+    "stateName": "SINALOA",
+    "countryName": "MEXICO"
+  },
+  "phones": [
+    {
+      "type": "casa",
+      "number": "6688010203"
+    },
+    {
+      "type": "celular",
+      "number": "6681010203"
+    }
+  ],
+  "vendorVehicles": {
+    "ID": null,
+    "number": 1,
+    "firstName": null,
+    "paternalLastName": null,
+    "maternalLastName": null
+  }
+}
+```
+Request Persona Moral
+```json
+{
+  "dealerID": 2040,
+  "personType": 3,
+  "company": {
+    "name": "EMPRESA PRUEBA",
+    "capitalRegimeID": null,
+    "capitalRegimeDescription": "SA DE CV",
+    "contact": {
+      "personType": 1,
+      "firstName": "CONTACTO NOMBRE1",
+      "paternalLastName": "PATERNO",
+      "maternalLastName": "MATERNO",
+      "gender": null,
+      "title": null,
+      "CURP": "XAXX010101HSLMRN07",
+	    "birthDate": "1980-01-01",
+      "taxRegime": {
+        "ID": null,
+        "description": null
+      },
+      "RFC": "XAXX010101000",
+      "email": "correo@dominio.com",
+      "addressStreet": "CALLE",
+      "addressExtNumber": "EXT",
+      "addressIntNumber": "INT",
+      "postCode": "81200",
+      "colony": {
+        "ID": null,
+        "name": "CENTRO"
+      },
+      "municipality": "MUNICIPIO",
+      "city": {
+        "ID": null,
+        "name": "LOS MOCHIS",
+        "stateName": "SINALOA",
+        "countryName": "MEXICO"
+      },
+      "phones": [
+        {
+          "type": "celular",
+          "number": "6681010101"
+        },
+        {
+          "type": "oficina",
+          "number": "6688123317"
+        }
+      ]
+    }
+  },
+  "taxRegime": {
+    "ID": 626,
+    "description": null
+  },
+  "RFC": "XXX010101000",
+  "email": "correo@dominio.com",
+  "addressStreet": "CALLE",
+  "addressExtNumber": "EXT",
+  "addressIntNumber": "INT",
+  "postCode": "80000",
+  "colony": {
+    "ID": null,
+    "name": "CENTRO"
+  },
+  "municipality": "MUNICIPIO",
+  "city": {
+    "ID": null,
+    "name": "LOS MOCHIS",
+    "stateName": "SINALOA",
+    "countryName": "MEXICO"
+  },
+  "phones": [
+    {
+      "type": "oficina",
+      "number": "6688123317"
+    }
+  ],
+  "vendorVehicles": {
+    "ID": null,
+    "number": 1,
+    "firstName": null,
+    "paternalLastName": null,
+    "maternalLastName": null
+  }
+}
+```
+
 Response:
 ```json
 {
