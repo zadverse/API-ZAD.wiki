@@ -18,8 +18,8 @@ URL: `/customers/customers`
 * Parámetros:
   - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/dealers)
   - `firstNameOrCompanyName`: Nombre(s) del cliente o Razón Social de la empresa (no debe llevar Régimen Capital: SA, SA de CV, etc.)
-  - `paternalLastName`: Apellido Paterno del cliente
-  - `maternalLastName`: Apellido Materno del cliente
+  - `paternalLastName`: Apellido Paterno del cliente, no es requerido en caso de Empresa o Persona Moral
+  - `maternalLastName`: Apellido Materno del cliente, no es requerido en caso de Empresa o Persona Moral
 
 Response:
 
