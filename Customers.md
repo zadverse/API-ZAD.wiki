@@ -309,11 +309,6 @@ Response:
     - `person.birthDate`: Fecha de nacimiento del cliente (Formato: AAAA-MM-DD)
     - `person.birthCountryID`: ID del pais de nacimiento del cliente, ej: "MX". El caso de no tenerlo enviar _`person.birthCountryName`_
     - `person.birthCountryName`: Nombre del pais de nacimiento. Solo en caso de no tener _`person.birthCountryID`_
-    - `person.officialDocs`: OBJETO Documentos oficiales persona física (ID, CURP,Comprobante de domicilio, RFC, etc... segun el orden capturado)
-      - `person.officialDocs.officialDoc1`
-      - `person.officialDocs.officialDoc2`
-      - `person.officialDocs.officialDoc3`
-      - `person.officialDocs.officialDoc4`
     - `person.references`: OBJETO Referencias Comerciales y/o Personales
       - `person.references.comm1FullName`: Nombre completo Referencia Comercial #1
       - `person.references.comm1FullAddress`: Domicilio completo Referencia Comercial #1
@@ -403,6 +398,11 @@ Response:
         - `company.publicServant.officialDocs.officialDoc3`: 
         - `company.publicServant.officialDocs.officialDoc4`: 
         - `company.publicServant.officialDocs.officialDoc5`: 
+  - `officialDocs`: OBJETO Documentos oficiales (Persona Física: ID, CURP,Comprobante de domicilio, RFC, etc... segun el orden capturado)
+    - `officialDocs.officialDoc1`
+    - `officialDocs.officialDoc2`
+    - `officialDocs.officialDoc3`
+    - `officialDocs.officialDoc4`
   - `references`: OBJETO para Referencias Comerciales y/o Personales
     - `references.comm1FullName`: Nombre completo Referencia Comercial #1
     - `references.comm1FullAddress`: Nombre completo Referencia Comercial #1
