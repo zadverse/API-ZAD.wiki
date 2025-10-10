@@ -563,8 +563,6 @@ Response:
   },
   "company": {
     "name": null,
-    "nationalityID": null,
-    "nationalityName": null,
     "typeID": null,
     "typeDescription": null,
     "subTypeID": null,
@@ -641,6 +639,12 @@ Response:
       "CURP": null,
       "powerDate": null,
       "birthDate": null,
+      "birthCountryID": null,
+      "birthCountryName": null,
+      "commercialLine": {
+        "ID": "5540014",
+        "description": ""
+      },
       "identification": {
         "ID": 4,
         "name": "Credencial para votar",
@@ -746,6 +750,8 @@ Response:
     "ID": "5540014",
     "description": ""
   },
+  "nationalityID": null,
+  "nationalityName": null,
   "nationalityCountryID": "MX",
   "nationalityCountryName": "",
   "observations": "BUEN CLIENTE",
