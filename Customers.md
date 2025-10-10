@@ -6,6 +6,7 @@
 |03/10/2025|JC|Se quita el parámetro `dealerID` y se agrega al body, objeto `customer`|
 |04/10/2025|JC|Las propiedades especificas de `officialDocs` (tales como ID, RFC, CURP, etc...) se cambian todas a `officialDoc1, 2, 3` y etc... en todos los objetos, estos debido a cambios de ley en México, además el objeto `officialDocs` de los objetos `person`, `company` y `beneficialOwner` se pasan a un nivel anterior para reutilizarlos en ambos casos|
 |08/10/2025|JC|Se agregan request de ejemplo del Metodo POST|
+|09/10/2025|JC|PUT: Se agregan company.legalRepresentative.birthCountryID y company.legalRepresentative.birthCountryName para el pais de nacimiento del representante legal de una empresa|
 
 URL: `/customers/customers`
 
