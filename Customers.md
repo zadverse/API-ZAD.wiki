@@ -8,6 +8,7 @@
 |08/10/2025|JC|Se agregan request de ejemplo del Metodo POST|
 |09/10/2025|JC|PUT: Se agregan company.legalRepresentative.birthCountryID y company.legalRepresentative.birthCountryName para el pais de nacimiento del representante legal de una empresa|
 |08/10/2025|JC|PUT: Se mueve @beneficialOwner_foreignResidentOrVisitor a @person_foreignResidentOrVisitor|
+|14/10/2025|JC|POST: Se agrega al response la propiedad `customerNumber` para informar el número de cliente asignado en la BD del DMS, este solo es informativo y para todos los efectos de identificación en ZAD se seguirá usando `customerID`|
 
 URL: `/customers/customers`
 
@@ -269,6 +270,7 @@ Response:
 {
   "success": true/false,
   "customerID": 123/null,
+  "customerNumber": 22/null,
   "message": "Cliente registrado exitosamente / Falta algún dato requerido"
 }
 ```
