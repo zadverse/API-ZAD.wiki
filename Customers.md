@@ -281,7 +281,7 @@ Response:
 <summary>Método PUT</summary>
 <br>
 
-* URL: `/customers/customers/{customerID}`
+* URL: `/customers/customers/:customerID`
   - donde customerID es la propiedad obtenida en el POST de este mismo servicio.
 
 * Request:
