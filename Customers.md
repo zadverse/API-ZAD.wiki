@@ -281,6 +281,9 @@ Response:
 <summary>Método PUT</summary>
 <br>
 
+URL: `/customers/customers/{customerID}`
+  - donde customerID es la propiedad obtenida en el POST de este mismo servicio.
+
 * Request:
   - Enviar en el body el objeto [customer](https://github.com/zadverse/API-ZAD/wiki/Customers#objeto-customer), con los datos requeridos.
 
@@ -290,7 +293,7 @@ Response:
 * Datos requeridos:
 
   - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/dealers)
-  - `ID`: ID del cliente en el DMS
+  - `ID`: ID del cliente en el DMS (`customerID`)
   - `nationalityCountryID`: Clave del pais de nacionalidad, ej. "MX". En caso de no tenerla enviar _`nationalityCountryName`_
   - `nationalityCountryName`: Nombre del pais de nacionalidad. Solo en caso de no tener _`nationalityCountryID`_
   - `commercialLine`: OBJETO de la Actividad Económica del cliente
