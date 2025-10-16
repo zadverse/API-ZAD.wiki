@@ -9,6 +9,7 @@
 |09/10/2025|JC|PUT: Se agregan company.legalRepresentative.birthCountryID y company.legalRepresentative.birthCountryName para el pais de nacimiento del representante legal de una empresa|
 |08/10/2025|JC|PUT: Se mueve @beneficialOwner_foreignResidentOrVisitor a @person_foreignResidentOrVisitor|
 |14/10/2025|JC|POST: Se agrega al response la propiedad `customerNumber` para informar el número de cliente asignado en la BD del DMS, este solo es informativo y para todos los efectos de identificación en ZAD se seguirá usando `customerID`|
+|16/10/2025|JC|PUT: Es necesario especificar la nacionalidad del cliente siempre y no solo en caso de empresa: `nationalityID` y `nationalityName`|
 
 URL: `/customers/customers`
 
@@ -293,6 +294,8 @@ Response:
 * Datos requeridos:
 
   - `dealerID`: ID de la agencia. [`.../dealers`](https://github.com/zadverse/API-ZAD/wiki/dealers)
+  - `nationalityID`: ID de la Nacionalidad, 1=Mexicana, 2=Extranjera. En caso de no tenerlo enviar _`nationalityName`_
+  - `nationalityName`: Nombre de la Nacionalidad (Mexicana o Extranjera). Enviar en caso de no tener _`nationalityID`_
   - `nationalityCountryID`: Clave del pais de nacionalidad, ej. "MX". En caso de no tenerla enviar _`nationalityCountryName`_
   - `nationalityCountryName`: Nombre del pais de nacionalidad. Solo en caso de no tener _`nationalityCountryID`_
   - `commercialLine`: OBJETO de la Actividad Económica del cliente
@@ -331,8 +334,6 @@ Response:
 
   EN CASO DE PERSONA MORAL (Empresa):
 
-  - `nationalityID`: ID de la Nacionalidad de la empresa, 1=Mexicana, 2=Extranjera. En caso de no tenerlo enviar _`nationalityName`_
-  - `nationalityName`: Nombre de la Nacionalidad de la empresa (Mexicana o Extranjera). Enviar en caso de no tener _`nationalityID`_
   - `company`: OBJETO Persona Moral
     - `company.typeID`: ID del Tipo de empresa. En caso de no tenerlo enviar _`company.typeDescription`_
     - `company.typeDescription`: Descripción del Tipo de empresa, ej "Sociedad Mercantiles o Civiles". Solo en caso de no tener _`company.typeID`_
