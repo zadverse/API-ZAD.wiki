@@ -106,8 +106,9 @@ En caso de encontrar coincidencias el método regresa una colección `data` del 
   - `addressExtNumber`: Número Exterior del domicilio del cliente
   - `addressIntNumber`: Número Interior del domicilio del cliente
   - `postCode`: Código postal del cliente
-  - `colony.ID`: ID de la colonia del cliente. En caso de no tenerlo enviar _`colony.name`_
-  - `colony.name`: Nombre de la colonia del cliente (Solo en caso de no contar con _`colony.ID`_).
+  - `colony`: OBJETO de la colonia
+    - `colony.ID`: ID de la colonia del cliente. En caso de no tenerlo enviar _`colony.name`_
+    - `colony.name`: Nombre de la colonia del cliente (Solo en caso de no contar con _`colony.ID`_).
   - `municipality`: Nombre del Municipio del cliente
   - `city`: OBJETO de la ciudad del cliente
     - `city.ID`: ID de la ciudad del cliente en el DMS. En caso de no tenerlo enviar estos 3 datos: _`city.name`_, _`city.stateName`_ y _`city.countryName`_
@@ -304,6 +305,9 @@ Response:
 
   EN CASO DE PERSONA FISICA:
 
+  - `colony`: OBJETO de la colonia
+    - `colony.ID`: ID de la colonia del cliente. En caso de no tenerlo enviar _`colony.name`_
+    - `colony.name`: Nombre de la colonia del cliente (Solo en caso de no contar con _`colony.ID`_).
   - `postCode`: Código postal
   - `addressExtNumber`: Número Exterior del domicilio
   - `foreignResidentOrVisitor`: Se trata de Extranjero 1=Residente Temporal/Permanente o 2=Visitante
