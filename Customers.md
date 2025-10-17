@@ -428,37 +428,37 @@ Response:
     - `pers2FullAddress`: Nombre completo Referencia Personal  #2
     - `pers2Phone`: Nombre completo Referencia Personal  #2
   - `beneficialOwner`: OBJETO Dueño Beneficiario
-    - `beneficialOwner.personType`: 1=Persona Física, 2=Persona Física con actividad empresarial, 3=Persona Moral
-    - `beneficialOwner.firstNameOrCompanyName`: Nombre(s) o Razón Social
-    - `beneficialOwner.paternalLastName`: Apellido Paterno
-    - `beneficialOwner.maternalLastName`: Apellido Materno
-    - `beneficialOwner.RFC`: RFC
-    - `beneficialOwner.CURP`: CURP
-    - `beneficialOwner.birthDate`: Fecha de nacimiento
-    - `beneficialOwner.birthCountryID`: ID del País de nacimiento
-    - `beneficialOwner.birthCountryName`: Nombre del País de nacimiento
-    - `beneficialOwner.nationalityCountryID`: ID del País de nacionalidad
-    - `beneficialOwner.nationalityCountryName`: Nombre del País de nacionalidad
-    - `beneficialOwner.addressStreet`: Calle y número exterior del domicilio
-    - `beneficialOwner.addressIntNumber`: Número interior del domicilio
-    - `beneficialOwner.colonyName`: Nombre de la colonia
-    - `beneficialOwner.municipality`: Nombre del municipio
-    - `beneficialOwner.cityName`: Nombre de la ciudad
-    - `beneficialOwner.stateName`: Nombre del Estado
-    - `beneficialOwner.countryName`: NOmbre del País
-    - `beneficialOwner.postCode`: Código Postal
-    - `beneficialOwner.phone1`: Telefono #1
-    - `beneficialOwner.phone2`: Telefono #2
-    - `beneficialOwner.email`: Correo electrónico
-    - `beneficialOwner.commercialLine`: OBJETO Actividad económica (Persona Física) o Giro Mercantíl (Persona Moral)
-      - `beneficialOwner.commercialLine.ID`: ID de la Actividad económica o Giro Mercantíl. En caso de no tenerlo enviar _`beneficialOwner.commercialLine.description`_
-      - `beneficialOwner.commercialLine.description`: Descripción de la Actividad económica o Giro Mercantíl. Enviar solo si no se tiene _`beneficialOwner.commercialLine.ID`_
-    - `beneficialOwner.identification`: OBJETO Tipo de identificación
-      - `beneficialOwner.identification.ID`: ID del tipo de identificación. Enviar en caso de no tenerlo enviar _`beneficialOwner.identification.name`_
-      - `beneficialOwner.identification.name`: Nombre del tipo de identificación. Solo enviar en caso de no tener _`beneficialOwner.identification.ID`_
-      - `beneficialOwner.identification.number`: Número del tipo de identificación
-      - `beneficialOwner.identification.other`: Otro tipo de identificación, en caso de que no esté en la lista de _`beneficialOwner.identification.name`_
-      - `beneficialOwner.identification.authority`: Autoridad emisora del tipo de identificación
+    - `personType`: 1=Persona Física, 2=Persona Física con actividad empresarial, 3=Persona Moral
+    - `firstNameOrCompanyName`: Nombre(s) o Razón Social
+    - `paternalLastName`: Apellido Paterno
+    - `maternalLastName`: Apellido Materno
+    - `RFC`: RFC
+    - `CURP`: CURP
+    - `birthDate`: Fecha de nacimiento
+    - `birthCountryID`: ID del País de nacimiento
+    - `birthCountryName`: Nombre del País de nacimiento
+    - `nationalityCountryID`: ID del País de nacionalidad
+    - `nationalityCountryName`: Nombre del País de nacionalidad
+    - `addressStreet`: Calle y número exterior del domicilio
+    - `addressIntNumber`: Número interior del domicilio
+    - `colonyName`: Nombre de la colonia
+    - `municipality`: Nombre del municipio
+    - `cityName`: Nombre de la ciudad
+    - `stateName`: Nombre del Estado
+    - `countryName`: NOmbre del País
+    - `postCode`: Código Postal
+    - `phone1`: Telefono #1
+    - `phone2`: Telefono #2
+    - `email`: Correo electrónico
+    - `commercialLine`: OBJETO Actividad económica (Persona Física) o Giro Mercantíl (Persona Moral)
+      - `ID`: ID de la Actividad económica o Giro Mercantíl. En caso de no tenerlo enviar _`beneficialOwner.commercialLine.description`_
+      - `description`: Descripción de la Actividad económica o Giro Mercantíl. Enviar solo si no se tiene _`beneficialOwner.commercialLine.ID`_
+    - `identification`: OBJETO Tipo de identificación
+      - `ID`: ID del tipo de identificación. Enviar en caso de no tenerlo enviar _`beneficialOwner.identification.name`_
+      - `name`: Nombre del tipo de identificación. Solo enviar en caso de no tener _`beneficialOwner.identification.ID`_
+      - `number`: Número del tipo de identificación
+      - `other`: Otro tipo de identificación, en caso de que no esté en la lista de _`beneficialOwner.identification.name`_
+      - `authority`: Autoridad emisora del tipo de identificación
     - `beneficialOwner.officialDocs`: OBJETO Documentos oficiales (Identificación oficial, CURP, Comprobante de domicilio, RFC, etc...)
       - `beneficialOwner.officialDocs.officialDoc1`
       - `beneficialOwner.officialDocs.officialDoc2` 
