@@ -553,8 +553,8 @@ Response:
 ```json
 {
   "dealerID": 2040,
-  "ID": 94500,
-  "number": "011228",
+  "ID": null,
+  "number": null,
   "personType": 2,
   "person": {
     "firstName": "JUAN CARLOS",
