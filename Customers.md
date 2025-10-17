@@ -364,7 +364,10 @@ Response:
       - `RFC` (Opcional): RFC del Representante Legal
       - `CURP` (Opcional): CURP del Representante Legal
       - `powerDate` (Opcional): Fecha Poder del Representante Legal
-      - `birthDate`: Fecha de nacimiento del Representante Legal
+      - `birthDate`: Fecha de nacimiento del Representante Legal, (AAAA-MM-DD)
+      - `commercialLine`: OBJETO Actividad económica del Representante Legal
+        - `ID`: ID de la Actividad económica o Giro Mercantíl. En caso de no tenerlo enviar _`description`_
+        - `description`: Descripción de la Actividad económica o Giro Mercantíl. Enviar solo si no se tiene _`ID`_
       - `identification`: OBJETO Identificación del Representante Legal
         - `ID`: ID del tipo de identificación
         - `name`: Nombre del tipo de identificación
