@@ -1,9 +1,10 @@
 ## Servicio para administrar pedidos de vehículos
 
-| Fecha | Usuario | Revisión |
-| ----- | ------- | -------- |
-| 01/10/2025 | JC | Se agrega a la documentación el objeto `promissoryNotes` que se omitió por error |
-| 01/10/2025 | JC | En caso de no contar con alguna propiedad de los objetos `upsellConcepts` y `promissoryNotes` enviarlas con valor _null_ |
+|Fecha|Usuario|Revisión|
+|-----|-------|--------|
+|01/10/2025|JC|Se agrega a la documentación el objeto `promissoryNotes` que se omitió por error|
+|01/10/2025|JC|En caso de no contar con alguna propiedad de los objetos `upsellConcepts` y `promissoryNotes` enviarlas con valor _null_|
+|10/11/2025|JC|Se modifican las propiedades del objeto `salesOrders`:  participationAmmount -> participationAmount y bonusAmmount -> bonusAmount |
 
 URL: `/vehicles/salesOrders`
 
@@ -40,8 +41,8 @@ URL: `/vehicles/salesOrders`
   - `financialAmount`: Importe Financiado.
   - `taxPercentage`: Porcentaje de IVA. En caso de no enviar se tomará el predeterminado del DMS.
   - `depositAmount`: Importe del Enganche.
-  - `participationAmmount`: Importe de Participación.
-  - `bonusAmmount`: Importe de Bonificación.
+  - `participationAmount`: Importe de Participación.
+  - `bonusAmount`: Importe de Bonificación.
   - `usedVehicle`: OBJETO Vehículo Usado a cuenta.
     - `usedVehicle.ID`: ID del vehículo usado en el DMS. En caso de no tenerlo mandarlo null y enviar la propiedad _`usedVehicle.inventoryNumber`_.
     - `usedVehicle.inventoryNumber`: Número de inventario del vehículo usado en el DMS. Solo en caso de no tener _`usedVehicle.ID`_.
@@ -116,8 +117,8 @@ Este método es similar al Método POST.
   "taxPercentage": 258500,
   "ISANAmount": 0.00,
   "depositAmount": 0,
-  "participationAmmount": 0,
-  "bonusAmmount": 0,
+  "participationAmount": 0,
+  "bonusAmount": 0,
   "usedVehicle": {
     "ID": 58951,
     "inventoryNumber": 58951,
