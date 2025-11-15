@@ -573,7 +573,27 @@ Response:
       "number": "1234567890",
       "other": "",
       "authority": "Instituto Nacional Electoral"
-    }
+    },
+    "otherAddresses":[
+      {
+        "type":"private",
+        "street": "JUAN ESCUTIA",
+        "exteriorNumber": "2409",
+        "interiorNumber": "",
+        "city": {
+          "ID": null,
+          "name": "LOS MOCHIS",
+          "stateName": "SINALOA",
+          "countryName": "MÉXICO"
+        },
+        "colony": {
+          "ID": null,
+          "name": "PASEO DE LAS AVES"
+        },
+        "municipality": "AHOME",
+        "postCode": "81270"
+      }
+    ]
   },
   "company": {
     "name": null,
@@ -588,7 +608,7 @@ Response:
     "foreignEstablishmentDate": null,
     "contact": {
       "ID": null,
-      "number": "011228",
+      "number": null,
       "personType": 1,
       "firstName": "JUAN CARLOS",
       "paternalLastName": "ZAMUDIO",
@@ -723,9 +743,9 @@ Response:
   "municipality": "AHOME",
   "city": {
     "ID": 38,
-    "name": "Los Mochis",
-    "stateName": "Sinaloa",
-    "countryName": "México"
+    "name": "LOS MOCHIS",
+    "stateName": "SINALOA",
+    "countryName": "MÉXICO"
   },
   "phones": [
     {
