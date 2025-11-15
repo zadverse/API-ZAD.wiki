@@ -901,7 +901,55 @@ Response:
       "pers2FullName": "",
       "pers2FullAddress": "",
       "pers2Phone": ""
-    }
+    },
+    "owners": [
+      {
+        "firstName": "NOMBRE",
+        "paternalLastName": "PATERNO",
+        "maternalLastName": "MATERNO",
+        "addressStreet": "CALLE",
+        "addressExtNumber": "EXTERIOR",
+        "addressIntNumber": "INTERIOR",
+        "city": {
+          "ID": 38,
+          "name": "Los Mochis",
+          "stateName": "Sinaloa",
+          "countryName": "México"
+        },
+        "colonyName": "COLONIA",
+        "municipality": "MUNICIPIO",
+        "postCode": "99999",
+        "RFC": "XAXX010101000",
+        "CURP": "XAXX010101HSLMRN05",
+        "phone1": "6688010203",
+        "phone2": "6681010203",
+        "email": "correo@dominio.mx",
+        "birthDate": "1979-11-04",
+        "birthCountryID": "MX",
+        "birthCountryName": "",
+        "nationalityCountryID": "MX",
+        "nationalityCountryName": "",
+        "commercialLine": {
+          "ID": "5540014",
+          "description": ""
+        },
+        "identification": {
+          "ID": 4,
+          "name": "Credencial para votar",
+          "number": "1234567890",
+          "other": "",
+          "authority": "Instituto Nacional Electoral"
+        },
+        "officialDocs": {
+          "officialDoc1": true,
+          "officialDoc2": false,
+          "officialDoc3": true,
+          "officialDoc4": false,
+          "officialDoc5": false
+        }
+      }
+    ]
   }
 }
+
 ```
