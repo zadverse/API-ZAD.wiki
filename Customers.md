@@ -10,6 +10,7 @@
 |08/10/2025|JC|PUT: Se mueve @beneficialOwner_foreignResidentOrVisitor a @person_foreignResidentOrVisitor|
 |14/10/2025|JC|POST: Se agrega al response la propiedad `customerNumber` para informar el número de cliente asignado en la BD del DMS, este solo es informativo y para todos los efectos de identificación en ZAD se seguirá usando `customerID`|
 |16/10/2025|JC|PUT: Es necesario especificar la nacionalidad del cliente siempre y no solo en caso de empresa: `nationalityID` y `nationalityName`|
+|14/11/2025|JC|Se agregan los objetos `beneficialOwner.owners` y `person.otherAddresses` para PLD|
 
 URL: `/customers/customers`
 
