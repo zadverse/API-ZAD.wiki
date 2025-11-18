@@ -569,7 +569,7 @@ Response:
     "birthCountryName": "",
     "foreignResidentOrVisitor": 1,
     "identification": {
-      "ID": 4,
+      "ID": null,
       "name": "Credencial para votar",
       "number": "1234567890",
       "other": "",
@@ -629,12 +629,12 @@ Response:
       "addressIntNumber": "",
       "postCode": "81271",
       "colony": {
-        "ID": 1,
+        "ID": null,
         "name": "12 DE OCTUBRE"
       },
       "municipality": "AHOME",
       "city": {
-        "ID": 38,
+        "ID": null,
         "name": "Los Mochis",
         "stateName": "Sinaloa",
         "countryName": "México"
@@ -662,7 +662,7 @@ Response:
       "addressExtNumber": null,
       "addressIntNumber": null,
       "city": {
-        "ID": 38,
+        "ID": null,
         "name": "Los Mochis",
         "stateName": "Sinaloa",
         "countryName": "México"
@@ -681,7 +681,7 @@ Response:
         "description": ""
       },
       "identification": {
-        "ID": 4,
+        "ID": null,
         "name": "Credencial para votar",
         "number": "1234567890",
         "other": "",
@@ -719,7 +719,7 @@ Response:
       "CURP": null,
       "birthDate": null,
       "identification": {
-        "ID": 4,
+        "ID": null,
         "name": "Credencial para votar",
         "number": "1234567890",
         "other": "",
@@ -738,12 +738,12 @@ Response:
   "addressIntNumber": "",
   "postCode": "81271",
   "colony": {
-    "ID": 1,
+    "ID": null,
     "name": "12 DE OCTUBRE"
   },
   "municipality": "AHOME",
   "city": {
-    "ID": 38,
+    "ID": null,
     "name": "LOS MOCHIS",
     "stateName": "SINALOA",
     "countryName": "MÉXICO"
@@ -863,7 +863,7 @@ Response:
         "addressExtNumber": null,
         "addressIntNumber": null,
         "city": {
-          "ID": 38,
+          "ID": null,
           "name": "Los Mochis",
           "stateName": "Sinaloa",
           "countryName": "México"
