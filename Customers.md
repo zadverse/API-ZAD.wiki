@@ -932,7 +932,7 @@ Response:
         "addressExtNumber": "EXTERIOR",
         "addressIntNumber": "INTERIOR",
         "city": {
-          "ID": 38,
+          "ID": null,
           "name": "Los Mochis",
           "stateName": "Sinaloa",
           "countryName": "México"
