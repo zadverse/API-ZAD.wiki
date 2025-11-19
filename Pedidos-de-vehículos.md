@@ -4,7 +4,8 @@
 |-----|-------|--------|
 |01/10/2025|JC|Se agrega a la documentación el objeto `promissoryNotes` que se omitió por error|
 |01/10/2025|JC|En caso de no contar con alguna propiedad de los objetos `upsellConcepts` y `promissoryNotes` enviarlas con valor _null_|
-|10/11/2025|JC|Se modifican las propiedades del objeto `salesOrders`:  participationAmmount -> participationAmount y bonusAmmount -> bonusAmount |
+|10/11/2025|JC|Se modifican las propiedades del objeto `salesOrders`:  participationAmmount -> participationAmount y bonusAmmount -> bonusAmount|
+|19/11/2025|JC|Se agrega la propiedad salesOrderNumber (Número de pedido en el ZAD) al response|
 
 URL: `/vehicles/salesOrders`
 
@@ -67,8 +68,9 @@ URL: `/vehicles/salesOrders`
 Response:
 ```json
 {
-  "success": true/false,
-  "salesOrderID": 1234/null,
+  "success": true / false,
+  "salesOrderID": 1234 / null,
+  "salesOrderNumber": "2470" / null,
   "message": "Pedido registrado exitosamente / Falta: (dato faltante o inexistente)"
 }
 ```
