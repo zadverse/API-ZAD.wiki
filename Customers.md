@@ -578,6 +578,7 @@ Response:
     "otherAddresses":[
       {
         "type":"private",
+        "sameAsMain": false,
         "street": "JUAN ESCUTIA",
         "exteriorNumber": "2409",
         "interiorNumber": "",
