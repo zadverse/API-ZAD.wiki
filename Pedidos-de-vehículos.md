@@ -161,6 +161,12 @@ Este método es similar al Método POST.
     "code": "G03",
     "description": "Gastos en general"
   },
+  "cfdi": {
+    "usageCode": "I03",
+    "prodSerCode": "25101500",
+    "unitCode": "VXN",
+    "paymentMethod": "99"
+  },  
   "additional": {
     "salesOrderID": ""
   }
