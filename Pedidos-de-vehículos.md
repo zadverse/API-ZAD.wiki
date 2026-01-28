@@ -6,6 +6,7 @@
 |01/10/2025|JC|En caso de no contar con alguna propiedad de los objetos `upsellConcepts` y `promissoryNotes` enviarlas con valor _null_|
 |10/11/2025|JC|Se modifican las propiedades del objeto `salesOrders`:  participationAmmount -> participationAmount y bonusAmmount -> bonusAmount|
 |19/11/2025|JC|Se agrega la propiedad salesOrderNumber (Número de pedido en el ZAD) al response|
+|28/01/2026|JC|Se quita del JSON `salesOrder` el objeto `CFDIUsage` y se agrega el objeto `cfdi`|
 
 URL: `/vehicles/salesOrders`
 
@@ -59,9 +60,11 @@ URL: `/vehicles/salesOrders`
     - `promissoryNotes.reference`: Número o referencia del pagaré.
     - `promissoryNotes.expirationDate`: Fecha de vencimiento del pagaré.
     - `promissoryNotes.amount`: Importe del pagaré.
-  - `CFDIUsage`: OBJETO Uso del CFDI.
-    - `CFDIUsage.code`: Código del Uso del CFDI. En caso de no tenerlo enviar _`CFDIUsage.description`_.
-    - `CFDIUsage.description`: Descripción del Uso del CFDI. Enviar solo en caso de no tener _`CFDIUsage.code`_.
+  - `cfdi`: OBJETO con información para el CFDI.
+    - `cfdi.usageCode`: Código del Uso del CFDI.
+    - `cfdi.prodSerCode`: CLave de producto y/o servicio del SAT para el concepto del CFDI.
+    - `cfdi.unitCode`: Clave de Unidad de medida del SAT para el concepto del CFDI.
+    - `cfdi.paymentMethod`: Clave de la Forma de pago del CFDI.
   - `additional`: OBJETO Datos adicionales.
     - `additional.salesOrderID`: ID del pedido del proveedor externo para actualizarlo posteriormente.
 
@@ -157,18 +160,18 @@ Este método es similar al Método POST.
       "amount": 100000
     }
   ],
-  "CFDIUsage": {
-    "code": "G03",
+  "cfdi": {
+    "usageCode": "G03",
     "description": "Gastos en general"
   },
   "cfdi": {
-    "usageCode": "I03",
+    "usageCode": "S01",
     "prodSerCode": "25101500",
-    "unitCode": "VXN",
+    "unitCode": "XVN",
     "paymentMethod": "99"
   },  
   "additional": {
-    "salesOrderID": ""
+    "salesOrderID": "6978ed916952b55f9ded61ce"
   }
 }
 
